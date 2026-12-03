@@ -1,0 +1,80 @@
+<section>
+  <h2>How to use it</h2>
+  <ol class="prompt-steps">
+    <li>Press <strong>Copy prompt</strong>.</li>
+    <li>Paste it into Claude, ChatGPT or any AI chat.</li>
+    <li>Fill in the lines under <em>MY COMPUTER</em> and send.</li>
+    <li>Answer its questions. It writes a cleanup skill for your setup, then tests it with you.</li>
+  </ol>
+  <p>The skill it writes is a set of instructions you give an AI assistant that can see your
+    files, like Claude Code. A normal chat cannot see your disk, but you can still follow the
+    skill by hand: it tells you what to check, in what order, and what never to touch.</p>
+</section>
+
+<section>
+  <h2>Why I made it</h2>
+  <p>You want to export a video or install an update, and your computer says there is not
+    enough storage. You delete a few downloads, empty the trash, and a few weeks later the
+    warning is back. The worst part is not the full disk. It is not knowing what is safe to
+    delete.</p>
+  <p>I am a developer, so my Mac fills up with build files, old simulators and caches. The
+    biggest folder is not always the one to delete: an old Xcode archive can be an app I
+    released. So I built an AI skill that scans first, explains what it finds, and shows me a
+    plan before anything is deleted. My disk was 99% full before the last cleanup with it.
+    This prompt writes the same kind of skill for your computer and the work you do.</p>
+</section>
+
+<section>
+  <h2>What the skill does</h2>
+
+  <h3>1. It scans first, and only looks</h3>
+  <p>It checks how much space is free, then where it goes: your work folders, your apps'
+    caches, build files, downloads, old exports. Nothing is changed during the scan.</p>
+
+  <h3>2. It sorts what it finds into three groups</h3>
+  <p>What can be made again (caches and build files your tools recreate - free to delete, but
+    the next build or export is slower). What needs a closer look first (is it still in use, is
+    a project still relying on it). And what is protected: your originals, your projects, your
+    keys and settings, anything you cannot make again.</p>
+
+  <h3>3. It shows you a plan</h3>
+  <p>Every folder, its size, what goes, what stays, and how much space you should get back.
+    You can keep a folder, ask for a simpler explanation, check another folder, or stop.
+    Nothing is deleted until you approve the plan.</p>
+
+  <h3>4. It checks the result</h3>
+  <p>After the cleanup it confirms the folders are really gone and compares the free space
+    before and after. That difference is the real result; a folder's size is only a guess of
+    what you get back. If it cannot check, it says so instead of reporting success.</p>
+
+  <h3>5. It looks for the cause</h3>
+  <p>Cleaning once helps, but the space comes back. In one of my projects a build cache had
+    been saved inside the project instead of its normal place and grew back to 21 GB after
+    every build. Deleting it was a symptom fix; the setting behind it was the cause. The skill
+    looks for what keeps growing and tells you why.</p>
+</section>
+
+<section>
+  <h2>What you get back</h2>
+  <p>A list of where space usually goes on a setup like yours, a ready-to-use cleanup skill
+    with its read-only scan, its three groups and its protected list, the format of the plan it
+    will show you, and a dry run on your own computer before you trust it with a delete.</p>
+</section>
+
+<section>
+  <h2>Questions</h2>
+  <h3>Is it safe to let AI clean my storage?</h3>
+  <p>Only with rules. The skill this prompt writes never deletes anything before you approve a
+    plan, leaves alone anything it cannot explain, and protects your originals and projects. Keep
+    a backup of what matters anyway, and give the AI access only to the folders it needs.</p>
+  <h3>Does it work on Windows?</h3>
+  <p>Yes. The idea is the same; the folders and tools are different. Tell the prompt your
+    system and it writes the skill for it.</p>
+  <h3>Do I need to be a developer?</h3>
+  <p>No. You need to tell the AI about your computer and how you use it. A video editor's disk
+    fills with render caches, proxies and exports; a photographer's with raw files and backups.
+    The prompt asks, and builds the skill around your work.</p>
+  <h3>Does it work with ChatGPT and Gemini, or only Claude?</h3>
+  <p>Writing the skill works in any AI chat. Running it needs an assistant that can read your
+    folders; I use Claude Code.</p>
+</section>
