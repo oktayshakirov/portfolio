@@ -1,6 +1,8 @@
 /**
  * Render Module
- * Handles dynamic content rendering from JSON data
+ * Handles dynamic content rendering from JSON data. The project cards are
+ * rendered by scripts/build-projects.mjs, so keep this file free of imports
+ * and browser APIs.
  */
 
 /**
@@ -99,16 +101,18 @@ export const generateProjectHTML = (project) => {
     technologies,
     image,
     links,
+    archived,
   } = project;
 
-  const categoryString = category.join(" ");
+  // Archived projects only show up under the "Archive" filter
+  const categoryString = archived ? "archive" : category.join(" ");
   const hasLink =
     links?.preview || links?.ios || links?.android || links?.github;
 
   const buttonsHTML = generateProjectButtonsHTML(title, links);
 
   const figureHTML = `
-    <figure class="project-img loading">
+    <figure class="project-img">
       <img src="${image}" loading="lazy" alt="${title} project screenshot">
     </figure>`;
 
@@ -117,7 +121,7 @@ export const generateProjectHTML = (project) => {
     : figureHTML;
 
   return `
-    <li class="project-item active" data-filter-item data-category="${categoryString}">
+    <li class="project-item${archived ? "" : " active"}" data-filter-item data-category="${categoryString}">
       ${imageHTML}
       <h3 class="project-title">${title}</h3>
       ${description ? `<p class="project-description">${description}</p>` : ""}

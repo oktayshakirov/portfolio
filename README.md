@@ -1,6 +1,6 @@
 # Portfolio
 
-My personal portfolio at [oktayshakirov.com](https://oktayshakirov.com). A fully responsive single-page site built with plain HTML, CSS and JavaScript modules. No framework and no build step: most content lives in JSON files and is rendered in the browser.
+My personal portfolio at [oktayshakirov.com](https://oktayshakirov.com). A fully responsive single-page site built with plain HTML, CSS and JavaScript modules. No framework: most content lives in JSON files. Projects and prompts are written into the pages by two small scripts, the rest is rendered in the browser.
 
 <p align="center">
   <a href="https://oktayshakirov.com">
@@ -15,8 +15,8 @@ My personal portfolio at [oktayshakirov.com](https://oktayshakirov.com). A fully
 ## Features
 
 - Tabs for About, Projects, Side Projects, Resume and Contact, each with a shareable link (for example [oktayshakirov.com/#resume](https://oktayshakirov.com/#resume))
-- Projects, side projects, resume, certificates, skills and social links loaded from `data/*.json`
-- Highlights that update themselves: years of experience, apps in the stores and live websites (counted from `projects.json`) and public GitHub repositories
+- Projects, side projects, resume, certificates, skills and social links come from `data/*.json`
+- Highlights that update themselves: years of experience and public GitHub repositories in the browser, apps in the stores, live websites and free prompts when the scripts run
 - GitHub contribution calendar
 - Project filter by category and a "Currently Building" card for work in progress
 - Video call booking through Calendly in an in-page modal
@@ -49,6 +49,7 @@ assets/fonts/                Self-hosted Poppins
 assets/vendor/ionicons/      Self-hosted Ionicons 7.4.0 (only the icons in use, see below)
 privacy-policy/              App privacy policies
 prompts/                     Free prompts: the catalogue and one page per prompt (built, see Prompts)
+scripts/build-projects.mjs   Writes the project cards into index.html
 scripts/build-prompts.mjs    Builds prompts/ and the prompts block in sitemap.xml
 sitemap.xml, robots.txt      Search engines
 CNAME                        Custom domain for GitHub Pages
@@ -58,7 +59,7 @@ CNAME                        Custom domain for GitHub Pages
 
 | File | What it controls |
 | --- | --- |
-| `data/projects.json` | Projects tab |
+| `data/projects.json` | Projects tab (run the build after editing, see [Projects](#projects)) |
 | `data/sideworks.json` | Side Projects tab |
 | `data/experience.json` | Experience and education in the Resume tab |
 | `data/certificates.json` | Certificates in the Resume tab |
@@ -69,7 +70,7 @@ The intro text, highlights, languages, focus areas and strengths on the About ta
 
 ### Prompts
 
-`/prompts/` is a catalogue of free prompts from my videos, kept out of the navbar. Every prompt has its own static page at `/prompts/<id>/` so search engines can read it: the prompt with a copy button first, then the article in `data/prompt-pages/<id>.html` (how to use it, what it checks, questions), the video, and structured data (Article, VideoObject, BreadcrumbList).
+`/prompts/` is a catalogue of free prompts from my videos, kept out of the navbar. The highlights on the About tab show how many there are. Every prompt has its own static page at `/prompts/<id>/` so search engines can read it: the prompt with a copy button first, then the article in `data/prompt-pages/<id>.html` (how to use it, what it checks, questions), the video, and structured data (Article, VideoObject, BreadcrumbList).
 
 To add or edit one, change `data/prompts.json` and its page text, then build:
 
@@ -77,7 +78,7 @@ To add or edit one, change `data/prompts.json` and its page text, then build:
 node scripts/build-prompts.mjs
 ```
 
-Each entry has `id` (the URL), `title`, `headline` (the page's h1), `seoTitle`, `description` (meta and intro), `summary` (catalogue card), `tags`, `date`, `updated`, `video` (`id`, `title`, `url`, `uploadDate`), `body` (the page text file) and `prompt`. `aliases` lists old ids: `/prompts/#<old-id>` links redirect to the prompt's page.
+Each entry has `id` (the URL), `title`, `headline` (the page's h1), `seoTitle`, `description` (meta and intro), `summary` (catalogue card), `tags`, `date`, `updated`, `video` (`id`, `title`, `url`, `uploadDate`), `body` (the page text file), `skill` (the command the prompt saves itself as, without the slash, shown on its page) and `prompt`. End the instructions of each prompt with a part that saves it as that skill, like the existing ones do. `aliases` lists old ids: `/prompts/#<old-id>` links redirect to the prompt's page.
 
 Keep every prompt helpful but general: the principle, not the exact settings or the tools behind my videos, and nothing personal or private.
 
@@ -92,6 +93,14 @@ Icons come from [Ionicons](https://ionic.io/ionicons) 7.4.0, served from `assets
 An icon whose SVG file is missing shows up as an empty space.
 
 ### Projects
+
+The project cards are part of `index.html`, so search engines can read them without JavaScript. After editing `data/projects.json`, rebuild and commit the result:
+
+```bash
+node scripts/build-projects.mjs
+```
+
+It needs Node 22.7 or newer and nothing to install. Each project looks like this:
 
 ```json
 {
@@ -114,6 +123,7 @@ An icon whose SVG file is missing shows up as an empty space.
 - `context` is optional and shown after `type`
 - `links`: `preview`, `ios`, `android`, `github` and `figma` take a URL. Set `previewDisabled`, `iosDisabled` or `androidDisabled` to `true` for a greyed-out "coming soon" button, or `previewShutDown` to `true` for a project that is no longer online
 - `"currentlyBuilding": true` shows the project in the "Currently Building" card at the top instead of the grid
+- `"archived": true` moves the project to the "Archive" filter and hides it everywhere else
 
 ### Side projects
 

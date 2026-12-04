@@ -1,8 +1,8 @@
 /**
  * Highlights Module
- * Keeps the "Highlights" numbers up to date from projects.json and GitHub,
- * so they never need to be edited by hand. The values in index.html are
- * only fallbacks for when JavaScript or the GitHub API is unavailable.
+ * Keeps the years of experience and the GitHub repository count up to date, so
+ * they never need to be edited by hand. The app and website counts are written
+ * into index.html by scripts/build-projects.mjs.
  */
 
 const CAREER_START_YEAR = 2022;
@@ -16,23 +16,6 @@ const GITHUB_USERNAME = "oktayshakirov";
 const setHighlight = (key, value) => {
   const element = document.querySelector(`[data-highlight="${key}"]`);
   if (element) element.textContent = value;
-};
-
-/**
- * Count apps in the stores and projects live on the web
- * @param {Array<Object>} projects - Projects from data/projects.json
- */
-export const updateProjectHighlights = (projects) => {
-  const storeApps = projects.filter(
-    ({ links }) => links?.ios || links?.android,
-  ).length;
-  // Every project with a working preview link, except this portfolio itself
-  const liveOnline = projects.filter(
-    ({ links }) => links?.preview && links.preview !== "/",
-  ).length;
-
-  setHighlight("apps", storeApps);
-  setHighlight("websites", liveOnline);
 };
 
 /**

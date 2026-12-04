@@ -4,8 +4,6 @@
  */
 
 import {
-  generateProjectHTML,
-  generateCurrentlyBuildingHTML,
   generateTechnologyHTML,
   generateCertificateHTML,
   generateExperienceHTML,
@@ -16,7 +14,6 @@ import {
   generateFilterButtonsHTML,
   generateFilterSelectHTML,
 } from "./render.js";
-import { updateProjectHighlights } from "./highlights.js";
 import { initProjectFilter } from "./projects.js";
 import { initTechnologies } from "./technologies.js";
 import { initTechScrolling } from "./animations.js";
@@ -25,23 +22,10 @@ import { initCertificates } from "./certificates.js";
 /**
  * Show loading skeleton
  * @param {HTMLElement} container - Container element
- * @param {string} type - Type of skeleton (projects, technologies, etc.)
+ * @param {string} type - Type of skeleton (technologies, sideworks)
  */
-const showLoadingState = (container, type = "projects") => {
+const showLoadingState = (container, type) => {
   const skeletons = {
-    projects: Array(6)
-      .fill(0)
-      .map(
-        () => `
-      <li class="project-item skeleton">
-        <div class="skeleton-image"></div>
-        <div class="skeleton-title"></div>
-        <div class="skeleton-text"></div>
-        <div class="skeleton-text short"></div>
-      </li>
-    `,
-      )
-      .join(""),
     technologies: Array(20)
       .fill(0)
       .map(
@@ -69,7 +53,7 @@ const showLoadingState = (container, type = "projects") => {
       .join(""),
   };
 
-  container.innerHTML = skeletons[type] || skeletons.projects;
+  container.innerHTML = skeletons[type];
 };
 
 /**
@@ -110,6 +94,7 @@ export const loadFilters = () => {
     "Applications",
     "Games",
     "Designs",
+    "Archive",
   ];
 
   // Desktop filter buttons
@@ -125,62 +110,6 @@ export const loadFilters = () => {
   }
 
   initProjectFilter();
-};
-
-/**
- * Hide the loading bar of a project image once it has loaded (or failed to)
- * @param {Event} event - load or error event
- */
-const handleProjectImageLoad = (event) => {
-  if (event.target.tagName !== "IMG") return;
-  event.target.closest(".project-img")?.classList.remove("loading");
-};
-
-/**
- * Load and render projects
- */
-export const loadProjects = async () => {
-  const container = document.querySelector(".project-list");
-  if (!container) return;
-
-  showLoadingState(container, "projects");
-
-  // Image load events don't bubble, so listen in the capture phase. The
-  // browser lazy-loads the images itself (loading="lazy"). Adding the same
-  // listener again on a retry is a no-op.
-  container.addEventListener("load", handleProjectImageLoad, true);
-  container.addEventListener("error", handleProjectImageLoad, true);
-
-  try {
-    const response = await fetch("./data/projects.json");
-    if (!response.ok) {
-      throw new Error(`HTTP error! status: ${response.status}`);
-    }
-
-    const projects = await response.json();
-
-    // Projects in development get the "Currently Building" card instead of a grid slot
-    const buildingContainer = document.querySelector(".currently-building");
-    if (buildingContainer) {
-      buildingContainer.innerHTML = projects
-        .filter((project) => project.currentlyBuilding)
-        .map(generateCurrentlyBuildingHTML)
-        .join("");
-    }
-
-    container.innerHTML = projects
-      .filter((project) => !project.currentlyBuilding)
-      .map(generateProjectHTML)
-      .join("");
-    updateProjectHighlights(projects);
-  } catch (error) {
-    console.error("Error loading projects:", error);
-    showErrorState(
-      container,
-      "Failed to load projects. Please refresh the page.",
-      loadProjects,
-    );
-  }
 };
 
 /**

@@ -335,6 +335,7 @@
   },
   {
     "title": "Team Management Tool",
+    "archived": true,
     "description": "Tool for adding employees and organizing them by department.",
     "category": ["applications"],
     "status": "Complete Build",
@@ -362,6 +363,7 @@
   },
   {
     "title": "Quiz Time",
+    "archived": true,
     "description": "Trivia quiz pages with different input types and a random page generator.",
     "category": ["games"],
     "status": "Frontend",
@@ -376,6 +378,7 @@
   },
   {
     "title": "BerliNEW Android App",
+    "archived": true,
     "description": "Android app for newcomers in Berlin with help on paperwork, lifestyle tips and a city guide.",
     "category": ["applications"],
     "status": "Complete Build",

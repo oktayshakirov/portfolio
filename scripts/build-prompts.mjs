@@ -5,8 +5,8 @@
 //
 //   node scripts/build-prompts.mjs
 //
-// Writes prompts/index.html, prompts/<id>/index.html and the prompts block in
-// sitemap.xml. The site itself still has no build step: the output is
+// Writes prompts/index.html, prompts/<id>/index.html, the prompts block in
+// sitemap.xml and the prompt count in index.html. The site itself still has no build step: the output is
 // committed like any other page.
 
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -123,6 +123,9 @@ function catalogue() {
 <body>
   <main class="prompts-page">
     <article class="active">
+      <nav class="prompt-topbar" aria-label="Breadcrumb">
+        <a class="prompt-back" href="../">My portfolio</a>
+      </nav>
       <header>
         <h1 class="h2 article-title">Prompts</h1>
       </header>
@@ -211,7 +214,9 @@ function page(p) {
         ${v.url ? `<p class="prompt-meta"><span>From the video <a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.title)}</a></span></p>` : ""}
       </header>
       <p class="prompt-lead">${esc(p.description)}</p>
-
+${p.skill ? `
+      <p class="prompt-skill"><span>Create this skill with the prompt</span> <code>/${esc(p.skill)}</code></p>
+` : ""}
       <section class="prompt-card content-card" aria-label="The prompt">
         <div class="prompt-box">
           <pre class="prompt-text" id="prompt-text">${esc(p.prompt)}</pre>
@@ -226,7 +231,10 @@ function page(p) {
 ${body}
       </div>
 ${video}
-      <p class="prompts-foot"><a href="../">More free prompts</a></p>
+      <nav class="prompts-foot prompt-links" aria-label="More">
+        <a href="../">More free prompts</a>
+        <a href="../../">My portfolio</a>
+      </nav>
     </article>
   </main>
 ${tail(2)}`;
@@ -256,4 +264,9 @@ for (const p of prompts) {
   writeFileSync(join(dir, "index.html"), page(p));
 }
 sitemap();
+
+// The "free AI prompts" highlight on the homepage
+const home = join(ROOT, "index.html");
+writeFileSync(home, readFileSync(home, "utf8")
+  .replace(/(data-highlight="prompts">)[^<]*/, `$1${prompts.length}`));
 console.log(`Built the catalogue and ${prompts.length} prompt page(s).`);

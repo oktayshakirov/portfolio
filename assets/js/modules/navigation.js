@@ -145,6 +145,7 @@ const unpin = () => {
   if (!pinnedSection) return;
   pinnedSection = null;
   pinnedScrollY = null;
+  document.documentElement.style.overflowAnchor = "";
   stopSmoothScroll();
   requestUpdate();
 };
@@ -315,6 +316,8 @@ const goToSection = (section, smooth) => {
   if (!page) return;
 
   pinnedSection = section;
+  // The browser's own scroll anchoring would look like the visitor scrolling
+  document.documentElement.style.overflowAnchor = "none";
   setActiveLink(section);
 
   const targetY = getPageScrollY(page);

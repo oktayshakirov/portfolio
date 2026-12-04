@@ -9,11 +9,11 @@ import { initProgressBars, initMotionPause } from "./modules/animations.js";
 import { initGitHubCalendar } from "./modules/github-calendar.js";
 import { initEmailCopy, initCalendly } from "./modules/contact.js";
 import { initHighlights } from "./modules/highlights.js";
+import { initProjectImages } from "./modules/projects.js";
 import { initSEO } from "./modules/seo.js";
 import { initAnalytics } from "./modules/analytics.js";
 import { initAttribution } from "./modules/attribution.js";
 import {
-  loadProjects,
   loadTechnologies,
   loadExperience,
   loadCertificates,
@@ -50,14 +50,14 @@ const init = () => {
   
   // Render the project filter buttons and wire up filtering
   loadFilters();
+  initProjectImages();
 
   // Animations and effects
   initMotionPause();
   initProgressBars();
 
   // Load dynamic content from JSON. Each loader also sets up the behavior of
-  // its content (filtering, tech scrolling, certificate links) once rendered.
-  loadProjects().catch(console.error);
+  // its content (tech scrolling, certificate links) once rendered.
   loadTechnologies().catch(console.error);
   loadExperience().catch(console.error);
   loadCertificates().catch(console.error);

@@ -266,7 +266,7 @@
 
                 <li class="highlights-item">
                   <ion-icon name="phone-portrait-outline" aria-hidden="true"></ion-icon>
-                  <p class="highlights-text"><span class="highlights-value" data-highlight="apps">7</span> apps live on App Store & Google Play</p>
+                  <p class="highlights-text"><span class="highlights-value" data-highlight="apps">8</span> apps live on App Store & Google Play</p>
                 </li>
 
                 <li class="highlights-item">
@@ -282,6 +282,11 @@
                 <li class="highlights-item">
                   <ion-icon name="logo-github" aria-hidden="true"></ion-icon>
                   <p class="highlights-text"><span class="highlights-value" data-highlight="repos">28</span> open-source repositories</p>
+                </li>
+
+                <li class="highlights-item">
+                  <ion-icon name="chevron-forward-outline" aria-hidden="true"></ion-icon>
+                  <p class="highlights-text"><span class="highlights-value" data-highlight="prompts">3</span> free AI prompts & skills</p>
                 </li>
 
               </ul>
@@ -540,7 +545,19 @@
         <section class="projects notranslate">
 
           <div class="currently-building">
-            <!-- Projects marked "currentlyBuilding" in data/projects.json -->
+            <!-- building:start - built from data/projects.json by scripts/build-projects.mjs -->
+    <div class="building content-card">
+      <figure class="building-img">
+        <img src="./assets/images/projects/muscle-pal.webp" loading="lazy" alt="Muscle Pal artwork">
+      </figure>
+      <div class="building-content">
+        <p class="building-badge"><span class="building-dot" aria-hidden="true"></span> Currently Building</p>
+        <h3 class="h3 building-title">Muscle Pal</h3>
+        <p class="building-text">Offline-first workout app: tap a muscle on the body map to find exercises, then follow looping 3D animations of correct form with the worked muscles highlighted. Animations come from my own Blender pipeline. Includes workout logging, recovery tracking and home screen widgets. Coming to the App Store and Google Play.</p>
+        <p class="building-tech">React Native | Expo | TypeScript | SQLite | Blender | Python · Solo Project</p>
+      </div>
+    </div>
+            <!-- building:end -->
           </div>
 
           <ul class="filter-list">
@@ -566,9 +583,545 @@
           </div>
 
           <ul class="project-list">
-            <!-- Projects loaded dynamically from data/projects.json -->
+            <!-- projects:start - built from data/projects.json by scripts/build-projects.mjs -->
+    <li class="project-item active" data-filter-item data-category="applications ai">
+      <a href="https://github.com/oktayshakirov/shake-to-ai">
+    <figure class="project-img">
+      <img src="./assets/images/projects/shake-to-ai.webp" loading="lazy" alt="Shake to AI project screenshot">
+    </figure></a>
+      <h3 class="project-title">Shake to AI</h3>
+      <p class="project-description">An open-source Android app that starts a live AI voice conversation with a shake.</p>
+      <p class="project-category">Complete Build</p>
+      <p class="project-category">Solo Project</p>
+      <p class="project-development">Kotlin | WebRTC | OpenAI API</p>
+      <div class="project-buttons">
+      <a href="https://github.com/oktayshakirov/shake-to-ai" aria-label="View Shake to AI on GitHub" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-github"></ion-icon> GitHub
+      </a>
+    </div>
+    </li>
+    <li class="project-item active" data-filter-item data-category="games">
+      <a href="https://apps.apple.com/us/app/fungi-vs-bacteria/id6815334040">
+    <figure class="project-img">
+      <img src="./assets/images/projects/fungi-vs-bacteria.webp" loading="lazy" alt="Fungi vs Bacteria Mobile Game project screenshot">
+    </figure></a>
+      <h3 class="project-title">Fungi vs Bacteria Mobile Game</h3>
+      <p class="project-description">A 3D mobile game built in Unity, with models and animations made in Blender. Available on the App Store, coming soon to Google Play.</p>
+      <p class="project-category">Complete Build</p>
+      <p class="project-category">Solo Project</p>
+      <p class="project-development">Unity | C# | Blender</p>
+      <div class="project-buttons">
+      <a href="https://apps.apple.com/us/app/fungi-vs-bacteria/id6815334040" aria-label="Download Fungi vs Bacteria Mobile Game on iOS" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-apple"></ion-icon> iPhone
+      </a>
+      <a href="#" class="disabled" aria-label="Fungi vs Bacteria Mobile Game on Android coming soon" aria-disabled="true">
+        <ion-icon name="logo-android"></ion-icon> Android
+      </a>
+    </div>
+    </li>
+    <li class="project-item active" data-filter-item data-category="applications">
+      <a href="https://apps.apple.com/de/app/moment-tracker-life-events/id6777827650?l=en-GB">
+    <figure class="project-img">
+      <img src="./assets/images/projects/moment-tracker.webp" loading="lazy" alt="Moment Tracker App project screenshot">
+    </figure></a>
+      <h3 class="project-title">Moment Tracker App</h3>
+      <p class="project-description">Turns meaningful dates into live countdowns and "days since" trackers for life events.</p>
+      <p class="project-category">Complete Build</p>
+      <p class="project-category">Solo Project</p>
+      <p class="project-development">React Native</p>
+      <div class="project-buttons">
+      <a href="https://apps.apple.com/de/app/moment-tracker-life-events/id6777827650?l=en-GB" aria-label="Download Moment Tracker App on iOS" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-apple"></ion-icon> iPhone
+      </a>
+      <a href="https://play.google.com/store/apps/details?id=com.shadev.momenttracker" aria-label="Download Moment Tracker App on Android" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-android"></ion-icon> Android
+      </a>
+    </div>
+    </li>
+    <li class="project-item active" data-filter-item data-category="applications">
+      <a href="https://apps.apple.com/de/app/drone-pal/id6760303630?l=en-GB">
+    <figure class="project-img">
+      <img src="./assets/images/projects/drone-pal.webp" loading="lazy" alt="Drone Pal project screenshot">
+    </figure></a>
+      <h3 class="project-title">Drone Pal</h3>
+      <p class="project-description">Helps drone pilots decide when to fly with a Go/No-Go call from live weather and safety data, plus a no fly zone map.</p>
+      <p class="project-category">Complete Build</p>
+      <p class="project-category">Solo Project</p>
+      <p class="project-development">React Native</p>
+      <div class="project-buttons">
+      <a href="https://apps.apple.com/de/app/drone-pal/id6760303630?l=en-GB" aria-label="Download Drone Pal on iOS" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-apple"></ion-icon> iPhone
+      </a>
+      <a href="https://play.google.com/store/apps/details?id=com.shadev.dronepal" aria-label="Download Drone Pal on Android" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-android"></ion-icon> Android
+      </a>
+    </div>
+    </li>
+    <li class="project-item active" data-filter-item data-category="applications games">
+      <a href="https://apps.apple.com/de/app/love-swipe-truth-or-dare/id6757429065?l=en-GB">
+    <figure class="project-img">
+      <img src="./assets/images/projects/love-swipe.webp" loading="lazy" alt="Love Swipe project screenshot">
+    </figure></a>
+      <h3 class="project-title">Love Swipe</h3>
+      <p class="project-description">Truth or Dare game for couples, with themed card decks you swipe through on date nights.</p>
+      <p class="project-category">Complete Build</p>
+      <p class="project-category">Solo Project</p>
+      <p class="project-development">React Native</p>
+      <div class="project-buttons">
+      <a href="https://apps.apple.com/de/app/love-swipe-truth-or-dare/id6757429065?l=en-GB" aria-label="Download Love Swipe on iOS" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-apple"></ion-icon> iPhone
+      </a>
+      <a href="https://play.google.com/store/apps/details?id=com.shadev.loveswipe" aria-label="Download Love Swipe on Android" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-android"></ion-icon> Android
+      </a>
+    </div>
+    </li>
+    <li class="project-item active" data-filter-item data-category="websites designs">
+      <a href="https://helloberlin365.vercel.app">
+    <figure class="project-img">
+      <img src="./assets/images/projects/helloberlin365.webp" loading="lazy" alt="Hello Berlin 365 project screenshot">
+    </figure></a>
+      <h3 class="project-title">Hello Berlin 365</h3>
+      <p class="project-description">Single-page website for a Berlin creative agency offering web design, drone shots and print.</p>
+      <p class="project-category">Complete Build</p>
+      <p class="project-category">Solo Project</p>
+      <p class="project-development">Next.js | Shadcn UI | Tailwind CSS</p>
+      <div class="project-buttons">
+      <a href="https://helloberlin365.vercel.app" aria-label="Preview Hello Berlin 365" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="eye-outline"></ion-icon> Preview
+      </a>
+      <a href="https://github.com/oktayshakirov/helloberlin365" aria-label="View Hello Berlin 365 on GitHub" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-github"></ion-icon> GitHub
+      </a>
+    </div>
+    </li>
+    <li class="project-item active" data-filter-item data-category="applications games">
+      <a href="https://apps.apple.com/us/app/shape-beats/id6751116257">
+    <figure class="project-img">
+      <img src="./assets/images/projects/shape-beats.webp" loading="lazy" alt="Shape Beats project screenshot">
+    </figure></a>
+      <h3 class="project-title">Shape Beats</h3>
+      <p class="project-description">Drum pad app for making beats and playing along with built-in sound packs.</p>
+      <p class="project-category">Complete Build</p>
+      <p class="project-category">Solo Project</p>
+      <p class="project-development">React Native</p>
+      <div class="project-buttons">
+      <a href="https://apps.apple.com/us/app/shape-beats/id6751116257" aria-label="Download Shape Beats on iOS" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-apple"></ion-icon> iPhone
+      </a>
+      <a href="https://play.google.com/store/apps/details?id=com.shapebeats" aria-label="Download Shape Beats on Android" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-android"></ion-icon> Android
+      </a>
+    </div>
+    </li>
+    <li class="project-item active" data-filter-item data-category="applications">
+      <a href="https://apps.apple.com/de/app/crypto-wiki/id6742765176">
+    <figure class="project-img">
+      <img src="./assets/images/projects/cryptowiki-app.webp" loading="lazy" alt="Crypto Wiki App project screenshot">
+    </figure></a>
+      <h3 class="project-title">Crypto Wiki App</h3>
+      <p class="project-description">Mobile app for TheCrypto.Wiki with crypto guides, news and portfolio tracking, plus widgets and push notifications.</p>
+      <p class="project-category">Complete Build</p>
+      <p class="project-category">Solo Project</p>
+      <p class="project-development">React Native | TypeScript | Firebase</p>
+      <div class="project-buttons">
+      <a href="https://apps.apple.com/de/app/crypto-wiki/id6742765176" aria-label="Download Crypto Wiki App on iOS" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-apple"></ion-icon> iPhone
+      </a>
+      <a href="https://play.google.com/store/apps/details?id=com.shadev.thecryptowiki" aria-label="Download Crypto Wiki App on Android" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-android"></ion-icon> Android
+      </a>
+    </div>
+    </li>
+    <li class="project-item active" data-filter-item data-category="applications">
+      <a href="https://apps.apple.com/de/app/tinnitushelp-me/id6741688965?l=en-GB">
+    <figure class="project-img">
+      <img src="./assets/images/projects/tinnitushelp-app.webp" loading="lazy" alt="Tinnitus Help App project screenshot">
+    </figure></a>
+      <h3 class="project-title">Tinnitus Help App</h3>
+      <p class="project-description">Articles, sound therapy and a daily journal tracker that help people manage tinnitus, plus widgets and push notifications.</p>
+      <p class="project-category">Complete Build</p>
+      <p class="project-category">Solo Project</p>
+      <p class="project-development">React Native | TypeScript | Firebase</p>
+      <div class="project-buttons">
+      <a href="https://apps.apple.com/de/app/tinnitushelp-me/id6741688965?l=en-GB" aria-label="Download Tinnitus Help App on iOS" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-apple"></ion-icon> iPhone
+      </a>
+      <a href="https://play.google.com/store/apps/details?id=com.shadev.tinnitushelpme" aria-label="Download Tinnitus Help App on Android" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-android"></ion-icon> Android
+      </a>
+    </div>
+    </li>
+    <li class="project-item active" data-filter-item data-category="games">
+      <a href="https://apps.apple.com/de/app/snowman-run-winter-escape/id6739736566?l=en-GB">
+    <figure class="project-img">
+      <img src="./assets/images/projects/snowman-run.webp" loading="lazy" alt="Snowman Run Mobile Game project screenshot">
+    </figure></a>
+      <h3 class="project-title">Snowman Run Mobile Game</h3>
+      <p class="project-description">Endless winter runner where a snowboarding snowman dodges obstacles and collects coins.</p>
+      <p class="project-category">Complete Build</p>
+      <p class="project-category">Solo Project</p>
+      <p class="project-development">Unity | C#</p>
+      <div class="project-buttons">
+      <a href="https://apps.apple.com/de/app/snowman-run-winter-escape/id6739736566?l=en-GB" aria-label="Download Snowman Run Mobile Game on iOS" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-apple"></ion-icon> iPhone
+      </a>
+      <a href="https://play.google.com/store/apps/details?id=com.ShaDev.SnowmanRun" aria-label="Download Snowman Run Mobile Game on Android" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-android"></ion-icon> Android
+      </a>
+    </div>
+    </li>
+    <li class="project-item active" data-filter-item data-category="websites designs">
+      <a href="https://www.thecrypto.wiki">
+    <figure class="project-img">
+      <img src="./assets/images/projects/crypto-wiki.webp" loading="lazy" alt="TheCrypto.Wiki project screenshot">
+    </figure></a>
+      <h3 class="project-title">TheCrypto.Wiki</h3>
+      <p class="project-description">SEO-focused crypto knowledge platform with guides, exchange reviews and live market data.</p>
+      <p class="project-category">Complete Build</p>
+      <p class="project-category">Solo Project</p>
+      <p class="project-development">Next.js | React.js | API's</p>
+      <div class="project-buttons">
+      <a href="https://www.thecrypto.wiki" aria-label="Preview TheCrypto.Wiki" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="eye-outline"></ion-icon> Preview
+      </a>
+      <a href="https://github.com/oktayshakirov/crypto-wiki" aria-label="View TheCrypto.Wiki on GitHub" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-github"></ion-icon> GitHub
+      </a>
+    </div>
+    </li>
+    <li class="project-item active" data-filter-item data-category="websites applications ai">
+    <figure class="project-img">
+      <img src="./assets/images/projects/myfitphoto.webp" loading="lazy" alt="MyFitPhoto AI project screenshot">
+    </figure>
+      <h3 class="project-title">MyFitPhoto AI</h3>
+      <p class="project-description">AI app that generates fitness-style photos from a user's selfies.</p>
+      <p class="project-category">Frontend + AI Integration</p>
+      <p class="project-category">Team Project</p>
+      <p class="project-development">React.js | Chakra UI</p>
+      <div class="project-buttons">
+      <a href="#" class="disabled" aria-label="MyFitPhoto AI is no longer online" aria-disabled="true">
+        <ion-icon name="eye-off-outline"></ion-icon> Shut Down
+      </a>
+    </div>
+    </li>
+    <li class="project-item active" data-filter-item data-category="websites designs">
+      <a href="https://www.tinnitushelp.me/">
+    <figure class="project-img">
+      <img src="./assets/images/projects/tinnitus-blog.webp" loading="lazy" alt="TinnitusHelp.me project screenshot">
+    </figure></a>
+      <h3 class="project-title">TinnitusHelp.me</h3>
+      <p class="project-description">Content platform with articles on tinnitus causes, relief and sound therapy.</p>
+      <p class="project-category">Complete Build</p>
+      <p class="project-category">Solo Project</p>
+      <p class="project-development">Next.js | TypeScript | Material-UI</p>
+      <div class="project-buttons">
+      <a href="https://www.tinnitushelp.me/" aria-label="Preview TinnitusHelp.me" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="eye-outline"></ion-icon> Preview
+      </a>
+      <a href="https://github.com/oktayshakirov/tinnitus-blog" aria-label="View TinnitusHelp.me on GitHub" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-github"></ion-icon> GitHub
+      </a>
+    </div>
+    </li>
+    <li class="project-item active" data-filter-item data-category="applications websites ai">
+      <a href="https://github.com/oktayshakirov/clonings-ai">
+    <figure class="project-img">
+      <img src="./assets/images/projects/clonings.webp" loading="lazy" alt="Clonings AI project screenshot">
+    </figure></a>
+      <h3 class="project-title">Clonings AI</h3>
+      <p class="project-description">AI platform for creating digital clones of yourself, fictional characters or famous people.</p>
+      <p class="project-category">Frontend</p>
+      <p class="project-category">Team Project</p>
+      <p class="project-development">React.js | Chakra UI</p>
+      <div class="project-buttons">
+      <a href="#" class="disabled" aria-label="Clonings AI is no longer online" aria-disabled="true">
+        <ion-icon name="eye-off-outline"></ion-icon> Shut Down
+      </a>
+      <a href="https://github.com/oktayshakirov/clonings-ai" aria-label="View Clonings AI on GitHub" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-github"></ion-icon> GitHub
+      </a>
+    </div>
+    </li>
+    <li class="project-item active" data-filter-item data-category="websites ai">
+      <a href="https://cortextual.ai">
+    <figure class="project-img">
+      <img src="./assets/images/projects/cortextual.webp" loading="lazy" alt="Cortextual AI Website project screenshot">
+    </figure></a>
+      <h3 class="project-title">Cortextual AI Website</h3>
+      <p class="project-description">Company website for Cortextual AI, a studio that builds and launches AI software.</p>
+      <p class="project-category">Frontend</p>
+      <p class="project-category">Solo Project</p>
+      <p class="project-development">Wordpress</p>
+      <div class="project-buttons">
+      <a href="https://cortextual.ai" aria-label="Preview Cortextual AI Website" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="eye-outline"></ion-icon> Preview
+      </a>
+    </div>
+    </li>
+    <li class="project-item active" data-filter-item data-category="applications designs">
+    <figure class="project-img">
+      <img src="./assets/images/projects/fashionswap.webp" loading="lazy" alt="FashionSwap App project screenshot">
+    </figure>
+      <h3 class="project-title">FashionSwap App</h3>
+      <p class="project-description">App for swapping clothes onto your photo, taken from pictures of other people or from images of clothes.</p>
+      <p class="project-category">Design + Frontend</p>
+      <p class="project-category">Team Project</p>
+      <p class="project-development">Figma | React.js | Chakra UI</p>
+      <div class="project-buttons">
+      <a href="#" class="disabled" aria-label="FashionSwap App is no longer online" aria-disabled="true">
+        <ion-icon name="eye-off-outline"></ion-icon> Shut Down
+      </a>
+      <a href="https://www.figma.com/file/E0LCV0R8Z1quFISQnEXsJH/FashionSwap?type=design&node-id=34%3A88&mode=design&t=5Zdkopqchsl0NiUf-1" aria-label="View FashionSwap App design on Figma" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-figma"></ion-icon> Figma
+      </a>
+    </div>
+    </li>
+    <li class="project-item active" data-filter-item data-category="applications designs">
+      <a href="https://contour.bg">
+    <figure class="project-img">
+      <img src="./assets/images/projects/contour.webp" loading="lazy" alt="Inventory Management App project screenshot">
+    </figure></a>
+      <h3 class="project-title">Inventory Management App</h3>
+      <p class="project-description">Inventory management web app for a large designer outlet store in Bulgaria, designed in Figma and built in React.</p>
+      <p class="project-category">Design + Frontend</p>
+      <p class="project-category">Team Project</p>
+      <p class="project-development">Figma | React.js | Chakra UI</p>
+      <div class="project-buttons">
+      <a href="https://contour.bg" aria-label="Preview Inventory Management App" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="eye-outline"></ion-icon> Preview
+      </a>
+      <a href="https://www.figma.com/file/8mCYvhRkKW89CIWHRAy9RU/Contour.bg-(Demo)?type=design&t=PKX6RVacjJ6Nuqei-6" aria-label="View Inventory Management App design on Figma" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-figma"></ion-icon> Figma
+      </a>
+    </div>
+    </li>
+    <li class="project-item active" data-filter-item data-category="websites designs applications ai">
+    <figure class="project-img">
+      <img src="./assets/images/projects/mybestwishes.webp" loading="lazy" alt="MyBestWishes AI project screenshot">
+    </figure>
+      <h3 class="project-title">MyBestWishes AI</h3>
+      <p class="project-description">AI tool that generates fun personalized wish videos for any occasion.</p>
+      <p class="project-category">Design + Frontend + AI Integration</p>
+      <p class="project-category">Team Project</p>
+      <p class="project-development">Figma | React.js | Chakra UI</p>
+      <div class="project-buttons">
+      <a href="#" class="disabled" aria-label="MyBestWishes AI is no longer online" aria-disabled="true">
+        <ion-icon name="eye-off-outline"></ion-icon> Shut Down
+      </a>
+      <a href="https://www.figma.com/file/Q8TREoM195xySYKnNjjMun/MyBestWishes-2.0?type=design&mode=design&t=zuAWuwuUFFqp1leb-0" aria-label="View MyBestWishes AI design on Figma" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-figma"></ion-icon> Figma
+      </a>
+    </div>
+    </li>
+    <li class="project-item active" data-filter-item data-category="websites designs applications ai">
+    <figure class="project-img">
+      <img src="./assets/images/projects/myworkphoto.webp" loading="lazy" alt="MyWorkPhoto AI project screenshot">
+    </figure>
+      <h3 class="project-title">MyWorkPhoto AI</h3>
+      <p class="project-description">AI headshot generator that turns selfies into professional photos for your CV or LinkedIn.</p>
+      <p class="project-category">Design + Frontend + AI Integration</p>
+      <p class="project-category">Team Project</p>
+      <p class="project-development">Figma | React.js | Chakra UI</p>
+      <div class="project-buttons">
+      <a href="#" class="disabled" aria-label="MyWorkPhoto AI is no longer online" aria-disabled="true">
+        <ion-icon name="eye-off-outline"></ion-icon> Shut Down
+      </a>
+      <a href="https://www.figma.com/file/eUARUbGIBm2KuNNnvdXDkA/MyWorkPhoto?type=design&mode=design&t=zuAWuwuUFFqp1leb-1" aria-label="View MyWorkPhoto AI design on Figma" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-figma"></ion-icon> Figma
+      </a>
+    </div>
+    </li>
+    <li class="project-item active" data-filter-item data-category="applications designs">
+      <a href="https://ogno.netlify.app/">
+    <figure class="project-img">
+      <img src="./assets/images/projects/ogno-dashboard.webp" loading="lazy" alt="Ogno Marketing Dashboard project screenshot">
+    </figure></a>
+      <h3 class="project-title">Ogno Marketing Dashboard</h3>
+      <p class="project-description">Marketing dashboard for tracking campaigns, built during my internship at Ogno.</p>
+      <p class="project-category">Complete Build</p>
+      <p class="project-category">Solo Project</p>
+      <p class="project-development">React.js | Strapi.js | MySQL</p>
+      <div class="project-buttons">
+      <a href="https://ogno.netlify.app/" aria-label="Preview Ogno Marketing Dashboard" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="eye-outline"></ion-icon> Preview
+      </a>
+      <a href="https://github.com/oktayshakirov/marketing-dashboard" aria-label="View Ogno Marketing Dashboard on GitHub" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-github"></ion-icon> GitHub
+      </a>
+    </div>
+    </li>
+    <li class="project-item active" data-filter-item data-category="websites">
+      <a href="https://askmed.bayer.com/">
+    <figure class="project-img">
+      <img src="./assets/images/projects/bayer-askmed.webp" loading="lazy" alt="Bayer USA Health App project screenshot">
+    </figure></a>
+      <h3 class="project-title">Bayer USA Health App</h3>
+      <p class="project-description">Medical information portal for Bayer USA, including an AI chatbot integration.</p>
+      <p class="project-category">Frontend</p>
+      <p class="project-category">Team Project</p>
+      <p class="project-development">Drupal | PHP | CSS</p>
+      <div class="project-buttons">
+      <a href="https://askmed.bayer.com/" aria-label="Preview Bayer USA Health App" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="eye-outline"></ion-icon> Preview
+      </a>
+    </div>
+    </li>
+    <li class="project-item active" data-filter-item data-category="websites">
+      <a href="https://enemzet.bg/">
+    <figure class="project-img">
+      <img src="./assets/images/projects/enemzet.webp" loading="lazy" alt="EnEmZet Online Store project screenshot">
+    </figure></a>
+      <h3 class="project-title">EnEmZet Online Store</h3>
+      <p class="project-description">Online store for a Bulgarian company, built with Next.js, TypeScript and MySQL.</p>
+      <p class="project-category">Complete Build</p>
+      <p class="project-category">Solo Project</p>
+      <p class="project-development">Next.js | TypeScript | MySQL</p>
+      <div class="project-buttons">
+      <a href="https://enemzet.bg/" aria-label="Preview EnEmZet Online Store" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="eye-outline"></ion-icon> Preview
+      </a>
+      <a href="https://github.com/En-Em-Zet" aria-label="View EnEmZet Online Store on GitHub" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-github"></ion-icon> GitHub
+      </a>
+    </div>
+    </li>
+    <li class="project-item active" data-filter-item data-category="websites designs">
+      <a href="https://timeazon.netlify.app/">
+    <figure class="project-img">
+      <img src="./assets/images/projects/watch_store.webp" loading="lazy" alt="Timeazon Online Store project screenshot">
+    </figure></a>
+      <h3 class="project-title">Timeazon Online Store</h3>
+      <p class="project-description">Full-stack watch store with a product catalog, cart and checkout.</p>
+      <p class="project-category">Complete Build</p>
+      <p class="project-category">Solo Project · School Project</p>
+      <p class="project-development">React.js | Node.js | MySQL | Sass</p>
+      <div class="project-buttons">
+      <a href="https://timeazon.netlify.app/" aria-label="Preview Timeazon Online Store" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="eye-outline"></ion-icon> Preview
+      </a>
+      <a href="https://github.com/oktayshakirov/timeazon-fullstack" aria-label="View Timeazon Online Store on GitHub" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-github"></ion-icon> GitHub
+      </a>
+    </div>
+    </li>
+    <li class="project-item active" data-filter-item data-category="applications">
+      <a href="https://oktayshakirov.github.io/weather-app/">
+    <figure class="project-img">
+      <img src="./assets/images/projects/weather-app.webp" loading="lazy" alt="Weather App project screenshot">
+    </figure></a>
+      <h3 class="project-title">Weather App</h3>
+      <p class="project-description">Current weather and forecasts for any city using the OpenWeatherMap API.</p>
+      <p class="project-category">Frontend</p>
+      <p class="project-category">Solo Project · School Project</p>
+      <p class="project-development">JavaScript | API's | CSS</p>
+      <div class="project-buttons">
+      <a href="https://oktayshakirov.github.io/weather-app/" aria-label="Preview Weather App" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="eye-outline"></ion-icon> Preview
+      </a>
+      <a href="https://github.com/oktayshakirov/weather-app" aria-label="View Weather App on GitHub" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-github"></ion-icon> GitHub
+      </a>
+    </div>
+    </li>
+    <li class="project-item active" data-filter-item data-category="games">
+      <a href="https://oktayshakirov.github.io/pigletz-matching/">
+    <figure class="project-img">
+      <img src="./assets/images/projects/pigletz-matching.webp" loading="lazy" alt="Pigletz Memory Game project screenshot">
+    </figure></a>
+      <h3 class="project-title">Pigletz Memory Game</h3>
+      <p class="project-description">Card matching memory game featuring the Pigletz characters.</p>
+      <p class="project-category">Frontend</p>
+      <p class="project-category">Solo Project · School Project</p>
+      <p class="project-development">JavaScript | CSS</p>
+      <div class="project-buttons">
+      <a href="https://oktayshakirov.github.io/pigletz-matching/" aria-label="Preview Pigletz Memory Game" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="eye-outline"></ion-icon> Preview
+      </a>
+      <a href="https://github.com/oktayshakirov/pigletz-matching" aria-label="View Pigletz Memory Game on GitHub" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-github"></ion-icon> GitHub
+      </a>
+    </div>
+    </li>
+    <li class="project-item" data-filter-item data-category="archive">
+      <a href="https://github.com/oktayshakirov/team-manager">
+    <figure class="project-img">
+      <img src="./assets/images/projects/team-manager.webp" loading="lazy" alt="Team Management Tool project screenshot">
+    </figure></a>
+      <h3 class="project-title">Team Management Tool</h3>
+      <p class="project-description">Tool for adding employees and organizing them by department.</p>
+      <p class="project-category">Complete Build</p>
+      <p class="project-category">Solo Project · School Project</p>
+      <p class="project-development">PHP | CSV Data | CSS</p>
+      <div class="project-buttons">
+      <a href="#" class="disabled" aria-label="Team Management Tool is no longer online" aria-disabled="true">
+        <ion-icon name="eye-off-outline"></ion-icon> Shut Down
+      </a>
+      <a href="https://github.com/oktayshakirov/team-manager" aria-label="View Team Management Tool on GitHub" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-github"></ion-icon> GitHub
+      </a>
+    </div>
+    </li>
+    <li class="project-item active" data-filter-item data-category="websites designs">
+      <a href="/">
+    <figure class="project-img">
+      <img src="./assets/images/projects/portfolio.webp" loading="lazy" alt="Personal Portfolio project screenshot">
+    </figure></a>
+      <h3 class="project-title">Personal Portfolio</h3>
+      <p class="project-description">This website, built with vanilla JavaScript modules and no framework.</p>
+      <p class="project-category">Frontend</p>
+      <p class="project-category">Solo Project</p>
+      <p class="project-development">JavaScript | CSS | HTML</p>
+      <div class="project-buttons">
+      <a href="/" aria-label="Preview Personal Portfolio" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="eye-outline"></ion-icon> Preview
+      </a>
+      <a href="https://github.com/oktayshakirov/portfolio" aria-label="View Personal Portfolio on GitHub" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-github"></ion-icon> GitHub
+      </a>
+    </div>
+    </li>
+    <li class="project-item" data-filter-item data-category="archive">
+      <a href="https://github.com/oktayshakirov/quiz">
+    <figure class="project-img">
+      <img src="./assets/images/projects/quiz.webp" loading="lazy" alt="Quiz Time project screenshot">
+    </figure></a>
+      <h3 class="project-title">Quiz Time</h3>
+      <p class="project-description">Trivia quiz pages with different input types and a random page generator.</p>
+      <p class="project-category">Frontend</p>
+      <p class="project-category">Solo Project · School Project</p>
+      <p class="project-development">PHP | CSS | HTML</p>
+      <div class="project-buttons">
+      <a href="#" class="disabled" aria-label="Quiz Time is no longer online" aria-disabled="true">
+        <ion-icon name="eye-off-outline"></ion-icon> Shut Down
+      </a>
+      <a href="https://github.com/oktayshakirov/quiz" aria-label="View Quiz Time on GitHub" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-github"></ion-icon> GitHub
+      </a>
+    </div>
+    </li>
+    <li class="project-item" data-filter-item data-category="archive">
+    <figure class="project-img">
+      <img src="./assets/images/projects/berlinew.webp" loading="lazy" alt="BerliNEW Android App project screenshot">
+    </figure>
+      <h3 class="project-title">BerliNEW Android App</h3>
+      <p class="project-description">Android app for newcomers in Berlin with help on paperwork, lifestyle tips and a city guide.</p>
+      <p class="project-category">Complete Build</p>
+      <p class="project-category">Solo Project</p>
+      <p class="project-development">Wordpress | Android SDK</p>
+      <div class="project-buttons">
+      <a href="#" class="disabled" aria-label="BerliNEW Android App is no longer online" aria-disabled="true">
+        <ion-icon name="eye-off-outline"></ion-icon> Shut Down
+      </a>
+    </div>
+    </li>
+            <!-- projects:end -->
           </ul>
 
+          <p class="archive-note" data-archive-note hidden>
+            <span data-archive-count></span> older projects are in the
+            <button class="archive-note-link" data-archive-link type="button">Archive</button>
+          </p>
 
         </section>
 

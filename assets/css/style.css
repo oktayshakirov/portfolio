@@ -1230,6 +1230,7 @@ body.preloader-active .sidebar {
 
 .project-list {
   display: grid;
+  scroll-margin-top: 120px; /* keeps the filters in view */
   grid-template-columns: 1fr;
   gap: 30px;
   margin-bottom: 10px;
@@ -1378,6 +1379,27 @@ body.preloader-active .sidebar {
   text-align: center;
   margin-bottom: 8px;
   padding: 0 10px;
+}
+
+.archive-note {
+  color: var(--light-gray-70);
+  font-size: var(--fs-7);
+  font-weight: var(--fw-300);
+  text-align: center;
+  margin: 20px 0 10px;
+}
+
+.archive-note-link {
+  display: inline;
+  color: inherit;
+  font-size: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: var(--transition-1);
+}
+
+.archive-note-link:hover {
+  color: var(--orange-yellow-crayola);
 }
 
 /**
@@ -2123,6 +2145,7 @@ body.preloader-active .sidebar {
    */
 
   .project-list {
+    scroll-margin-top: 170px; /* the navbar is at the top here */
     grid-template-columns: repeat(3, 1fr);
   }
 
