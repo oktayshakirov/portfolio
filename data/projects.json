@@ -30,7 +30,7 @@
     "category": ["applications"],
     "status": "In Development",
     "type": "Solo Project",
-    "technologies": "React Native | Expo | TypeScript | SQLite | Blender | Python",
+    "technologies": "React Native | SQLite | Blender",
     "image": "./assets/images/projects/muscle-pal.webp",
     "currentlyBuilding": true
   },
@@ -40,7 +40,7 @@
     "category": ["applications"],
     "status": "Complete Build",
     "type": "Solo Project",
-    "technologies": "React Native",
+    "technologies": "React Native | TypeScript | SQLite",
     "image": "./assets/images/projects/moment-tracker.webp",
     "links": {
       "ios": "https://apps.apple.com/de/app/moment-tracker-life-events/id6777827650?l=en-GB",
@@ -53,7 +53,7 @@
     "category": ["applications"],
     "status": "Complete Build",
     "type": "Solo Project",
-    "technologies": "React Native",
+    "technologies": "React Native | Expo | Cloudflare",
     "image": "./assets/images/projects/drone-pal.webp",
     "links": {
       "ios": "https://apps.apple.com/de/app/drone-pal/id6760303630?l=en-GB",
@@ -66,7 +66,7 @@
     "category": ["applications", "games"],
     "status": "Complete Build",
     "type": "Solo Project",
-    "technologies": "React Native",
+    "technologies": "React Native | Expo | TypeScript",
     "image": "./assets/images/projects/love-swipe.webp",
     "links": {
       "ios": "https://apps.apple.com/de/app/love-swipe-truth-or-dare/id6757429065?l=en-GB",
@@ -92,7 +92,7 @@
     "category": ["applications", "games"],
     "status": "Complete Build",
     "type": "Solo Project",
-    "technologies": "React Native",
+    "technologies": "React Native | TypeScript",
     "image": "./assets/images/projects/shape-beats.webp",
     "links": {
       "ios": "https://apps.apple.com/us/app/shape-beats/id6751116257",
@@ -105,7 +105,7 @@
     "category": ["applications"],
     "status": "Complete Build",
     "type": "Solo Project",
-    "technologies": "React Native | TypeScript | Firebase",
+    "technologies": "React Native | Expo | Firebase",
     "image": "./assets/images/projects/cryptowiki-app.webp",
     "links": {
       "ios": "https://apps.apple.com/de/app/crypto-wiki/id6742765176",
@@ -118,7 +118,7 @@
     "category": ["applications"],
     "status": "Complete Build",
     "type": "Solo Project",
-    "technologies": "React Native | TypeScript | Firebase",
+    "technologies": "React Native | Expo | Firebase",
     "image": "./assets/images/projects/tinnitushelp-app.webp",
     "links": {
       "ios": "https://apps.apple.com/de/app/tinnitushelp-me/id6741688965?l=en-GB",

@@ -150,7 +150,8 @@ export const generateCurrentlyBuildingHTML = (project) => {
         <p class="building-badge"><span class="building-dot" aria-hidden="true"></span> Currently Building</p>
         <h3 class="h3 building-title">${title}</h3>
         ${description ? `<p class="building-text">${description}</p>` : ""}
-        <p class="building-tech">${technologies}${type ? ` · ${type}` : ""}</p>
+        ${type ? `<p class="building-tech">${type}</p>` : ""}
+        <p class="building-tech">${technologies}</p>
         ${generateProjectButtonsHTML(title, links)}
       </div>
     </div>

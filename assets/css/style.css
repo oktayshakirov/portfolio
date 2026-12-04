@@ -642,19 +642,6 @@ body.preloader-active .sidebar {
   opacity: 0.8;
 }
 
-.support-text {
-  color: var(--light-gray);
-  font-size: var(--fs-6);
-  font-weight: var(--fw-300);
-  line-height: 1.6;
-  text-align: center;
-  margin-top: 10px;
-}
-
-.support-links {
-  margin-bottom: 0;
-}
-
 /*-----------------------------------*\
   #NAVBAR
 \*-----------------------------------*/
