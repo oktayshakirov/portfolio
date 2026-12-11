@@ -1,5 +1,16 @@
 [
   {
+    "title": "OktAI",
+    "categories": ["YouTube Channel", "Building with AI"],
+    "description": "My own YouTube channel about building real things with AI. I test the ideas on camera, from a 30-day AI trading challenge to audiobooks made with AI, and show what worked and what didn't. Every prompt from the videos is free on my prompts page.",
+    "image": "./assets/images/projects/oktai.webp",
+    "alt": "OktAI YouTube channel",
+    "links": {
+      "prompts": "./prompts/",
+      "youtube": "https://www.youtube.com/@okt-ai"
+    }
+  },
+  {
     "title": "Faceless AI Channels",
     "categories": ["AI Video", "Content Automation"],
     "description": "I run faceless YouTube channels for Tinnitus Help and The Crypto Wiki. My own pipelines turn articles into scripts, voiceovers and edited videos, from long explainers to Shorts, with thumbnails and metadata ready to publish.",
@@ -21,12 +32,11 @@
   {
     "title": "Audiobooks",
     "categories": ["Audiobooks", "Publishing"],
-    "description": "I publish audiobooks on different topics, each one turning a complex subject into a clear, easy listen you can follow on a walk, a commute or at the gym. The library is growing, with new titles coming soon.",
+    "description": "I write and publish short audiobooks, each one turning a complex subject into a clear, easy listen of about an hour you can follow on a walk, a commute or at the gym. Six titles so far, from tinnitus and crypto to job hunting and sleep, on Spotify and Google Play.",
     "image": "./assets/images/projects/audiobooks.webp",
     "alt": "Audiobooks",
     "links": {
-      "spotify": "https://open.spotify.com/show/5L3CgtyFC83zbayVI9LSKU",
-      "googlePlay": "https://play.google.com/store/audiobooks/details?id=AQAAAEBGeRs5TM"
+      "audiobooks": "./audiobooks/"
     }
   },
   {

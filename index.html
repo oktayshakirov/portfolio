@@ -1159,14 +1159,14 @@
           <!-- Experience and education loaded dynamically from data/experience.json -->
         </div>
 
-        <div class="certificates-list">
+        <div class="certificates-list" id="certificates-list">
           <!-- Certificates loaded dynamically from data/certificates.json -->
         </div>
 
-        <p class="resume-note">
-          Need my CV as a PDF?
-          <button class="resume-note-link" data-nav-link data-target-section="contact" type="button">Get in touch</button>
-          and I'll send it over.
+        <p class="archive-note certificates-note" data-certificates-note hidden>
+          <span data-certificates-collapsed><span data-certificates-count></span> more certificates in office software, soft skills and marketing.</span>
+          <span data-certificates-expanded hidden>Showing all certificates.</span>
+          <button class="archive-note-link" data-certificates-toggle type="button" aria-controls="certificates-list" aria-expanded="false">Show all</button>
         </p>
 
 

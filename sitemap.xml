@@ -48,6 +48,14 @@
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
+  <!-- audiobooks:start -->
+  <url>
+    <loc>https://oktayshakirov.com/audiobooks/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <!-- audiobooks:end -->
   <!-- prompts:start -->
   <url>
     <loc>https://oktayshakirov.com/prompts/</loc>

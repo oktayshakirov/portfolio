@@ -1,6 +1,6 @@
 # Portfolio
 
-My personal portfolio at [oktayshakirov.com](https://oktayshakirov.com). A fully responsive single-page site built with plain HTML, CSS and JavaScript modules. No framework: most content lives in JSON files. Projects and prompts are written into the pages by two small scripts, the rest is rendered in the browser.
+My personal portfolio at [oktayshakirov.com](https://oktayshakirov.com). A fully responsive single-page site built with plain HTML, CSS and JavaScript modules. No framework: most content lives in JSON files. Projects, prompts and audiobooks are written into the pages by three small scripts, the rest is rendered in the browser.
 
 <p align="center">
   <a href="https://oktayshakirov.com">
@@ -49,8 +49,10 @@ assets/fonts/                Self-hosted Poppins
 assets/vendor/ionicons/      Self-hosted Ionicons 7.4.0 (only the icons in use, see below)
 privacy-policy/              App privacy policies
 prompts/                     Free prompts: the catalogue and one page per prompt (built, see Prompts)
+audiobooks/                  All my audiobooks on one page (built, see Audiobooks)
 scripts/build-projects.mjs   Writes the project cards into index.html
 scripts/build-prompts.mjs    Builds prompts/ and the prompts block in sitemap.xml
+scripts/build-audiobooks.mjs Builds audiobooks/ and the audiobooks block in sitemap.xml
 sitemap.xml, robots.txt      Search engines
 CNAME                        Custom domain for GitHub Pages
 ```
@@ -61,6 +63,7 @@ CNAME                        Custom domain for GitHub Pages
 | --- | --- |
 | `data/projects.json` | Projects tab (run the build after editing, see [Projects](#projects)) |
 | `data/sideworks.json` | Side Projects tab |
+| `data/audiobooks.json` | The `/audiobooks/` page (built, see Audiobooks) |
 | `data/experience.json` | Experience and education in the Resume tab |
 | `data/certificates.json` | Certificates in the Resume tab |
 | `data/technologies.json` | "Development Skills" icons on the About tab (`name`, `image`, `alt`) |
@@ -127,14 +130,24 @@ It needs Node 22.7 or newer and nothing to install. Each project looks like this
 
 ### Side projects
 
-Side projects have `title`, `categories` (a list of labels), `description`, `image`, `alt` and `links`. Supported links are `website`, `github`, `youtube`, `tiktok`, `instagram`, `spotify`, `googlePlay`, `adobeStock` and `shutterstock`. `github`, `youtube` and `tiktok` can also be a list of `{ "url": "...", "label": "..." }` to show several buttons.
+Side projects have `title`, `categories` (a list of labels), `description`, `image`, `alt` and `links`. Supported links are `website`, `github`, `youtube`, `tiktok`, `instagram`, `spotify`, `googlePlay`, `adobeStock` and `shutterstock`. `github`, `youtube` and `tiktok` can also be a list of `{ "url": "...", "label": "..." }` to show several buttons. Two links stay on the site: `prompts` (a "Free AI Skills" button, `"./prompts/"`, always shown first) and `audiobooks` (a "See All Audiobooks" button, `"./audiobooks/"`).
+
+### Audiobooks
+
+`/audiobooks/` lists every audiobook from `data/audiobooks.json` in the order of the file (newest first), kept out of the navbar like `/prompts/`. There is no page per book: each card links to the stores. To add or edit a book, change `data/audiobooks.json`, then build:
+
+```bash
+node scripts/build-audiobooks.mjs
+```
+
+Each book has `title`, `subtitle`, `topic`, `runtime` (for example `"58 min"`), `cover` (a square WebP in `assets/images/audiobooks/`, 400 px is enough) and `links` with `spotify` and/or `googlePlay`. A book shows a button for each store it has, and its cover opens the first one. The page also carries structured data (an ItemList of Audiobook entries).
 
 ### Resume
 
 `experience.json` and `certificates.json` are lists of groups. Each group has a `group` title, an Ionicons `icon` (see [Icons](#icons)) and `items`:
 
 - Experience: `title`, `organization` (optional), `period`, `description`
-- Certificates: `title`, `issuer`, `image`
+- Certificates: `title`, `issuer`, `image`. Add `"archived": true` to hide a certificate behind the "Show all" line under the list. Keep archived certificates in the last group: they open downward from that line, and a group whose certificates are all archived is hidden with them
 
 ## Using this portfolio as a template
 

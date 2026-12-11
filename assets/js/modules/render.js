@@ -213,8 +213,12 @@ export const generateTechnologyHTML = (tech) => {
  * @returns {string} HTML string
  */
 export const generateTimelineGroupHTML = (group, generateItemHTML) => {
+  // A group whose items are all archived stays hidden with them
+  const archived =
+    group.items.length > 0 && group.items.every((item) => item.archived);
+
   return `
-    <section class="timeline">
+    <section class="timeline"${archived ? " data-archived hidden" : ""}>
       <div class="title-wrapper">
         <div class="icon-box">
           <ion-icon name="${group.icon}"></ion-icon>
@@ -248,12 +252,13 @@ export const generateExperienceHTML = (item) => {
 
 /**
  * Generate certificate HTML from certificate data
+ * "archived": true hides it until the visitor asks to see all certificates.
  * @param {Object} cert - Certificate data object
  * @returns {string} HTML string
  */
 export const generateCertificateHTML = (cert) => {
   return `
-    <li class="timeline-item">
+    <li class="timeline-item"${cert.archived ? " data-archived hidden" : ""}>
       <h4 class="h4 timeline-item-title">${cert.title}</h4>
       <p class="timeline-text">${cert.issuer}</p>
       <div class="certificate-container">
@@ -299,6 +304,14 @@ export const generateSideworkHTML = (sidework) => {
   if (links) {
     const buttonLinks = [];
 
+    // Free AI skills first: on OktAI it is the main button, YouTube second
+    if (links.prompts) {
+      buttonLinks.push(`
+        <a href="${links.prompts}" aria-label="Free AI skills from the ${title} videos">
+          <ion-icon name="hardware-chip-outline"></ion-icon> Free AI Skills
+        </a>
+      `);
+    }
     if (links.website) {
       buttonLinks.push(`
         <a href="${links.website}" aria-label="Visit ${title}" target="_blank" rel="noopener noreferrer">
@@ -348,6 +361,13 @@ export const generateSideworkHTML = (sidework) => {
         </a>
       `);
       });
+    }
+    if (links.audiobooks) {
+      buttonLinks.push(`
+        <a href="${links.audiobooks}">
+          <ion-icon name="book-outline"></ion-icon> See All Audiobooks
+        </a>
+      `);
     }
     if (links.spotify) {
       buttonLinks.push(`
