@@ -15,7 +15,6 @@ import { initAnalytics } from "./modules/analytics.js";
 import { initAttribution } from "./modules/attribution.js";
 import {
   loadTechnologies,
-  loadExperience,
   loadCertificates,
   loadSideworks,
   loadSocials,
@@ -59,7 +58,6 @@ const init = () => {
   // Load dynamic content from JSON. Each loader also sets up the behavior of
   // its content (tech scrolling, certificate links) once rendered.
   loadTechnologies().catch(console.error);
-  loadExperience().catch(console.error);
   loadCertificates().catch(console.error);
   loadSideworks().catch(console.error);
   

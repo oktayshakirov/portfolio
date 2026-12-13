@@ -14,8 +14,8 @@ My personal portfolio at [oktayshakirov.com](https://oktayshakirov.com). A fully
 
 ## Features
 
-- Tabs for About, Projects, Side Projects, Resume and Contact, each with a shareable link (for example [oktayshakirov.com/#resume](https://oktayshakirov.com/#resume))
-- Projects, side projects, resume, certificates, skills and social links come from `data/*.json`
+- Tabs for About, Projects, Side Projects, Certificates and Contact, each with a shareable link (for example [oktayshakirov.com/#certificates](https://oktayshakirov.com/#certificates))
+- Projects, side projects, certificates, skills and social links come from `data/*.json`
 - Highlights that update themselves: years of experience and public GitHub repositories in the browser, apps in the stores, live websites and free prompts when the scripts run
 - GitHub contribution calendar
 - Project filter by category and a "Currently Building" card for work in progress
@@ -64,8 +64,7 @@ CNAME                        Custom domain for GitHub Pages
 | `data/projects.json` | Projects tab (run the build after editing, see [Projects](#projects)) |
 | `data/sideworks.json` | Side Projects tab |
 | `data/audiobooks.json` | The `/audiobooks/` page (built, see Audiobooks) |
-| `data/experience.json` | Experience and education in the Resume tab |
-| `data/certificates.json` | Certificates in the Resume tab |
+| `data/certificates.json` | Certificates in the Certificates tab |
 | `data/technologies.json` | "Development Skills" icons on the About tab (`name`, `image`, `alt`) |
 | `data/socials.json` | Social links in the sidebar and Contact tab (`icon` is an Ionicons name, see [Icons](#icons)) |
 
@@ -142,12 +141,9 @@ node scripts/build-audiobooks.mjs
 
 Each book has `title`, `subtitle`, `topic`, `runtime` (for example `"58 min"`), `cover` (a square WebP in `assets/images/audiobooks/`, 400 px is enough) and `links` with `spotify` and/or `googlePlay`. A book shows a button for each store it has, and its cover opens the first one. The page also carries structured data (an ItemList of Audiobook entries).
 
-### Resume
+### Certificates
 
-`experience.json` and `certificates.json` are lists of groups. Each group has a `group` title, an Ionicons `icon` (see [Icons](#icons)) and `items`:
-
-- Experience: `title`, `organization` (optional), `period`, `description`
-- Certificates: `title`, `issuer`, `image`. Add `"archived": true` to hide a certificate behind the "Show all" line under the list. Keep archived certificates in the last group: they open downward from that line, and a group whose certificates are all archived is hidden with them
+`certificates.json` is a list of groups. Each group has a `group` title, an Ionicons `icon` (see [Icons](#icons)) and `items`: `title`, `issuer`, `image`. Add `"archived": true` to hide a certificate behind the "Show all" line under the list. Keep archived certificates in the last group: they open downward from that line, and a group whose certificates are all archived is hidden with them
 
 ## Using this portfolio as a template
 

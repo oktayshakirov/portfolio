@@ -207,7 +207,7 @@ export const generateTechnologyHTML = (tech) => {
 };
 
 /**
- * Generate a titled timeline group (experience, education, certificates)
+ * Generate a titled timeline group (certificates)
  * @param {Object} group - Group with group, icon and items
  * @param {Function} generateItemHTML - Renders a single item
  * @returns {string} HTML string
@@ -229,24 +229,6 @@ export const generateTimelineGroupHTML = (group, generateItemHTML) => {
         ${group.items.map(generateItemHTML).join("")}
       </ol>
     </section>
-  `;
-};
-
-/**
- * Generate experience or education timeline item HTML
- * Leave out "organization" to show only the role and period.
- * @param {Object} item - Experience data object
- * @returns {string} HTML string
- */
-export const generateExperienceHTML = (item) => {
-  const meta = [item.organization, item.period].filter(Boolean).join(" · ");
-
-  return `
-    <li class="timeline-item">
-      <h4 class="h4 timeline-item-title">${item.title}</h4>
-      <span>${meta}</span>
-      <p class="timeline-text">${item.description}</p>
-    </li>
   `;
 };
 

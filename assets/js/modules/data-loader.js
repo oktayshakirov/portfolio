@@ -6,7 +6,6 @@
 import {
   generateTechnologyHTML,
   generateCertificateHTML,
-  generateExperienceHTML,
   generateTimelineGroupHTML,
   generateSideworkHTML,
   generateSideworkColumnsHTML,
@@ -135,28 +134,6 @@ export const loadTechnologies = async () => {
   } catch (error) {
     console.error("Error loading technologies:", error);
     showErrorState(container, "Failed to load technologies.", loadTechnologies);
-  }
-};
-
-/**
- * Load and render experience and education
- */
-export const loadExperience = async () => {
-  const container = document.querySelector(".experience-list");
-  if (!container) return;
-
-  try {
-    const response = await fetch("./data/experience.json");
-    if (!response.ok) {
-      throw new Error(`HTTP error! status: ${response.status}`);
-    }
-
-    const experienceGroups = await response.json();
-    container.innerHTML = experienceGroups
-      .map((group) => generateTimelineGroupHTML(group, generateExperienceHTML))
-      .join("");
-  } catch (error) {
-    console.error("Error loading experience:", error);
   }
 };
 
