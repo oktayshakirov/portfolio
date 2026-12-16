@@ -59,8 +59,14 @@
   <!-- prompts:start -->
   <url>
     <loc>https://oktayshakirov.com/prompts/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://oktayshakirov.com/prompts/ai-song-skill/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
