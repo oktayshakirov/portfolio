@@ -1,24 +1,8 @@
 [
   {
-    "name": "HTML",
-    "image": "./assets/images/html.webp",
-    "alt": "HTML"
-  },
-  { "name": "CSS", "image": "./assets/images/css.webp", "alt": "CSS" },
-  {
-    "name": "JavaScript",
-    "image": "./assets/images/java-script.webp",
-    "alt": "JavaScript"
-  },
-  {
     "name": "TypeScript",
     "image": "./assets/images/typescript.webp",
     "alt": "TypeScript"
-  },
-  {
-    "name": "React Native",
-    "image": "./assets/images/react-native.webp",
-    "alt": "React Native"
   },
   {
     "name": "React",
@@ -31,11 +15,20 @@
     "alt": "Next.js"
   },
   {
+    "name": "React Native",
+    "image": "./assets/images/react-native.webp",
+    "alt": "React Native"
+  },
+  {
     "name": "Node.js",
     "image": "./assets/images/node.webp",
     "alt": "Node.js"
   },
-  { "name": "PHP", "image": "./assets/images/php.webp", "alt": "PHP" },
+  {
+    "name": "JavaScript",
+    "image": "./assets/images/java-script.webp",
+    "alt": "JavaScript"
+  },
   {
     "name": "Claude",
     "image": "./assets/images/claude.webp",
@@ -46,16 +39,25 @@
     "image": "./assets/images/openai.webp",
     "alt": "OpenAI"
   },
-  { "name": "n8n", "image": "./assets/images/n8n.webp", "alt": "n8n" },
+  {
+    "name": "n8n",
+    "image": "./assets/images/n8n.webp",
+    "alt": "n8n"
+  },
   {
     "name": "MySQL",
     "image": "./assets/images/mysql.webp",
     "alt": "MySQL"
   },
   {
-    "name": "Shopify",
-    "image": "./assets/images/shopify.webp",
-    "alt": "Shopify"
+    "name": "Git",
+    "image": "./assets/images/git.webp",
+    "alt": "Git"
+  },
+  {
+    "name": "Docker",
+    "image": "./assets/images/docker.webp",
+    "alt": "Docker"
   },
   {
     "name": "Linux",
@@ -63,24 +65,13 @@
     "alt": "Linux"
   },
   {
-    "name": "Wordpress",
-    "image": "./assets/images/wordpress.webp",
-    "alt": "Wordpress"
-  },
-  { "name": "Git", "image": "./assets/images/git.webp", "alt": "Git" },
-  {
-    "name": "Docker",
-    "image": "./assets/images/docker.webp",
-    "alt": "Docker"
+    "name": "Figma",
+    "image": "./assets/images/figma.webp",
+    "alt": "Figma"
   },
   {
     "name": "Unity",
     "image": "./assets/images/unity.webp",
     "alt": "Unity"
-  },
-  {
-    "name": "Figma",
-    "image": "./assets/images/figma.webp",
-    "alt": "Figma"
   }
 ]

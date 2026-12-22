@@ -1,13 +1,8 @@
 [
   {
-    "group": "Technical Competence",
+    "group": "Courses",
     "icon": "desktop-outline",
     "items": [
-      {
-        "title": "Computer Science Degree: Software Development",
-        "issuer": "IHK Berlin",
-        "image": "./assets/images/certificates/ausbildung.webp"
-      },
       {
         "title": "TypeScript Essentials",
         "issuer": "LinkedIn Learning",

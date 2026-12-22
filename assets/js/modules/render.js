@@ -207,45 +207,40 @@ export const generateTechnologyHTML = (tech) => {
 };
 
 /**
- * Generate a titled timeline group (certificates)
- * @param {Object} group - Group with group, icon and items
- * @param {Function} generateItemHTML - Renders a single item
+ * Generate a titled group of certificates
+ * A group whose items are all archived stays hidden with them.
+ * @param {Object} group - { group, icon, items }
  * @returns {string} HTML string
  */
-export const generateTimelineGroupHTML = (group, generateItemHTML) => {
-  // A group whose items are all archived stays hidden with them
+export const generateCertificateGroupHTML = (group) => {
   const archived =
     group.items.length > 0 && group.items.every((item) => item.archived);
 
   return `
-    <section class="timeline"${archived ? " data-archived hidden" : ""}>
-      <div class="title-wrapper">
-        <div class="icon-box">
-          <ion-icon name="${group.icon}"></ion-icon>
-        </div>
-        <h3 class="h3">${group.group}</h3>
-      </div>
-      <ol class="timeline-list">
-        ${group.items.map(generateItemHTML).join("")}
-      </ol>
+    <section class="cert-group"${archived ? " data-archived hidden" : ""}>
+      <h4 class="cert-group-title">
+        <ion-icon name="${group.icon}" aria-hidden="true"></ion-icon> ${group.group}
+      </h4>
+      <ul class="cert-list">
+        ${group.items.map(generateCertificateHTML).join("")}
+      </ul>
     </section>
   `;
 };
 
 /**
- * Generate certificate HTML from certificate data
+ * Generate one certificate as a compact link that opens its image
  * "archived": true hides it until the visitor asks to see all certificates.
  * @param {Object} cert - Certificate data object
  * @returns {string} HTML string
  */
 export const generateCertificateHTML = (cert) => {
   return `
-    <li class="timeline-item"${cert.archived ? " data-archived hidden" : ""}>
-      <h4 class="h4 timeline-item-title">${cert.title}</h4>
-      <p class="timeline-text">${cert.issuer}</p>
-      <div class="certificate-container">
-        <img src="${cert.image}" alt="${cert.title} Certificate" loading="lazy">
-      </div>
+    <li class="cert-item"${cert.archived ? " data-archived hidden" : ""}>
+      <a class="cert-link" href="${cert.image}" target="_blank" rel="noopener noreferrer">
+        <span class="cert-title">${cert.title}</span>
+        <span class="cert-issuer">${cert.issuer}</span>
+      </a>
     </li>
   `;
 };

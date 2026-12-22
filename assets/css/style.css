@@ -580,7 +580,7 @@ body.preloader-active .sidebar {
   margin-bottom: 2px;
 }
 
-.contact-info :is(.contact-link, time, address) {
+.contact-info :is(.contact-link, .contact-text, time, address) {
   color: var(--white-2);
   font-size: var(--fs-7);
 }
@@ -954,79 +954,6 @@ body.preloader-active .sidebar {
 }
 
 /**
- * education and experience 
- */
-
-.timeline {
-  margin-bottom: 30px;
-}
-
-.timeline .title-wrapper {
-  display: flex;
-  align-items: center;
-  gap: 15px;
-  margin-bottom: 25px;
-}
-
-.timeline-list {
-  font-size: var(--fs-6);
-  margin-left: 45px;
-}
-
-.timeline-item {
-  position: relative;
-}
-
-.timeline-item:not(:last-child) {
-  margin-bottom: 20px;
-}
-
-.timeline-item-title {
-  font-size: var(--fs-6);
-  line-height: 1.3;
-  margin-bottom: 7px;
-}
-
-.timeline-list span {
-  color: var(--vegas-gold);
-  font-weight: var(--fw-400);
-  line-height: 1.6;
-}
-
-.timeline-item:not(:last-child)::before {
-  content: "";
-  position: absolute;
-  top: -25px;
-  left: -30px;
-  width: 1px;
-  height: calc(100% + 50px);
-  background: var(--jet);
-}
-
-.timeline-item::after {
-  content: "";
-  position: absolute;
-  top: 5px;
-  left: -33px;
-  height: 6px;
-  width: 6px;
-  background: var(--text-gradient-yellow);
-  border-radius: 50%;
-  box-shadow: 0 0 0 4px var(--jet);
-}
-
-.timeline-text {
-  color: var(--light-gray);
-  font-weight: var(--fw-300);
-  line-height: 1.6;
-}
-
-.timeline-list span {
-  display: block;
-  margin-bottom: 5px;
-}
-
-/**
  * Languages section
  */
 
@@ -1375,9 +1302,109 @@ body.preloader-active .sidebar {
   color: var(--orange-yellow-crayola);
 }
 
-/* archived certificates, shown with "Show all" under the certificates */
+/**
+ * Education & Certificates (About). Certificates are compact links to their
+ * images; archived ones show with "Show all".
+ */
+
+.education {
+  margin-top: 30px;
+}
+
+.education-title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.education-card.content-card {
+  padding: 22px;
+}
+
+.education-main {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.education-main .icon-box {
+  flex-shrink: 0;
+}
+
+.education-degree {
+  font-size: var(--fs-5);
+  line-height: 1.3;
+  margin-bottom: 4px;
+}
+
+.education-meta {
+  color: var(--light-gray-70);
+  font-size: var(--fs-7);
+  font-weight: var(--fw-300);
+  margin-bottom: 6px;
+}
+
+.education-link,
+.cert-link {
+  color: var(--light-gray);
+  transition: var(--transition-1);
+}
+
+.education-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--fs-7);
+}
+
+.education-link:hover,
+.cert-link:hover .cert-title {
+  color: var(--orange-yellow-crayola);
+}
+
+.certificates-list {
+  border-top: 1px solid var(--jet);
+  margin-top: 20px;
+  padding-top: 18px;
+  display: grid;
+  gap: 18px;
+}
+
+.cert-group-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--orange-yellow-crayola);
+  font-size: var(--fs-7);
+  font-weight: var(--fw-500);
+  margin-bottom: 10px;
+}
+
+.cert-list {
+  display: grid;
+  gap: 10px 24px;
+}
+
+.cert-link {
+  display: block;
+  line-height: 1.35;
+}
+
+.cert-title {
+  display: block;
+  color: var(--white-2);
+  font-size: var(--fs-6);
+  transition: var(--transition-1);
+}
+
+.cert-issuer {
+  display: block;
+  color: var(--light-gray-70);
+  font-size: var(--fs-8);
+  font-weight: var(--fw-300);
+}
+
 .certificates-note {
-  margin: 0 0 25px;
+  margin: 18px 0 0;
 }
 
 .certificates-list [data-archived]:not([hidden]) {
@@ -1391,9 +1418,10 @@ body.preloader-active .sidebar {
   }
 }
 
-/* no timeline line runs on past the last certificate that is shown */
-.timeline-item:not(:has(~ .timeline-item:not([hidden])))::before {
-  content: none;
+@media (min-width: 580px) {
+  .cert-list {
+    grid-template-columns: 1fr 1fr;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1885,23 +1913,6 @@ body.preloader-active .sidebar {
     min-width: calc(33.33% - 35px);
   }
 
-  /**
-   * #RESUME
-   */
-
-  .timeline-list {
-    margin-left: 65px;
-  }
-
-  .timeline-item:not(:last-child)::before {
-    left: -40px;
-  }
-
-  .timeline-item::after {
-    height: 8px;
-    width: 8px;
-    left: -43px;
-  }
 
   .languages-item:not(:last-child) {
     margin-bottom: 25px;
@@ -2253,7 +2264,7 @@ body.preloader-active .sidebar {
     text-overflow: ellipsis;
   }
 
-  .contact-info :is(.contact-link, time, address) {
+  .contact-info :is(.contact-link, .contact-text, time, address) {
     --fs-7: 14px;
     font-weight: var(--fw-300);
   }
@@ -2263,13 +2274,6 @@ body.preloader-active .sidebar {
     opacity: 0;
   }
 
-  /**
-	 * RESUME
-	 */
-
-  .timeline-text {
-    max-width: 700px;
-  }
 }
 
 /**
@@ -2507,40 +2511,6 @@ html.calendly-modal-open body {
 }
 .copy-button:hover {
   background-color: hsl(195, 35%, 22%);
-}
-
-/* Certificates Container */
-
-.certificate-container {
-  position: relative;
-  display: inline-block;
-  padding: 5px;
-  border: 10px solid black;
-  box-sizing: border-box;
-}
-
-.certificate-container img {
-  display: block;
-  width: 220px;
-  height: auto;
-}
-
-.certificate-container:hover img {
-  transform: scale(1.05);
-  cursor: zoom-in;
-  transition: transform 0.5s ease;
-}
-
-.certificate-container:hover::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  border: 1px solid #000;
-  pointer-events: none;
-  box-sizing: border-box;
 }
 
 .store-badges-container {

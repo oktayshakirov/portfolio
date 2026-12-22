@@ -11,7 +11,7 @@ export const initStructuredData = () => {
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Oktay Shakirov",
-    "jobTitle": "Full-Stack & Mobile Developer",
+    "jobTitle": "Product Engineer",
     "url": "https://oktayshakirov.com",
     "sameAs": [
       "https://github.com/oktayshakirov",

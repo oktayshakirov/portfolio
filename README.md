@@ -14,7 +14,7 @@ My personal portfolio at [oktayshakirov.com](https://oktayshakirov.com). A fully
 
 ## Features
 
-- Tabs for About, Projects, Side Projects, Certificates and Contact, each with a shareable link (for example [oktayshakirov.com/#certificates](https://oktayshakirov.com/#certificates))
+- Tabs for About, Projects, Side Projects and Contact, each with a shareable link (for example [oktayshakirov.com/#projects](https://oktayshakirov.com/#projects)); education and certificates sit at the end of About, and old `#certificates` links still open the site
 - Projects, side projects, certificates, skills and social links come from `data/*.json`
 - Highlights that update themselves: years of experience and public GitHub repositories in the browser, apps in the stores, live websites and free prompts when the scripts run
 - GitHub contribution calendar

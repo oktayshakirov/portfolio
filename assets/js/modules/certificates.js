@@ -1,35 +1,13 @@
 /**
  * Certificates Module
- * Handles certificate image click events and the "Show all" toggle for
- * archived certificates
+ * The certificates in About are plain links to their images. This handles the
+ * "Show all" toggle for the archived ones.
  */
 
 /**
- * Initialize certificate image click handlers
+ * Set up the certificates once they are rendered
  */
 export const initCertificates = () => {
-  const certificateImages = document.querySelectorAll(
-    ".certificate-container img"
-  );
-
-  certificateImages.forEach((img) => {
-    img.addEventListener("click", () => {
-      window.open(img.src, "_blank");
-    });
-    img.style.cursor = "pointer";
-    img.setAttribute("role", "button");
-    img.setAttribute("tabindex", "0");
-    img.setAttribute("aria-label", "Open certificate in new window");
-
-    // Keyboard support
-    img.addEventListener("keydown", (e) => {
-      if (e.key === "Enter" || e.key === " ") {
-        e.preventDefault();
-        window.open(img.src, "_blank");
-      }
-    });
-  });
-
   initArchivedCertificates();
 };
 
@@ -42,7 +20,7 @@ const initArchivedCertificates = () => {
   const list = document.querySelector(".certificates-list");
   if (!note || !list) return;
 
-  const archivedItems = list.querySelectorAll(".timeline-item[data-archived]");
+  const archivedItems = list.querySelectorAll(".cert-item[data-archived]");
   const archived = list.querySelectorAll("[data-archived]");
   if (archivedItems.length === 0) return;
 

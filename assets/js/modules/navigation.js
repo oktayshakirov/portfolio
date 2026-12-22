@@ -2,15 +2,15 @@
  * Navigation Module
  * All pages are stacked into one continuous scroll. The navbar follows the
  * page you are reading, clicking a navbar link scrolls to that page, and the
- * URL keeps a shareable hash (e.g. oktayshakirov.com/#certificates opens the Certificates
+ * URL keeps a shareable hash (e.g. oktayshakirov.com/#projects opens the Projects
  * page directly). Back and forward move between the pages you clicked.
  */
 
 const DEFAULT_SECTION = "about";
 
-// Old hashes that still open their page after a rename, so links already
-// shared (CVs, applications) keep working
-const SECTION_ALIASES = { resume: "certificates" };
+// Old hashes that still open a page after a rename or a move, so links already
+// shared (CVs, applications) keep working. Certificates live in About now.
+const SECTION_ALIASES = { resume: "about", certificates: "about" };
 
 // A page counts as the one being read once its top passes this line
 // (a share of the viewport height, measured from the top).

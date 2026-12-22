@@ -5,8 +5,7 @@
 
 import {
   generateTechnologyHTML,
-  generateCertificateHTML,
-  generateTimelineGroupHTML,
+  generateCertificateGroupHTML,
   generateSideworkHTML,
   generateSideworkColumnsHTML,
   generateSocialHTML,
@@ -152,7 +151,7 @@ export const loadCertificates = async () => {
 
     const certificateGroups = await response.json();
     container.innerHTML = certificateGroups
-      .map((group) => generateTimelineGroupHTML(group, generateCertificateHTML))
+      .map(generateCertificateGroupHTML)
       .join("");
 
     initCertificates();

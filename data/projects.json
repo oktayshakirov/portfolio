@@ -1,53 +1,5 @@
 [
   {
-    "title": "Shake to AI",
-    "description": "An open-source Android app that starts a live AI voice conversation with a shake.",
-    "category": ["applications", "ai"],
-    "status": "Complete Build",
-    "type": "Solo Project",
-    "technologies": "Kotlin | WebRTC | OpenAI API",
-    "image": "./assets/images/projects/shake-to-ai.webp",
-    "links": {
-      "github": "https://github.com/oktayshakirov/shake-to-ai"
-    }
-  },
-  {
-    "title": "Fungi vs Bacteria Mobile Game",
-    "description": "A 3D mobile game built in Unity, with models and animations made in Blender. Available on the App Store and Google Play.",
-    "category": ["games"],
-    "status": "Complete Build",
-    "type": "Solo Project",
-    "technologies": "Unity | C# | Blender",
-    "image": "./assets/images/projects/fungi-vs-bacteria.webp",
-    "links": {
-      "ios": "https://apps.apple.com/us/app/fungi-vs-bacteria/id6815334040",
-      "android": "https://play.google.com/store/apps/details?id=com.shadev.fungivsbacteria"
-    }
-  },
-  {
-    "title": "Muscle Pal",
-    "description": "Offline-first workout app: tap a muscle on the body map to find exercises, then follow looping 3D animations of correct form with the worked muscles highlighted. Animations come from my own Blender pipeline. Includes workout logging, recovery tracking and home screen widgets. Coming to the App Store and Google Play.",
-    "category": ["applications"],
-    "status": "In Development",
-    "type": "Solo Project",
-    "technologies": "React Native | SQLite | Blender",
-    "image": "./assets/images/projects/muscle-pal.webp",
-    "currentlyBuilding": true
-  },
-  {
-    "title": "Moment Tracker App",
-    "description": "Turns meaningful dates into live countdowns and \"days since\" trackers for life events.",
-    "category": ["applications"],
-    "status": "Complete Build",
-    "type": "Solo Project",
-    "technologies": "React Native | TypeScript | SQLite",
-    "image": "./assets/images/projects/moment-tracker.webp",
-    "links": {
-      "ios": "https://apps.apple.com/de/app/moment-tracker-life-events/id6777827650?l=en-GB",
-      "android": "https://play.google.com/store/apps/details?id=com.shadev.momenttracker"
-    }
-  },
-  {
     "title": "Drone Pal",
     "description": "Helps drone pilots decide when to fly with a Go/No-Go call from live weather and safety data, plus a no fly zone map.",
     "category": ["applications"],
@@ -61,6 +13,41 @@
     }
   },
   {
+    "title": "TheCrypto.Wiki",
+    "description": "SEO-focused crypto knowledge platform with guides, exchange reviews and live market data.",
+    "category": ["websites", "designs"],
+    "status": "Complete Build",
+    "type": "Solo Project",
+    "technologies": "Next.js | React.js | API's",
+    "image": "./assets/images/projects/crypto-wiki.webp",
+    "links": {
+      "preview": "https://www.thecrypto.wiki",
+      "github": "https://github.com/oktayshakirov/crypto-wiki"
+    }
+  },
+  {
+    "title": "Shake to AI",
+    "description": "An open-source Android voice companion for older people: shake the phone and talk to AI in real time, in their own language.",
+    "category": ["applications", "ai"],
+    "status": "Complete Build",
+    "type": "Solo Project",
+    "technologies": "Kotlin | WebRTC | OpenAI Realtime API",
+    "image": "./assets/images/projects/shake-to-ai.webp",
+    "links": {
+      "github": "https://github.com/oktayshakirov/shake-to-ai"
+    }
+  },
+  {
+    "title": "Muscle Pal",
+    "description": "Offline-first workout app: tap a muscle on the body map to find exercises, then follow looping 3D animations of correct form with the worked muscles highlighted. Animations come from my own Blender pipeline. Includes workout logging, recovery tracking and home screen widgets. Coming to the App Store and Google Play.",
+    "category": ["applications"],
+    "status": "In Development",
+    "type": "Solo Project",
+    "technologies": "React Native | SQLite | Blender",
+    "image": "./assets/images/projects/muscle-pal.webp",
+    "currentlyBuilding": true
+  },
+  {
     "title": "Love Swipe",
     "description": "Truth or Dare game for couples, with themed card decks you swipe through on date nights.",
     "category": ["applications", "games"],
@@ -71,32 +58,6 @@
     "links": {
       "ios": "https://apps.apple.com/de/app/love-swipe-truth-or-dare/id6757429065?l=en-GB",
       "android": "https://play.google.com/store/apps/details?id=com.shadev.loveswipe"
-    }
-  },
-  {
-    "title": "Hello Berlin 365",
-    "description": "Single-page website for a Berlin creative agency offering web design, drone shots and print.",
-    "category": ["websites", "designs"],
-    "status": "Complete Build",
-    "type": "Solo Project",
-    "technologies": "Next.js | Shadcn UI | Tailwind CSS",
-    "image": "./assets/images/projects/helloberlin365.webp",
-    "links": {
-      "preview": "https://helloberlin365.vercel.app",
-      "github": "https://github.com/oktayshakirov/helloberlin365"
-    }
-  },
-  {
-    "title": "Shape Beats",
-    "description": "Drum pad app for making beats and playing along with built-in sound packs.",
-    "category": ["applications", "games"],
-    "status": "Complete Build",
-    "type": "Solo Project",
-    "technologies": "React Native | TypeScript",
-    "image": "./assets/images/projects/shape-beats.webp",
-    "links": {
-      "ios": "https://apps.apple.com/us/app/shape-beats/id6751116257",
-      "android": "https://play.google.com/store/apps/details?id=com.shapebeats"
     }
   },
   {
@@ -126,6 +87,58 @@
     }
   },
   {
+    "title": "TinnitusHelp.me",
+    "description": "Content platform with articles on tinnitus causes, relief and sound therapy.",
+    "category": ["websites", "designs"],
+    "status": "Complete Build",
+    "type": "Solo Project",
+    "technologies": "Next.js | TypeScript | Material-UI",
+    "image": "./assets/images/projects/tinnitus-blog.webp",
+    "links": {
+      "preview": "https://www.tinnitushelp.me/",
+      "github": "https://github.com/oktayshakirov/tinnitus-blog"
+    }
+  },
+  {
+    "title": "Moment Tracker App",
+    "description": "Turns meaningful dates into live countdowns and \"days since\" trackers for life events.",
+    "category": ["applications"],
+    "status": "Complete Build",
+    "type": "Solo Project",
+    "technologies": "React Native | TypeScript | SQLite",
+    "image": "./assets/images/projects/moment-tracker.webp",
+    "links": {
+      "ios": "https://apps.apple.com/de/app/moment-tracker-life-events/id6777827650?l=en-GB",
+      "android": "https://play.google.com/store/apps/details?id=com.shadev.momenttracker"
+    }
+  },
+  {
+    "title": "Fungi vs Bacteria Mobile Game",
+    "description": "A 3D mobile game built in Unity, with models and animations made in Blender. Available on the App Store and Google Play.",
+    "category": ["games"],
+    "status": "Complete Build",
+    "type": "Solo Project",
+    "technologies": "Unity | C# | Blender",
+    "image": "./assets/images/projects/fungi-vs-bacteria.webp",
+    "links": {
+      "ios": "https://apps.apple.com/us/app/fungi-vs-bacteria/id6815334040",
+      "android": "https://play.google.com/store/apps/details?id=com.shadev.fungivsbacteria"
+    }
+  },
+  {
+    "title": "Shape Beats",
+    "description": "Drum pad app for making beats and playing along with built-in sound packs.",
+    "category": ["applications", "games"],
+    "status": "Complete Build",
+    "type": "Solo Project",
+    "technologies": "React Native | TypeScript",
+    "image": "./assets/images/projects/shape-beats.webp",
+    "links": {
+      "ios": "https://apps.apple.com/us/app/shape-beats/id6751116257",
+      "android": "https://play.google.com/store/apps/details?id=com.shapebeats"
+    }
+  },
+  {
     "title": "Snowman Run Mobile Game",
     "description": "Endless winter runner where a snowboarding snowman dodges obstacles and collects coins.",
     "category": ["games"],
@@ -139,16 +152,16 @@
     }
   },
   {
-    "title": "TheCrypto.Wiki",
-    "description": "SEO-focused crypto knowledge platform with guides, exchange reviews and live market data.",
+    "title": "Hello Berlin 365",
+    "description": "Single-page website for a Berlin creative agency offering web design, drone shots and print.",
     "category": ["websites", "designs"],
     "status": "Complete Build",
     "type": "Solo Project",
-    "technologies": "Next.js | React.js | API's",
-    "image": "./assets/images/projects/crypto-wiki.webp",
+    "technologies": "Next.js | Shadcn UI | Tailwind CSS",
+    "image": "./assets/images/projects/helloberlin365.webp",
     "links": {
-      "preview": "https://www.thecrypto.wiki",
-      "github": "https://github.com/oktayshakirov/crypto-wiki"
+      "preview": "https://helloberlin365.vercel.app",
+      "github": "https://github.com/oktayshakirov/helloberlin365"
     }
   },
   {
@@ -161,19 +174,6 @@
     "image": "./assets/images/projects/myfitphoto.webp",
     "links": {
       "previewShutDown": true
-    }
-  },
-  {
-    "title": "TinnitusHelp.me",
-    "description": "Content platform with articles on tinnitus causes, relief and sound therapy.",
-    "category": ["websites", "designs"],
-    "status": "Complete Build",
-    "type": "Solo Project",
-    "technologies": "Next.js | TypeScript | Material-UI",
-    "image": "./assets/images/projects/tinnitus-blog.webp",
-    "links": {
-      "preview": "https://www.tinnitushelp.me/",
-      "github": "https://github.com/oktayshakirov/tinnitus-blog"
     }
   },
   {
