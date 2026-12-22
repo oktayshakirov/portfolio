@@ -149,6 +149,7 @@ function page(p) {
   const url = `${SITE}/prompts/${p.id}/`;
   const body = p.body ? readFileSync(join(ROOT, p.body), "utf8").trim() : "";
   const v = p.video || {};
+  const videos = [p.video, ...(p.moreVideos || [])].filter((x) => x?.id);
   const graph = [
     {
       "@type": "Article",
@@ -171,26 +172,26 @@ function page(p) {
       ],
     },
   ];
-  if (v.id) {
+  for (const x of videos) {
     graph.push({
       "@type": "VideoObject",
-      name: v.title,
+      name: x.title,
       description: p.description,
-      thumbnailUrl: thumb(p),
-      uploadDate: v.uploadDate || p.date,
-      contentUrl: v.url,
-      embedUrl: `https://www.youtube.com/embed/${v.id}`,
+      thumbnailUrl: thumb({ video: x }),
+      uploadDate: x.uploadDate || p.date,
+      contentUrl: x.url,
+      embedUrl: `https://www.youtube.com/embed/${x.id}`,
     });
   }
 
-  const video = v.id ? `
+  const video = videos.length ? `
       <section class="prompt-video">
-        <h2>The video</h2>
-        <button class="yt-lite" type="button" data-id="${esc(v.id)}" aria-label="Play: ${esc(v.title)}">
-          <img src="${thumb(p)}" alt="${esc(v.title)}" loading="lazy" width="1280" height="720">
+        <h2>The video${videos.length > 1 ? "s" : ""}</h2>${videos.map((x) => `
+        <button class="yt-lite" type="button" data-id="${esc(x.id)}" aria-label="Play: ${esc(x.title)}">
+          <img src="${thumb({ video: x })}" alt="${esc(x.title)}" loading="lazy" width="1280" height="720">
           <span class="yt-play" aria-hidden="true"></span>
         </button>
-        <p class="prompt-video-title"><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.title)}</a></p>
+        <p class="prompt-video-title"><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a></p>`).join("")}
       </section>` : "";
 
   return `${head({
