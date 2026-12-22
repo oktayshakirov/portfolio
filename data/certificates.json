@@ -43,11 +43,6 @@
         "title": "German Language C1",
         "issuer": "TELC European Language Certificates",
         "image": "./assets/images/certificates/german-c1.webp"
-      },
-      {
-        "title": "English Language B2",
-        "issuer": "LinguaTV GmbH",
-        "image": "./assets/images/certificates/english-b2.webp"
       }
     ]
   },

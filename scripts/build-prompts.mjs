@@ -19,6 +19,7 @@ const AUTHOR = { "@type": "Person", name: "Oktay Shakirov", url: `${SITE}/` };
 
 const prompts = JSON.parse(readFileSync(join(ROOT, "data/prompts.json"), "utf8"))
   .sort((a, b) => (b.date || "").localeCompare(a.date || ""));
+const audiobooks = JSON.parse(readFileSync(join(ROOT, "data/audiobooks.json"), "utf8"));
 
 const esc = (s = "") => String(s)
   .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
@@ -143,6 +144,47 @@ ${cards}
 ${tail(1)}`;
 }
 
+// --- the audiobook under a prompt -------------------------------------------
+// "book" names one title from data/audiobooks.json, or "all" for a strip of
+// every cover that links to /audiobooks/. "bookNote" is the line under it.
+
+const BOOK_STORES = [["spotify", "Spotify"], ["googlePlay", "Google Play"]];
+
+function bookSection(p) {
+  if (!p.book) return "";
+  const cover = (b) => `../../${b.cover.replace(/^\.\//, "")}`;
+  if (p.book === "all") {
+    return `
+      <section class="prompt-book" aria-labelledby="prompt-book-title">
+        <h2 id="prompt-book-title">My audiobooks</h2>
+        <a class="prompt-book-card prompt-book-all content-card" href="../../audiobooks/">
+          <span class="prompt-book-covers">${audiobooks.map((b) => `
+            <img src="${cover(b)}" alt="${esc(b.title)}" loading="lazy" width="96" height="96">`).join("")}
+          </span>
+          <span class="prompt-book-note">${esc(p.bookNote)}</span>
+          <span class="prompt-book-more">See all ${audiobooks.length} audiobooks <span aria-hidden="true">&rarr;</span></span>
+        </a>
+      </section>`;
+  }
+  const b = audiobooks.find((x) => x.title === p.book);
+  if (!b) throw new Error(`${p.id}: no audiobook titled "${p.book}"`);
+  const stores = BOOK_STORES.filter(([k]) => b.links?.[k])
+    .map(([k, name]) => `<a href="${esc(b.links[k])}" target="_blank" rel="noopener">${name}</a>`).join("");
+  return `
+      <section class="prompt-book" aria-labelledby="prompt-book-title">
+        <h2 id="prompt-book-title">The audiobook</h2>
+        <div class="prompt-book-card content-card">
+          <img class="prompt-book-cover" src="${cover(b)}" alt="Cover of ${esc(b.title)}" loading="lazy" width="120" height="120">
+          <div class="prompt-book-text">
+            <p class="prompt-book-name">${esc(b.title)}</p>
+            <p class="prompt-book-sub">${esc(b.subtitle)}</p>
+            <p class="prompt-book-note">${esc(p.bookNote)}</p>
+            <div class="prompt-book-stores">${stores}<a href="../../audiobooks/">All audiobooks</a></div>
+          </div>
+        </div>
+      </section>`;
+}
+
 // --- one page per prompt ----------------------------------------------------
 
 function page(p) {
@@ -231,7 +273,7 @@ ${p.skill ? `
       <div class="prompt-body">
 ${body}
       </div>
-${video}
+${video}${bookSection(p)}
       <nav class="prompts-foot prompt-links" aria-label="More">
         <a href="../">More free prompts</a>
         <a href="../../">My portfolio</a>

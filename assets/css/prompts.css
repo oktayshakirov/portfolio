@@ -104,3 +104,33 @@
   .prompt-text { font-size: 12.5px; padding: 12px; }
   .prompt-steps { grid-template-columns: 1fr; }
 }
+
+/* --- the audiobook under a prompt --- */
+.prompt-book { margin-bottom: 28px; }
+.prompt-book h2 { color: var(--white-2); font-size: var(--fs-1); font-weight: var(--fw-600);
+  margin-bottom: 12px; text-transform: none; }
+.prompt-book-card { display: flex; gap: 18px; align-items: flex-start; padding: 18px; }
+.prompt-book-cover { flex-shrink: 0; width: 120px; height: 120px; border-radius: 10px; object-fit: cover;
+  border: 1px solid var(--jet); }
+.prompt-book-name { color: var(--white-2); font-size: var(--fs-3); font-weight: var(--fw-600); line-height: 1.3; }
+.prompt-book-sub { color: var(--light-gray-70); font-size: var(--fs-7); line-height: 1.5; margin: 4px 0 8px; }
+.prompt-book-note { display: block; color: var(--light-gray); font-size: var(--fs-6); line-height: 1.6; }
+.prompt-book-stores { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.prompt-book-stores a { padding: 7px 14px; border: 1px solid var(--jet); border-radius: 20px; color: var(--light-gray);
+  font-size: var(--fs-7); text-decoration: none; transition: var(--transition-1); }
+.prompt-book-stores a:first-child { background: var(--orange-yellow-crayola); border-color: transparent;
+  color: hsl(0, 0%, 8%); font-weight: var(--fw-500); }
+.prompt-book-stores a:hover { border-color: var(--orange-yellow-crayola); color: var(--white-2); }
+.prompt-book-stores a:first-child:hover { filter: brightness(1.08); color: hsl(0, 0%, 8%); }
+.prompt-book-all { flex-direction: column; gap: 12px; text-decoration: none; transition: var(--transition-1); }
+.prompt-book-all:hover { border-color: var(--orange-yellow-crayola); }
+.prompt-book-covers { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; width: 100%; }
+.prompt-book-covers img { width: 100%; height: auto; aspect-ratio: 1; border-radius: 8px; object-fit: cover;
+  border: 1px solid var(--jet); }
+.prompt-book-more { color: var(--orange-yellow-crayola); font-size: var(--fs-6); font-weight: var(--fw-500); }
+
+@media (max-width: 600px) {
+  .prompt-book-card { flex-direction: column; padding: 14px 12px; gap: 12px; }
+  .prompt-book-cover { width: 96px; height: 96px; }
+  .prompt-book-covers { grid-template-columns: repeat(3, 1fr); }
+}

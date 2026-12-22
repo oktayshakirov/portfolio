@@ -196,7 +196,7 @@ export const loadSideworks = async () => {
     );
   } catch (error) {
     console.error("Error loading sideworks:", error);
-    showErrorState(container, "Failed to load side projects.", loadSideworks);
+    showErrorState(container, "Failed to load creative work.", loadSideworks);
   }
 };
 

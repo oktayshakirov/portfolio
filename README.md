@@ -14,8 +14,8 @@ My personal portfolio at [oktayshakirov.com](https://oktayshakirov.com). A fully
 
 ## Features
 
-- Tabs for About, Projects, Side Projects and Contact, each with a shareable link (for example [oktayshakirov.com/#projects](https://oktayshakirov.com/#projects)); education and certificates sit at the end of About, and old `#certificates` links still open the site
-- Projects, side projects, certificates, skills and social links come from `data/*.json`
+- Tabs for About, Projects, Creative Work and Contact, each with a shareable link (for example [oktayshakirov.com/#projects](https://oktayshakirov.com/#projects)); education and certificates sit at the end of About, and old `#certificates` links still open the site
+- Projects, creative work, certificates, skills and social links come from `data/*.json`
 - Highlights that update themselves: years of experience and public GitHub repositories in the browser, apps in the stores, live websites and free prompts when the scripts run
 - GitHub contribution calendar
 - Project filter by category and a "Currently Building" card for work in progress
@@ -62,7 +62,7 @@ CNAME                        Custom domain for GitHub Pages
 | File | What it controls |
 | --- | --- |
 | `data/projects.json` | Projects tab (run the build after editing, see [Projects](#projects)) |
-| `data/sideworks.json` | Side Projects tab |
+| `data/sideworks.json` | Creative Work tab |
 | `data/audiobooks.json` | The `/audiobooks/` page (built, see Audiobooks) |
 | `data/certificates.json` | Certificates in the Certificates tab |
 | `data/technologies.json` | "Development Skills" icons on the About tab (`name`, `image`, `alt`) |

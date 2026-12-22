@@ -1,6 +1,8 @@
 [
   {
     "id": "ai-video-slop-check",
+    "book": "Stop Making AI Slop",
+    "bookNote": "The full method behind this check, as a one-hour audiobook.",
     "skill": "check-video",
     "aliases": [
       "5-mistake-check"
@@ -29,6 +31,8 @@
   },
   {
     "id": "ai-audiobook-planner",
+    "book": "all",
+    "bookNote": "Six short audiobooks, each planned and written with this method. Listen to what it makes.",
     "skill": "new-audiobook",
     "aliases": [],
     "title": "AI Audiobook Planner",
@@ -55,6 +59,8 @@
   },
   {
     "id": "storage-cleanup-skill",
+    "book": "all",
+    "bookNote": "Six short audiobooks on sleep, tinnitus, crypto, AI content and job hunting, each about an hour.",
     "skill": "clean-storage",
     "aliases": [],
     "title": "Storage Cleanup Skill",
@@ -81,6 +87,8 @@
   },
   {
     "id": "trading-challenge-skill",
+    "book": "Stop Losing Money in Crypto",
+    "bookNote": "Read this before you trade real money. One hour on what usually takes it.",
     "skill": "trading-challenge",
     "aliases": [],
     "title": "AI Trading Challenge Skill",
@@ -115,6 +123,8 @@
   },
   {
     "id": "ai-song-skill",
+    "book": "Stop Making AI Slop",
+    "bookNote": "Why most AI content gets skipped, and how to make songs and videos people actually finish.",
     "skill": "make-song",
     "aliases": [],
     "title": "AI Song Skill",
