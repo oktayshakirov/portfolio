@@ -31,7 +31,9 @@ const ld = (obj) =>
 const fmtDate = (iso) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-GB",
   { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 
-const thumb = (p) => p.video?.id ? `https://i.ytimg.com/vi/${p.video.id}/maxresdefault.jpg`
+// "coverVideo" shows another video's thumbnail on the card and in shared links.
+const coverId = (p) => p.coverVideo || p.video?.id;
+const thumb = (p) => coverId(p) ? `https://i.ytimg.com/vi/${coverId(p)}/maxresdefault.jpg`
   : `${SITE}/assets/images/og-image.jpg`;
 
 function head({ title, description, url, image, depth, type = "website" }) {
@@ -82,7 +84,7 @@ function catalogue() {
   const url = `${SITE}/prompts/`;
   const aliases = {};
   for (const p of prompts) for (const a of p.aliases || []) aliases[a] = `${p.id}/`;
-  const cards = prompts.map((p) => `        <li class="prompt-item content-card${p.video?.id ? " has-thumb" : ""}">
+  const cards = prompts.map((p) => `        <li class="prompt-item content-card${coverId(p) ? " has-thumb" : ""}">
           <div class="prompt-item-text">
             <a class="prompt-item-link" href="${esc(p.id)}/">
               <h2 class="prompt-item-title">${esc(p.title)}</h2>
@@ -93,9 +95,9 @@ function catalogue() {
               <time datetime="${p.date}">${fmtDate(p.date)}</time>
             </div>
             <a class="prompt-open" href="${esc(p.id)}/">Open the prompt <span aria-hidden="true">&rarr;</span></a>
-          </div>${p.video?.id ? `
+          </div>${coverId(p) ? `
           <a class="prompt-item-thumb" href="${esc(p.id)}/" tabindex="-1" aria-hidden="true">
-            <img src="https://i.ytimg.com/vi/${esc(p.video.id)}/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+            <img src="https://i.ytimg.com/vi/${esc(coverId(p))}/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
           </a>` : ""}
         </li>`).join("\n");
 

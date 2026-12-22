@@ -80,7 +80,7 @@ To add or edit one, change `data/prompts.json` and its page text, then build:
 node scripts/build-prompts.mjs
 ```
 
-Each entry has `id` (the URL), `title`, `headline` (the page's h1), `seoTitle`, `description` (meta and intro), `summary` (catalogue card), `tags`, `date`, `updated`, `video` (`id`, `title`, `url`, `uploadDate`), `moreVideos` (optional, a list of the same for older videos about the prompt), `body` (the page text file), `skill` (the command the prompt saves itself as, without the slash, shown on its page) and `prompt`. End the instructions of each prompt with a part that saves it as that skill, like the existing ones do. `aliases` lists old ids: `/prompts/#<old-id>` links redirect to the prompt's page.
+Each entry has `id` (the URL), `title`, `headline` (the page's h1), `seoTitle`, `description` (meta and intro), `summary` (catalogue card), `tags`, `date`, `updated`, `video` (`id`, `title`, `url`, `uploadDate`), `moreVideos` (optional, a list of the same for older videos about the prompt), `coverVideo` (optional, the id of the video whose thumbnail the catalogue card and shared links use, default `video`), `body` (the page text file), `skill` (the command the prompt saves itself as, without the slash, shown on its page) and `prompt`. End the instructions of each prompt with a part that saves it as that skill, like the existing ones do. `aliases` lists old ids: `/prompts/#<old-id>` links redirect to the prompt's page.
 
 Keep every prompt helpful but general: the principle, not the exact settings or the tools behind my videos, and nothing personal or private.
 

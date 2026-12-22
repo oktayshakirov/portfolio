@@ -4,6 +4,7 @@
     <li>Press <strong>Copy prompt</strong>.</li>
     <li>Paste it into Claude Code, or another AI assistant that can run code.</li>
     <li>Fill in the lines under <em>MY CHALLENGE</em> and send.</li>
+    <li>Choose who plays: the AI, a bot with one rule, or both.</li>
     <li>Pick a replay (the result comes today) or a live challenge (the result comes at the end).</li>
   </ol>
   <p>After the first challenge it saves itself as a skill. Next time you only type
@@ -22,8 +23,21 @@
   <h3>Round two: a bot against Claude</h3>
   <p>Then I asked Claude to build its own rival: Moby, a bot with one rule. It trades only when
     three crypto whales make the same bet. On the same 30 days Moby ended with $1,136 and beat
-    Claude. But take away its best trade, and it ends with $1,059, behind Claude. So the skill now
+    Claude. But take away its best trade, and it ends with $1,059, behind Claude. So the skill
     does that check too, and it can play extra days that nobody was tested on.</p>
+</section>
+
+<section>
+  <h2>Who plays?</h2>
+  <h3>The AI</h3>
+  <p>The AI looks at past prices every few days and decides: up, down or nothing. This is the
+    challenge from the first video.</p>
+  <h3>A bot with one rule</h3>
+  <p>The AI builds a small program, and then the program trades alone. The ready example works like
+    Moby: it copies crypto whales, but only when three of them make the same bet. You can change
+    the rule or write your own.</p>
+  <h3>Both, against each other</h3>
+  <p>Same money, same days, same fees. This is round two.</p>
 </section>
 
 <section>
@@ -35,15 +49,19 @@
 
   <h3>2. It hides the future</h3>
   <p>In a replay, the AI only sees prices up to the day it decides. The coin names and dates are
-    hidden, so it cannot use what it remembers.</p>
+    hidden, so it cannot use what it remembers. A bot only gets what was public at that moment, and
+    its whales are picked by how they did before the start.</p>
 
-  <h3>3. It compares the AI with simple rivals</h3>
+  <h3>3. It compares every player with simple rivals</h3>
   <p>Bitcoin that nobody touches, one bet that everything goes up, and one bet that everything goes
-    down. If the AI cannot beat those, the extra work was not worth it.</p>
+    down. If the AI or the bot cannot beat those, the extra work was not worth it.</p>
 
   <h3>4. It checks for luck</h3>
   <p>10,000 random players trade the same days with the same fees. If many of them beat the AI, the
-    result was probably luck.</p>
+    result was probably luck. For a bot, they make the same trades, but a coin flip picks up or
+    down.</p>
+  <p>A bot is also tested with slightly different rules. If only one exact number makes money, the
+    result is fragile.</p>
   <p>Then it takes away every player's best trade. If the winner falls behind, one trade decided
     the result.</p>
 
@@ -61,6 +79,12 @@
     results say little about the next month.</p>
   <h3>Do I need to pay for price data?</h3>
   <p>No. It uses a free public source that needs no account.</p>
+  <h3>Where do the whale trades come from?</h3>
+  <p>Some exchanges publish the trades of every account. In my videos I used Hyperliquid. If the
+    skill finds no free source, it tells you and suggests another rule.</p>
+  <h3>Can I use the bot to trade for real?</h3>
+  <p>It is not made for that. My bot won its month because of one trade, and with a slightly
+    different rule it lost money. The skill shows you how much of a result is luck.</p>
   <h3>Does it work in a normal chat?</h3>
   <p>The assistant needs to run code and get prices from the internet. I use Claude Code. A normal
     chat can write the rules with you, but it may not be able to run the challenge.</p>
