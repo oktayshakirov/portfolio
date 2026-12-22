@@ -40,6 +40,11 @@
     "icon": "language-outline",
     "items": [
       {
+        "title": "English Language C2",
+        "issuer": "EF SET English Certificate",
+        "image": "./assets/images/certificates/english-c2.webp"
+      },
+      {
         "title": "German Language C1",
         "issuer": "TELC European Language Certificates",
         "image": "./assets/images/certificates/german-c1.webp"
