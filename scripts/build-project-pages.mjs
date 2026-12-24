@@ -47,8 +47,11 @@ function linksOf(cards) {
   const found = LINKS.flatMap(([key, label, icon]) =>
     cards.filter((c) => c.links?.[key]).map((c) => ({ url: c.links[key], label, icon })));
   if (found.length) return found;
-  return cards.filter((c) => c.links?.github)
-    .map((c) => ({ url: c.links.github, label: "Open source on GitHub", icon: "logo-github" }));
+  return cards.flatMap((c) => [c.links?.github || []].flat()).map((g) => ({
+    url: g.url || g,
+    label: g.label ? `GitHub: ${g.label}` : "Open source on GitHub",
+    icon: "logo-github",
+  }));
 }
 
 function page(p, i) {
@@ -83,9 +86,11 @@ function page(p, i) {
       <div class="project-links">${links.map((l) => `
         <a href="${esc(l.url)}" target="_blank" rel="noopener">${icon(l.icon)} ${l.label}</a>`).join("")}
       </div>` : "";
+  // Phone screenshots by default. "wideShots": [width, height] is for websites and landscape games.
+  const [w, h] = p.wideShots || [420, 909];
   const shots = p.shots ? `
-      <ul class="project-shots" aria-label="Screenshots">${p.shots.map((s) => `
-        <li><img src="${local(s.src)}" alt="${esc(s.alt)}" loading="lazy" width="420" height="909"></li>`).join("")}
+      <ul class="project-shots${p.wideShots ? " wide" : ""}" aria-label="Screenshots">${p.shots.map((s) => `
+        <li><img src="${local(s.src)}" alt="${esc(s.alt)}" loading="lazy" width="${w}" height="${h}"></li>`).join("")}
       </ul>` : "";
   const video = p.video ? `
       <section class="prompt-video">

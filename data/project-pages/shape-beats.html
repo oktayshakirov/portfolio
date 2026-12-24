@@ -1,0 +1,33 @@
+        <section>
+          <h2>What it does</h2>
+          <ul class="project-points">
+            <li><strong>Pads for every sound.</strong> Drums, bass, melodies and voices, on 12 or 24 pads.</li>
+            <li><strong>Sound packs.</strong> Trap, drill, hip hop, R&amp;B, lo-fi and more, each with its own colors.</li>
+            <li><strong>A demo to copy.</strong> Every pack plays a finished beat, so you hear what is possible and tap along.</li>
+            <li><strong>Metronome.</strong> It takes the tempo of the pack, and you can change speed, sound and volume.</li>
+            <li><strong>Your layout.</strong> Drag the pads to where your fingers want them.</li>
+          </ul>
+        </section>
+        <section>
+          <h2>How I built it</h2>
+          <p>The app is made with React Native and TypeScript for iOS and Android. When you open a pack, all
+            its sounds are loaded into memory first, so a pad does not have to read a file when you hit it.</p>
+        </section>
+        <section>
+          <h2>The hard part</h2>
+          <p>Timing. A normal app timer is a little late every time, and in music you hear that. So the
+            metronome does not wait for a timer to play a beat. It plans the next beats a moment ahead and
+            hands them to the audio system, which has a much more exact clock.</p>
+          <p>The second part is which sounds may overlap. A new melody stops the old one, but the drums keep
+            playing. That is why it sounds like a beat and not like noise.</p>
+        </section>
+        <section>
+          <h2>Questions</h2>
+          <h3>Do I need to know music?</h3>
+          <p>No. Start the demo of a pack, listen, and copy one part at a time.</p>
+          <h3>What are the A and B buttons?</h3>
+          <p>Bigger packs have 24 pads. A and B switch between two sets of 12, for example for the verse
+            and the hook.</p>
+          <h3>Does it work on a tablet?</h3>
+          <p>Yes, the pads and controls grow with the screen.</p>
+        </section>

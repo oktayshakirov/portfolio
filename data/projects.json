@@ -32,6 +32,18 @@
     "type": "Solo Project",
     "technologies": "Claude Code | n8n | Python",
     "image": "./assets/images/projects/ai-content-automation.webp",
+    "links": {
+      "github": [
+        {
+          "url": "https://github.com/oktayshakirov/crypto-wiki-automation",
+          "label": "Articles"
+        },
+        {
+          "url": "https://github.com/oktayshakirov/audio-book-automation",
+          "label": "Audiobooks"
+        }
+      ]
+    },
     "page": "ai-content-automation"
   },
   {
@@ -114,7 +126,8 @@
     "links": {
       "ios": "https://apps.apple.com/de/app/love-swipe-truth-or-dare/id6757429065?l=en-GB",
       "android": "https://play.google.com/store/apps/details?id=com.shadev.loveswipe"
-    }
+    },
+    "page": "love-swipe"
   },
   {
     "title": "Moment Tracker App",
@@ -127,7 +140,8 @@
     "links": {
       "ios": "https://apps.apple.com/de/app/moment-tracker-life-events/id6777827650?l=en-GB",
       "android": "https://play.google.com/store/apps/details?id=com.shadev.momenttracker"
-    }
+    },
+    "page": "moment-tracker"
   },
   {
     "title": "EnEmZet Online Store",
@@ -165,7 +179,8 @@
     "links": {
       "preview": "https://ogno.netlify.app/",
       "github": "https://github.com/oktayshakirov/marketing-dashboard"
-    }
+    },
+    "page": "ogno-dashboard"
   },
   {
     "title": "Inventory Management App",
@@ -191,7 +206,8 @@
     "links": {
       "preview": "https://helloberlin365.vercel.app",
       "github": "https://github.com/oktayshakirov/helloberlin365"
-    }
+    },
+    "page": "hello-berlin-365"
   },
   {
     "title": "Cortextual AI Website",
@@ -216,7 +232,8 @@
     "links": {
       "ios": "https://apps.apple.com/us/app/fungi-vs-bacteria/id6815334040",
       "android": "https://play.google.com/store/apps/details?id=com.shadev.fungivsbacteria"
-    }
+    },
+    "page": "fungi-vs-bacteria"
   },
   {
     "title": "Shape Beats",
@@ -229,7 +246,8 @@
     "links": {
       "ios": "https://apps.apple.com/us/app/shape-beats/id6751116257",
       "android": "https://play.google.com/store/apps/details?id=com.shapebeats"
-    }
+    },
+    "page": "shape-beats"
   },
   {
     "title": "Snowman Run Mobile Game",
@@ -242,7 +260,8 @@
     "links": {
       "ios": "https://apps.apple.com/de/app/snowman-run-winter-escape/id6739736566?l=en-GB",
       "android": "https://play.google.com/store/apps/details?id=com.ShaDev.SnowmanRun"
-    }
+    },
+    "page": "snowman-run"
   },
   {
     "title": "MyWorkPhoto AI",

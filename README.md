@@ -125,7 +125,7 @@ It needs Node 22.7 or newer and nothing to install. Each project looks like this
 
 - `category`: any of `ai`, `websites`, `applications`, `games`, `designs` (these match the filter buttons in `loadFilters` in `assets/js/modules/data-loader.js`)
 - `context` is optional and shown after `type`
-- `links`: `preview`, `ios`, `android`, `github` and `figma` take a URL. Set `previewDisabled`, `iosDisabled` or `androidDisabled` to `true` for a greyed-out "coming soon" button, or `previewShutDown` to `true` for a project that is no longer online
+- `links`: `preview`, `ios`, `android`, `github` and `figma` take a URL. `github` can also be a list of `{ "url", "label" }` for more than one repo. Set `previewDisabled`, `iosDisabled` or `androidDisabled` to `true` for a greyed-out "coming soon" button, or `previewShutDown` to `true` for a project that is no longer online
 - `"currentlyBuilding": true` shows the project in the "Currently Building" card at the top instead of the grid
 - `"archived": true` moves the project to the "Archive" filter. It also opens with the "Show older projects" button under the list, together with the other archived projects of the category on show
 - `page` (optional) is the folder of the project's own page. The cover then gets a small "Details" button that opens it. A website and its app can share one page
@@ -140,7 +140,7 @@ The main projects have their own page at `/projects/<slug>/`, so search engines 
 node scripts/build-project-pages.mjs
 ```
 
-Each entry has `slug`, `name`, `headline` (the page's h1), `seoTitle`, `description` (search results and shared links), `lead`, `stack`, `shots` (screenshots, 420 px wide), `updated`, `schema` with `schemaCategory` and `os` for the structured data, and optionally `badge` and `video`. Every page also needs a share image, `assets/images/projects/pages/<slug>-og.jpg` (1200x630). Keep the text short and general: what it does, how it is built, the hard part and a few questions.
+Each entry has `slug`, `name`, `headline` (the page's h1), `seoTitle`, `description` (search results and shared links), `lead`, `stack`, `shots` (screenshots, 420 px wide; for websites and landscape games add `wideShots` with their size, such as `[760, 475]`), `updated`, `schema` with `schemaCategory` and `os` for the structured data, and optionally `badge` and `video`. Every page also needs a share image, `assets/images/projects/pages/<slug>-og.jpg` (1200x630). Keep the text short and general: what it does, how it is built, the hard part and a few questions.
 
 ### Side projects
 

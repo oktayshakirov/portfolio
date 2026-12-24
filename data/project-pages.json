@@ -166,6 +166,265 @@
     "updated": "2026-12-24"
   },
   {
+    "slug": "love-swipe",
+    "name": "Love Swipe",
+    "schema": "MobileApplication",
+    "schemaCategory": "GameApplication",
+    "os": "iOS, Android",
+    "headline": "Love Swipe: a Truth or Dare game for two",
+    "seoTitle": "Love Swipe: Truth or Dare Card Game for Couples",
+    "description": "Love Swipe is a Truth or Dare card game for couples on one phone, with themed decks and your own cards. How it plays and how I built it.",
+    "lead": "A card game for date nights. Swipe left for a truth, swipe right for a dare, and your partner decides if it counts.",
+    "stack": [
+      "React Native",
+      "Expo",
+      "TypeScript"
+    ],
+    "shots": [
+      {
+        "src": "./assets/images/projects/pages/love-swipe-1.webp",
+        "alt": "Game screen with one card that holds a truth and a dare"
+      },
+      {
+        "src": "./assets/images/projects/pages/love-swipe-2.webp",
+        "alt": "A Classic deck and a Daring deck"
+      },
+      {
+        "src": "./assets/images/projects/pages/love-swipe-3.webp",
+        "alt": "The other player confirms if the dare was done"
+      },
+      {
+        "src": "./assets/images/projects/pages/love-swipe-4.webp",
+        "alt": "A card with a question about compliments"
+      }
+    ],
+    "updated": "2026-12-24"
+  },
+  {
+    "slug": "moment-tracker",
+    "name": "Moment Tracker",
+    "schema": "MobileApplication",
+    "schemaCategory": "UtilitiesApplication",
+    "os": "iOS, Android",
+    "headline": "Moment Tracker: countdowns and \"days since\" for the dates that matter",
+    "seoTitle": "Moment Tracker: Countdown and Days Since App with Widgets",
+    "description": "Moment Tracker counts down to a date or up from one, with photos, reminders and home screen widgets. What the app does and how I built it.",
+    "lead": "How long until the wedding? How many days since the last cigarette? One app for both, and the number sits on your home screen.",
+    "stack": [
+      "React Native",
+      "Expo",
+      "TypeScript",
+      "SQLite",
+      "Swift"
+    ],
+    "shots": [
+      {
+        "src": "./assets/images/projects/pages/moment-tracker-1.webp",
+        "alt": "List of moments: together with someone, a wedding day and a new home"
+      },
+      {
+        "src": "./assets/images/projects/pages/moment-tracker-2.webp",
+        "alt": "A single moment in months, weeks, days, hours, minutes and seconds"
+      },
+      {
+        "src": "./assets/images/projects/pages/moment-tracker-3.webp",
+        "alt": "Three widgets on the home screen with days since"
+      },
+      {
+        "src": "./assets/images/projects/pages/moment-tracker-4.webp",
+        "alt": "Reminder settings with a time before the date"
+      }
+    ],
+    "updated": "2026-12-24"
+  },
+  {
+    "slug": "ogno-dashboard",
+    "name": "Ogno Dashboard",
+    "schema": "WebApplication",
+    "schemaCategory": "BusinessApplication",
+    "os": "Web",
+    "headline": "Ogno Dashboard: all clients of a marketing agency in one place",
+    "seoTitle": "Marketing Agency Dashboard Built with React and TypeScript",
+    "description": "A dashboard for a marketing agency with analytics, campaigns, a task board and a team area, all filtered by client. With a live demo to try.",
+    "lead": "Pick a client and see their numbers, campaigns and tasks. A demo with example data is online.",
+    "stack": [
+      "React",
+      "TypeScript",
+      "Chakra UI",
+      "Recharts"
+    ],
+    "shots": [
+      {
+        "src": "./assets/images/projects/pages/ogno-dashboard-1.webp",
+        "alt": "Analytics page with key numbers and two charts"
+      },
+      {
+        "src": "./assets/images/projects/pages/ogno-dashboard-2.webp",
+        "alt": "Campaigns with progress, status and open tasks"
+      },
+      {
+        "src": "./assets/images/projects/pages/ogno-dashboard-3.webp",
+        "alt": "Task board with To Do, In Progress and Done"
+      },
+      {
+        "src": "./assets/images/projects/pages/ogno-dashboard-4.webp",
+        "alt": "Summary of a client with budget and timeline"
+      }
+    ],
+    "wideShots": [
+      760,
+      475
+    ],
+    "updated": "2026-12-24"
+  },
+  {
+    "slug": "hello-berlin-365",
+    "name": "Hello Berlin 365",
+    "schema": "WebSite",
+    "headline": "Hello Berlin 365: a website in two languages for a Berlin agency",
+    "seoTitle": "Hello Berlin 365: Bilingual One-Page Website with Next.js",
+    "description": "A one-page website in German and English for a creative agency in Berlin, built with Next.js. How the language choice and the contact form work.",
+    "lead": "Web design, drone shots and print, explained on one page, in German and English.",
+    "stack": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "shadcn/ui"
+    ],
+    "shots": [
+      {
+        "src": "./assets/images/projects/pages/hello-berlin-365-1.webp",
+        "alt": "Start page in English with the headline Your Brand"
+      },
+      {
+        "src": "./assets/images/projects/pages/hello-berlin-365-2.webp",
+        "alt": "Services section with web design, drone video and print"
+      },
+      {
+        "src": "./assets/images/projects/pages/hello-berlin-365-3.webp",
+        "alt": "Three example packages side by side"
+      },
+      {
+        "src": "./assets/images/projects/pages/hello-berlin-365-4.webp",
+        "alt": "The same start page in German"
+      }
+    ],
+    "wideShots": [
+      760,
+      475
+    ],
+    "updated": "2026-12-24"
+  },
+  {
+    "slug": "fungi-vs-bacteria",
+    "name": "Fungi vs Bacteria",
+    "schema": "VideoGame",
+    "schemaCategory": "GameApplication",
+    "os": "iOS, Android",
+    "headline": "Fungi vs Bacteria: a tower defense game with mushrooms",
+    "seoTitle": "Fungi vs Bacteria: Mushroom Tower Defense Game in Unity",
+    "description": "Fungi vs Bacteria is a 3D tower defense game for iOS and Android, made in Unity. How it plays, and how a simulator helped me balance 70 levels.",
+    "lead": "The bacteria are coming, and only your mushrooms stand in the way. A 3D strategy game for your phone.",
+    "stack": [
+      "Unity",
+      "C#",
+      "Blender"
+    ],
+    "shots": [
+      {
+        "src": "./assets/images/projects/pages/fungi-vs-bacteria-1.webp",
+        "alt": "Green meadow level with mushroom towers along the path"
+      },
+      {
+        "src": "./assets/images/projects/pages/fungi-vs-bacteria-2.webp",
+        "alt": "Tundra level with the upgrade panel of a tower"
+      },
+      {
+        "src": "./assets/images/projects/pages/fungi-vs-bacteria-3.webp",
+        "alt": "Toxic marsh level with a preview of the next wave"
+      },
+      {
+        "src": "./assets/images/projects/pages/fungi-vs-bacteria-4.webp",
+        "alt": "Blossom level and small pictures of all seven worlds"
+      }
+    ],
+    "wideShots": [
+      760,
+      350
+    ],
+    "updated": "2026-12-24"
+  },
+  {
+    "slug": "shape-beats",
+    "name": "Shape Beats",
+    "schema": "MobileApplication",
+    "schemaCategory": "MultimediaApplication",
+    "os": "iOS, Android",
+    "headline": "Shape Beats: a drum pad app for making beats on your phone",
+    "seoTitle": "Shape Beats: Drum Pad and Beat Maker App",
+    "description": "Shape Beats is a drum pad app with sound packs, demos to play along and a metronome. What it does and how I got the timing right.",
+    "lead": "Tap pads, build a beat. Every sound pack comes with a demo you can copy, so you can start without knowing music.",
+    "stack": [
+      "React Native",
+      "TypeScript",
+      "Web Audio API"
+    ],
+    "shots": [
+      {
+        "src": "./assets/images/projects/pages/shape-beats-1.webp",
+        "alt": "Twelve pads with drums, melodies and effects"
+      },
+      {
+        "src": "./assets/images/projects/pages/shape-beats-2.webp",
+        "alt": "Sound packs with different colors"
+      },
+      {
+        "src": "./assets/images/projects/pages/shape-beats-3.webp",
+        "alt": "Pads moved into a new order"
+      },
+      {
+        "src": "./assets/images/projects/pages/shape-beats-4.webp",
+        "alt": "Metronome settings with tempo, sound and volume"
+      }
+    ],
+    "updated": "2026-12-24"
+  },
+  {
+    "slug": "snowman-run",
+    "name": "Snowman Run",
+    "schema": "VideoGame",
+    "schemaCategory": "GameApplication",
+    "os": "iOS, Android",
+    "headline": "Snowman Run: a snowboarding snowman in the fog",
+    "seoTitle": "Snowman Run: Endless Winter Runner Game in Unity",
+    "description": "Snowman Run is an endless winter runner for iOS and Android, made in Unity. How it plays, and how a short track becomes an endless one.",
+    "lead": "A snowman, a snowboard and a slope that never ends. The longer you ride, the faster it gets and the less you see.",
+    "stack": [
+      "Unity",
+      "C#"
+    ],
+    "shots": [
+      {
+        "src": "./assets/images/projects/pages/snowman-run-1.webp",
+        "alt": "The snowman on a snowboard between Christmas trees"
+      },
+      {
+        "src": "./assets/images/projects/pages/snowman-run-2.webp",
+        "alt": "Riding with pink goggles while the fog is lifted"
+      },
+      {
+        "src": "./assets/images/projects/pages/snowman-run-3.webp",
+        "alt": "Riding a sleigh full of presents"
+      },
+      {
+        "src": "./assets/images/projects/pages/snowman-run-4.webp",
+        "alt": "Shop with hats, goggles and boosters"
+      }
+    ],
+    "updated": "2026-12-24"
+  },
+  {
     "slug": "muscle-pal",
     "name": "Muscle Pal",
     "schema": "MobileApplication",

@@ -6,6 +6,14 @@
  */
 
 /**
+ * Normalize a link field that can be a URL string or a list of { url, label }
+ * @param {string|Array<Object>} value - Link value from the JSON data
+ * @returns {Array<Object>} List of { url, label }
+ */
+const toLinkList = (value) =>
+  Array.isArray(value) ? value : [{ url: value }];
+
+/**
  * Generate the link buttons of a project (preview, stores, GitHub, Figma)
  * @param {string} title - Project title
  * @param {Object} links - Project links
@@ -66,11 +74,13 @@ const generateProjectButtonsHTML = (title, links) => {
     `);
   }
   if (links.github) {
-    buttonLinks.push(`
-      <a href="${links.github}" aria-label="View ${title} on GitHub" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="logo-github"></ion-icon> GitHub
+    toLinkList(links.github).forEach(({ url, label }) => {
+      buttonLinks.push(`
+      <a href="${url}" aria-label="View ${title}${label ? ` ${label}` : ""} on GitHub" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-github"></ion-icon> ${label ? `GitHub: ${label}` : "GitHub"}
       </a>
     `);
+    });
   }
   if (links.figma) {
     buttonLinks.push(`
@@ -125,8 +135,8 @@ export const generateProjectHTML = (project) => {
     links?.preview ||
     links?.ios ||
     links?.android ||
-    links?.github ||
-    (page && `./projects/${page}/`);
+    (page && `./projects/${page}/`) ||
+    links?.github;
 
   const buttonsHTML = generateProjectButtonsHTML(title, links);
 
@@ -279,14 +289,6 @@ export const generateSocialHTML = (social, className = "social-link") => {
     </li>
   `;
 };
-
-/**
- * Normalize a link field that can be a URL string or a list of { url, label }
- * @param {string|Array<Object>} value - Link value from the JSON data
- * @returns {Array<Object>} List of { url, label }
- */
-const toLinkList = (value) =>
-  Array.isArray(value) ? value : [{ url: value }];
 
 /**
  * Generate sidework HTML from sidework data

@@ -155,6 +155,8 @@
 .project-shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 0 0 30px; padding: 0; list-style: none; }
 .project-shots img { display: block; width: 100%; height: auto; aspect-ratio: 420 / 909; object-fit: cover; object-position: top;
   border: 1px solid var(--jet); border-radius: 14px; }
+.project-shots.wide { grid-template-columns: repeat(2, 1fr); }
+.project-shots.wide img { aspect-ratio: auto; border-radius: 10px; }
 .project-points { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
 .project-points li { position: relative; padding-left: 18px; color: var(--light-gray); font-size: var(--fs-5); line-height: 1.65; }
 .project-points li::before { content: ""; position: absolute; left: 0; top: 0.7em; width: 6px; height: 6px; border-radius: 50%;
@@ -166,5 +168,6 @@
   .project-page h2 { font-size: 18px; }
   .project-shots { grid-template-columns: repeat(4, 46%); overflow-x: auto; scroll-snap-type: x proximity;
     padding-bottom: 8px; }
+  .project-shots.wide { grid-template-columns: repeat(4, 86%); }
   .project-shots li { scroll-snap-align: start; }
 }
