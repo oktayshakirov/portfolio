@@ -56,6 +56,44 @@
     <priority>0.6</priority>
   </url>
   <!-- audiobooks:end -->
+  <!-- projects:start -->
+  <url>
+    <loc>https://oktayshakirov.com/projects/drone-pal/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oktayshakirov.com/projects/ai-content-automation/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oktayshakirov.com/projects/the-crypto-wiki/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oktayshakirov.com/projects/shake-to-ai/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oktayshakirov.com/projects/tinnitus-help/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oktayshakirov.com/projects/muscle-pal/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- projects:end -->
   <!-- prompts:start -->
   <url>
     <loc>https://oktayshakirov.com/prompts/</loc>

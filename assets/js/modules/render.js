@@ -86,6 +86,20 @@ const generateProjectButtonsHTML = (title, links) => {
 };
 
 /**
+ * Generate the small button on a project's cover that opens its own page
+ * @param {string} title - Project title
+ * @param {string} page - Folder of the page in projects/
+ * @returns {string} HTML string
+ */
+const generatePageLinkHTML = (title, page) =>
+  page
+    ? `
+      <a class="project-page-link" href="./projects/${page}/" aria-label="Details about ${title}">
+        Details <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon>
+      </a>`
+    : "";
+
+/**
  * Generate project HTML from project data
  * @param {Object} project - Project data object
  * @returns {string} HTML string
@@ -102,12 +116,17 @@ export const generateProjectHTML = (project) => {
     image,
     links,
     archived,
+    page,
   } = project;
 
-  // Archived projects only show up under the "Archive" filter
-  const categoryString = archived ? "archive" : category.join(" ");
-  const hasLink =
-    links?.preview || links?.ios || links?.android || links?.github;
+  // Archived projects stay hidden until the visitor asks for them
+  const categoryString = [...category, ...(archived ? ["archive"] : [])].join(" ");
+  const coverLink =
+    links?.preview ||
+    links?.ios ||
+    links?.android ||
+    links?.github ||
+    (page && `./projects/${page}/`);
 
   const buttonsHTML = generateProjectButtonsHTML(title, links);
 
@@ -116,13 +135,13 @@ export const generateProjectHTML = (project) => {
       <img src="${image}" loading="lazy" alt="${title} project screenshot">
     </figure>`;
 
-  const imageHTML = hasLink
-    ? `<a href="${links.preview || links.ios || links.android || links.github}">${figureHTML}</a>`
+  const imageHTML = coverLink
+    ? `<a href="${coverLink}">${figureHTML}</a>`
     : figureHTML;
 
   return `
     <li class="project-item${archived ? "" : " active"}" data-filter-item data-category="${categoryString}">
-      ${imageHTML}
+      ${imageHTML}${generatePageLinkHTML(title, page)}
       <h3 class="project-title">${title}</h3>
       ${description ? `<p class="project-description">${description}</p>` : ""}
       <p class="project-category">${status}</p>
@@ -139,12 +158,12 @@ export const generateProjectHTML = (project) => {
  * @returns {string} HTML string
  */
 export const generateCurrentlyBuildingHTML = (project) => {
-  const { title, description, type, technologies, image, links } = project;
+  const { title, description, type, technologies, image, links, page } = project;
 
   return `
     <div class="building content-card">
       <figure class="building-img">
-        <img src="${image}" loading="lazy" alt="${title} artwork">
+        <img src="${image}" loading="lazy" alt="${title} artwork">${generatePageLinkHTML(title, page)}
       </figure>
       <div class="building-content">
         <p class="building-badge"><span class="building-dot" aria-hidden="true"></span> Currently Building</p>

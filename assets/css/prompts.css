@@ -1,4 +1,4 @@
-/* The /prompts catalogue and the prompt pages. Built on style.css. */
+/* The /prompts catalogue, the prompt pages and the project pages. Built on style.css. */
 
 .prompts-page { max-width: 860px; margin: 0 auto; padding: 32px 16px 64px; }
 .prompts-page > article { width: auto; max-width: 100%; box-sizing: border-box; }
@@ -133,4 +133,38 @@
   .prompt-book-card { flex-direction: column; padding: 14px 12px; gap: 12px; }
   .prompt-book-cover { width: 96px; height: 96px; }
   .prompt-book-covers { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* --- a project's page (scripts/build-project-pages.mjs) --- */
+.project-cover { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; margin-bottom: 22px;
+  border: 1px solid var(--jet); border-radius: 14px; background: var(--eerie-black-1); }
+.project-page .prompt-h1 { font-size: 28px; }
+.project-page h2 { font-size: 20px; margin-bottom: 10px; }
+.project-page .prompt-body h3 { font-size: var(--fs-5); margin: 14px 0 4px; }
+.project-page .prompt-lead { margin-bottom: 16px; }
+.project-page .prompt-meta { gap: 8px; margin-bottom: 18px; }
+.project-links { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 26px; }
+.project-links a { display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border: 1px solid var(--jet);
+  border-radius: 10px; color: var(--orange-yellow-crayola); font-size: var(--fs-6); font-weight: var(--fw-500);
+  text-decoration: none; transition: var(--transition-1); }
+.project-links a:hover { border-color: var(--orange-yellow-crayola); }
+.project-links svg { fill: currentColor; stroke: currentColor; }
+.project-links .ionicon-fill-none { fill: none; }
+.project-links .ionicon-stroke-width { stroke-width: 32px; }
+.project-links svg:not(:has(.ionicon-stroke-width)) { stroke: none; }
+.project-shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 0 0 30px; padding: 0; list-style: none; }
+.project-shots img { display: block; width: 100%; height: auto; aspect-ratio: 420 / 909; object-fit: cover; object-position: top;
+  border: 1px solid var(--jet); border-radius: 14px; }
+.project-points { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.project-points li { position: relative; padding-left: 18px; color: var(--light-gray); font-size: var(--fs-5); line-height: 1.65; }
+.project-points li::before { content: ""; position: absolute; left: 0; top: 0.7em; width: 6px; height: 6px; border-radius: 50%;
+  background: var(--orange-yellow-crayola); }
+.prompt-body p a { display: inline; color: var(--orange-yellow-crayola); }
+
+@media (max-width: 600px) {
+  .project-page .prompt-h1 { font-size: 22px; }
+  .project-page h2 { font-size: 18px; }
+  .project-shots { grid-template-columns: repeat(4, 46%); overflow-x: auto; scroll-snap-type: x proximity;
+    padding-bottom: 8px; }
+  .project-shots li { scroll-snap-align: start; }
 }

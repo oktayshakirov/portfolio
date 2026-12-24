@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#276aa5">
+  <meta name="author" content="Oktay Shakirov">
+  <title>Shake to AI: Open-Source Voice Assistant for Older People | Oktay Shakirov</title>
+  <meta name="description" content="Shake the phone and talk to AI in real time, with no menus and no typing. An open-source Android app for older people, and how I built it.">
+  <link rel="canonical" href="https://oktayshakirov.com/projects/shake-to-ai/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Oktay Shakirov">
+  <meta property="og:title" content="Shake to AI: Open-Source Voice Assistant for Older People">
+  <meta property="og:description" content="Shake the phone and talk to AI in real time, with no menus and no typing. An open-source Android app for older people, and how I built it.">
+  <meta property="og:image" content="https://oktayshakirov.com/assets/images/projects/pages/shake-to-ai-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://oktayshakirov.com/projects/shake-to-ai/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Shake to AI: Open-Source Voice Assistant for Older People">
+  <meta name="twitter:description" content="Shake the phone and talk to AI in real time, with no menus and no typing. An open-source Android app for older people, and how I built it.">
+  <meta name="twitter:image" content="https://oktayshakirov.com/assets/images/projects/pages/shake-to-ai-og.jpg">
+  <meta name="twitter:creator" content="@oktayshakirov">
+  <link rel="icon" href="../../assets/images/logo.ico" sizes="16x16 32x32 48x48">
+  <link rel="apple-touch-icon" href="../../assets/images/apple-touch-icon.png">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <link rel="stylesheet" href="../../assets/css/prompts.css">
+  <link rel="preload" href="../../assets/fonts/poppins-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/poppins-600.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://oktayshakirov.com/projects/shake-to-ai/","url":"https://oktayshakirov.com/projects/shake-to-ai/","name":"Shake to AI: Open-Source Voice Assistant for Older People | Oktay Shakirov","description":"Shake the phone and talk to AI in real time, with no menus and no typing. An open-source Android app for older people, and how I built it.","dateModified":"2026-12-24","author":{"@type":"Person","name":"Oktay Shakirov","url":"https://oktayshakirov.com/"},"mainEntity":{"@id":"https://oktayshakirov.com/projects/shake-to-ai/#project"}},{"@type":"MobileApplication","@id":"https://oktayshakirov.com/projects/shake-to-ai/#project","name":"Shake to AI","description":"Shake the phone and talk to AI in real time, with no menus and no typing. An open-source Android app for older people, and how I built it.","image":"https://oktayshakirov.com/assets/images/projects/pages/shake-to-ai-og.jpg","author":{"@type":"Person","name":"Oktay Shakirov","url":"https://oktayshakirov.com/"},"url":"https://oktayshakirov.com/projects/shake-to-ai/","applicationCategory":"CommunicationApplication","operatingSystem":"Android 8.0 and newer","sameAs":["https://github.com/oktayshakirov/shake-to-ai"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Oktay Shakirov","item":"https://oktayshakirov.com/"},{"@type":"ListItem","position":2,"name":"Shake to AI","item":"https://oktayshakirov.com/projects/shake-to-ai/"}]}]}</script>
+</head>
+
+<body>
+  <main class="prompts-page">
+    <article class="active prompt-article project-page">
+      <nav class="prompt-topbar" aria-label="Breadcrumb">
+        <a class="prompt-back" href="../../#projects">All projects</a>
+        <span>Solo Project</span>
+      </nav>
+      <img class="project-cover" src="../../assets/images/projects/shake-to-ai.webp" alt="Shake to AI cover" width="1600" height="900" fetchpriority="high">
+      <header>
+        <h1 class="prompt-h1">Shake to AI: an Android voice companion for older people</h1>
+      </header>
+      <p class="prompt-lead">Shake the phone and start talking. No menus and no typing, in six languages.</p>
+      <p class="prompt-meta" aria-label="Built with"><span class="prompt-tag">Kotlin</span><span class="prompt-tag">Android</span><span class="prompt-tag">WebRTC</span><span class="prompt-tag">OpenAI Realtime API</span></p>
+      <div class="project-links">
+        <a href="https://github.com/oktayshakirov/shake-to-ai" target="_blank" rel="noopener"><svg aria-hidden="true" width="18" height="18" xmlns="http://www.w3.org/2000/svg" class="ionicon" viewBox="0 0 512 512"><path d="M256 32C132.3 32 32 134.9 32 261.7c0 101.5 64.2 187.5 153.2 217.9a17.56 17.56 0 003.8.4c8.3 0 11.5-6.1 11.5-11.4 0-5.5-.2-19.9-.3-39.1a102.4 102.4 0 01-22.6 2.7c-43.1 0-52.9-33.5-52.9-33.5-10.2-26.5-24.9-33.6-24.9-33.6-19.5-13.7-.1-14.1 1.4-14.1h.1c22.5 2 34.3 23.8 34.3 23.8 11.2 19.6 26.2 25.1 39.6 25.1a63 63 0 0025.6-6c2-14.8 7.8-24.9 14.2-30.7-49.7-5.8-102-25.5-102-113.5 0-25.1 8.7-45.6 23-61.6-2.3-5.8-10-29.2 2.2-60.8a18.64 18.64 0 015-.5c8.1 0 26.4 3.1 56.6 24.1a208.21 208.21 0 01112.2 0c30.2-21 48.5-24.1 56.6-24.1a18.64 18.64 0 015 .5c12.2 31.6 4.5 55 2.2 60.8 14.3 16.1 23 36.6 23 61.6 0 88.2-52.4 107.6-102.3 113.3 8 7.1 15.2 21.1 15.2 42.5 0 30.7-.3 55.5-.3 63 0 5.4 3.1 11.5 11.4 11.5a19.35 19.35 0 004-.4C415.9 449.2 480 363.1 480 261.7 480 134.9 379.7 32 256 32z"/></svg> Open source on GitHub</a>
+      </div>
+      <ul class="project-shots" aria-label="Screenshots">
+        <li><img src="../../assets/images/projects/pages/shake-to-ai-1.webp" alt="Start screen with a large clock and one big microphone" loading="lazy" width="420" height="909"></li>
+        <li><img src="../../assets/images/projects/pages/shake-to-ai-2.webp" alt="Listening screen with a green microphone, in Bulgarian" loading="lazy" width="420" height="909"></li>
+        <li><img src="../../assets/images/projects/pages/shake-to-ai-3.webp" alt="Speaking screen with a blue sound wave, in Bulgarian" loading="lazy" width="420" height="909"></li>
+        <li><img src="../../assets/images/projects/pages/shake-to-ai-4.webp" alt="Language selection with six languages" loading="lazy" width="420" height="909"></li>
+      </ul>
+
+      <div class="prompt-body">
+        <section>
+          <h2>The problem</h2>
+          <p>AI you can talk to would help many older people, but the apps start with menus, small
+            buttons and a keyboard. Shake to AI has one action: shake the phone, or tap the big
+            microphone, and talk.</p>
+        </section>
+        <section>
+          <h2>What it does</h2>
+          <ul class="project-points">
+            <li><strong>Real conversation.</strong> It listens and answers out loud, and you can interrupt it.</li>
+            <li><strong>Patient.</strong> It waits when someone speaks slowly or stops to think.</li>
+            <li><strong>Ends on its own.</strong> Say goodbye, shake again, or just stop talking.</li>
+            <li><strong>Problems are spoken.</strong> No internet? The phone says so instead of showing a code.</li>
+            <li><strong>Six languages.</strong> English, German, Spanish, French, Portuguese and Bulgarian.</li>
+          </ul>
+        </section>
+        <section>
+          <h2>How I built it</h2>
+          <p>It is a native Android app in Kotlin that talks to the OpenAI Realtime API over WebRTC, the
+            technology behind video calls. The key is stored encrypted on the phone, or a small server
+            hands out keys that work for one minute. The app does not save recordings or transcripts.</p>
+        </section>
+        <section>
+          <h2>The hard part</h2>
+          <p>The phone must notice a shake, but not start a call every time someone picks it up or walks
+            with it. The app waits for several strong movements in a short time. A live meter in the
+            settings shows how strong a shake is, so it can be adjusted for weaker hands.</p>
+        </section>
+        <section>
+          <h2>Questions</h2>
+          <h3>Who sets it up?</h3>
+          <p>A relative, once: language, voice and the OpenAI key. After that nobody has to open the settings.</p>
+          <h3>What does it cost?</h3>
+          <p>The app is free and open source. OpenAI charges for the conversations by use, so set a
+            monthly limit in your OpenAI account.</p>
+        </section>
+      </div>
+
+      <nav class="prompts-foot prompt-links" aria-label="More">
+        <a href="../tinnitus-help/">Next: Tinnitus Help</a>
+        <a href="../../#projects">All projects</a>
+        <a href="../../#contact">Contact me</a>
+      </nav>
+    </article>
+  </main>
+  <script type="module" src="../../assets/js/prompts.js"></script>
+</body>
+
+</html>

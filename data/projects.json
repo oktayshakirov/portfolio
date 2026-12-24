@@ -1,5 +1,16 @@
 [
   {
+    "title": "Muscle Pal",
+    "description": "Offline-first workout app: tap a muscle on the body map to find exercises, then follow looping 3D animations of correct form with the worked muscles highlighted. Animations come from my own Blender pipeline. Includes workout logging, recovery tracking and home screen widgets. Coming to the App Store and Google Play.",
+    "category": ["applications"],
+    "status": "In Development",
+    "type": "Solo Project",
+    "technologies": "React Native | SQLite | Blender",
+    "image": "./assets/images/projects/muscle-pal.webp",
+    "currentlyBuilding": true,
+    "page": "muscle-pal"
+  },
+  {
     "title": "Drone Pal",
     "description": "Helps drone pilots decide when to fly with a Go/No-Go call from live weather and safety data, plus a no fly zone map.",
     "category": ["applications"],
@@ -10,7 +21,18 @@
     "links": {
       "ios": "https://apps.apple.com/de/app/drone-pal/id6760303630?l=en-GB",
       "android": "https://play.google.com/store/apps/details?id=com.shadev.dronepal"
-    }
+    },
+    "page": "drone-pal"
+  },
+  {
+    "title": "AI Content Automation",
+    "description": "My own pipelines turn a topic into a checked article, a narrated video and social posts, and a manuscript into an audiobook.",
+    "category": ["ai"],
+    "status": "Complete Build",
+    "type": "Solo Project",
+    "technologies": "Claude Code | n8n | Python",
+    "image": "./assets/images/projects/ai-content-automation.webp",
+    "page": "ai-content-automation"
   },
   {
     "title": "TheCrypto.Wiki",
@@ -23,7 +45,8 @@
     "links": {
       "preview": "https://www.thecrypto.wiki",
       "github": "https://github.com/oktayshakirov/crypto-wiki"
-    }
+    },
+    "page": "the-crypto-wiki"
   },
   {
     "title": "Shake to AI",
@@ -35,17 +58,50 @@
     "image": "./assets/images/projects/shake-to-ai.webp",
     "links": {
       "github": "https://github.com/oktayshakirov/shake-to-ai"
-    }
+    },
+    "page": "shake-to-ai"
   },
   {
-    "title": "Muscle Pal",
-    "description": "Offline-first workout app: tap a muscle on the body map to find exercises, then follow looping 3D animations of correct form with the worked muscles highlighted. Animations come from my own Blender pipeline. Includes workout logging, recovery tracking and home screen widgets. Coming to the App Store and Google Play.",
+    "title": "Crypto Wiki App",
+    "description": "Mobile app for TheCrypto.Wiki with crypto guides, news and portfolio tracking, plus widgets and push notifications.",
     "category": ["applications"],
-    "status": "In Development",
+    "status": "Complete Build",
     "type": "Solo Project",
-    "technologies": "React Native | SQLite | Blender",
-    "image": "./assets/images/projects/muscle-pal.webp",
-    "currentlyBuilding": true
+    "technologies": "React Native | Expo | Firebase",
+    "image": "./assets/images/projects/cryptowiki-app.webp",
+    "links": {
+      "ios": "https://apps.apple.com/de/app/crypto-wiki/id6742765176",
+      "android": "https://play.google.com/store/apps/details?id=com.shadev.thecryptowiki"
+    },
+    "page": "the-crypto-wiki"
+  },
+  {
+    "title": "TinnitusHelp.me",
+    "description": "Content platform with articles on tinnitus causes, relief and sound therapy.",
+    "category": ["websites", "designs"],
+    "status": "Complete Build",
+    "type": "Solo Project",
+    "technologies": "Next.js | TypeScript | Material-UI",
+    "image": "./assets/images/projects/tinnitus-blog.webp",
+    "links": {
+      "preview": "https://www.tinnitushelp.me/",
+      "github": "https://github.com/oktayshakirov/tinnitus-blog"
+    },
+    "page": "tinnitus-help"
+  },
+  {
+    "title": "Tinnitus Help App",
+    "description": "Articles, sound therapy and a daily journal tracker that help people manage tinnitus, plus widgets and push notifications.",
+    "category": ["applications"],
+    "status": "Complete Build",
+    "type": "Solo Project",
+    "technologies": "React Native | Expo | Firebase",
+    "image": "./assets/images/projects/tinnitushelp-app.webp",
+    "links": {
+      "ios": "https://apps.apple.com/de/app/tinnitushelp-me/id6741688965?l=en-GB",
+      "android": "https://play.google.com/store/apps/details?id=com.shadev.tinnitushelpme"
+    },
+    "page": "tinnitus-help"
   },
   {
     "title": "Love Swipe",
@@ -61,45 +117,6 @@
     }
   },
   {
-    "title": "Crypto Wiki App",
-    "description": "Mobile app for TheCrypto.Wiki with crypto guides, news and portfolio tracking, plus widgets and push notifications.",
-    "category": ["applications"],
-    "status": "Complete Build",
-    "type": "Solo Project",
-    "technologies": "React Native | Expo | Firebase",
-    "image": "./assets/images/projects/cryptowiki-app.webp",
-    "links": {
-      "ios": "https://apps.apple.com/de/app/crypto-wiki/id6742765176",
-      "android": "https://play.google.com/store/apps/details?id=com.shadev.thecryptowiki"
-    }
-  },
-  {
-    "title": "Tinnitus Help App",
-    "description": "Articles, sound therapy and a daily journal tracker that help people manage tinnitus, plus widgets and push notifications.",
-    "category": ["applications"],
-    "status": "Complete Build",
-    "type": "Solo Project",
-    "technologies": "React Native | Expo | Firebase",
-    "image": "./assets/images/projects/tinnitushelp-app.webp",
-    "links": {
-      "ios": "https://apps.apple.com/de/app/tinnitushelp-me/id6741688965?l=en-GB",
-      "android": "https://play.google.com/store/apps/details?id=com.shadev.tinnitushelpme"
-    }
-  },
-  {
-    "title": "TinnitusHelp.me",
-    "description": "Content platform with articles on tinnitus causes, relief and sound therapy.",
-    "category": ["websites", "designs"],
-    "status": "Complete Build",
-    "type": "Solo Project",
-    "technologies": "Next.js | TypeScript | Material-UI",
-    "image": "./assets/images/projects/tinnitus-blog.webp",
-    "links": {
-      "preview": "https://www.tinnitushelp.me/",
-      "github": "https://github.com/oktayshakirov/tinnitus-blog"
-    }
-  },
-  {
     "title": "Moment Tracker App",
     "description": "Turns meaningful dates into live countdowns and \"days since\" trackers for life events.",
     "category": ["applications"],
@@ -110,6 +127,82 @@
     "links": {
       "ios": "https://apps.apple.com/de/app/moment-tracker-life-events/id6777827650?l=en-GB",
       "android": "https://play.google.com/store/apps/details?id=com.shadev.momenttracker"
+    }
+  },
+  {
+    "title": "EnEmZet Online Store",
+    "description": "Online store for a Bulgarian company, built with Next.js, TypeScript and MySQL.",
+    "category": ["websites"],
+    "status": "Complete Build",
+    "type": "Solo Project",
+    "technologies": "Next.js | TypeScript | MySQL",
+    "image": "./assets/images/projects/enemzet.webp",
+    "links": {
+      "preview": "https://enemzet.bg/",
+      "github": "https://github.com/En-Em-Zet"
+    }
+  },
+  {
+    "title": "Bayer USA Health App",
+    "description": "Medical information portal for Bayer USA, including an AI chatbot integration.",
+    "category": ["websites"],
+    "status": "Frontend",
+    "type": "Team Project",
+    "technologies": "Drupal | PHP | CSS",
+    "image": "./assets/images/projects/bayer-askmed.webp",
+    "links": {
+      "preview": "https://askmed.bayer.com/"
+    }
+  },
+  {
+    "title": "Ogno Marketing Dashboard",
+    "description": "Marketing dashboard for tracking campaigns, built during my internship at Ogno.",
+    "category": ["applications", "designs"],
+    "status": "Complete Build",
+    "type": "Solo Project",
+    "technologies": "React.js | Strapi.js | MySQL",
+    "image": "./assets/images/projects/ogno-dashboard.webp",
+    "links": {
+      "preview": "https://ogno.netlify.app/",
+      "github": "https://github.com/oktayshakirov/marketing-dashboard"
+    }
+  },
+  {
+    "title": "Inventory Management App",
+    "description": "Inventory management web app for a large designer outlet store in Bulgaria, designed in Figma and built in React.",
+    "category": ["applications", "designs"],
+    "status": "Design + Frontend",
+    "type": "Team Project",
+    "technologies": "Figma | React.js | Chakra UI",
+    "image": "./assets/images/projects/contour.webp",
+    "links": {
+      "preview": "https://contour.bg",
+      "figma": "https://www.figma.com/file/8mCYvhRkKW89CIWHRAy9RU/Contour.bg-(Demo)?type=design&t=PKX6RVacjJ6Nuqei-6"
+    }
+  },
+  {
+    "title": "Hello Berlin 365",
+    "description": "Single-page website for a Berlin creative agency offering web design, drone shots and print.",
+    "category": ["websites", "designs"],
+    "status": "Complete Build",
+    "type": "Solo Project",
+    "technologies": "Next.js | Shadcn UI | Tailwind CSS",
+    "image": "./assets/images/projects/helloberlin365.webp",
+    "links": {
+      "preview": "https://helloberlin365.vercel.app",
+      "github": "https://github.com/oktayshakirov/helloberlin365"
+    }
+  },
+  {
+    "title": "Cortextual AI Website",
+    "description": "Company website for Cortextual AI, a studio that builds and launches AI software.",
+    "category": ["websites", "ai"],
+    "status": "Frontend",
+    "type": "Solo Project",
+    "technologies": "Wordpress",
+    "image": "./assets/images/projects/cortextual.webp",
+    "links": {
+      "preview": "https://cortextual.ai"
     }
   },
   {
@@ -152,17 +245,18 @@
     }
   },
   {
-    "title": "Hello Berlin 365",
-    "description": "Single-page website for a Berlin creative agency offering web design, drone shots and print.",
-    "category": ["websites", "designs"],
-    "status": "Complete Build",
-    "type": "Solo Project",
-    "technologies": "Next.js | Shadcn UI | Tailwind CSS",
-    "image": "./assets/images/projects/helloberlin365.webp",
+    "title": "MyWorkPhoto AI",
+    "description": "AI headshot generator that turns selfies into professional photos for your CV or LinkedIn.",
+    "category": ["websites", "designs", "applications", "ai"],
+    "status": "Design + Frontend + AI Integration",
+    "type": "Team Project",
+    "technologies": "Figma | React.js | Chakra UI",
+    "image": "./assets/images/projects/myworkphoto.webp",
     "links": {
-      "preview": "https://helloberlin365.vercel.app",
-      "github": "https://github.com/oktayshakirov/helloberlin365"
-    }
+      "previewShutDown": true,
+      "figma": "https://www.figma.com/file/eUARUbGIBm2KuNNnvdXDkA/MyWorkPhoto?type=design&mode=design&t=zuAWuwuUFFqp1leb-1"
+    },
+    "archived": true
   },
   {
     "title": "MyFitPhoto AI",
@@ -174,58 +268,8 @@
     "image": "./assets/images/projects/myfitphoto.webp",
     "links": {
       "previewShutDown": true
-    }
-  },
-  {
-    "title": "Clonings AI",
-    "description": "AI platform for creating digital clones of yourself, fictional characters or famous people.",
-    "category": ["applications", "websites", "ai"],
-    "status": "Frontend",
-    "type": "Team Project",
-    "technologies": "React.js | Chakra UI",
-    "image": "./assets/images/projects/clonings.webp",
-    "links": {
-      "previewShutDown": true,
-      "github": "https://github.com/oktayshakirov/clonings-ai"
-    }
-  },
-  {
-    "title": "Cortextual AI Website",
-    "description": "Company website for Cortextual AI, a studio that builds and launches AI software.",
-    "category": ["websites", "ai"],
-    "status": "Frontend",
-    "type": "Solo Project",
-    "technologies": "Wordpress",
-    "image": "./assets/images/projects/cortextual.webp",
-    "links": {
-      "preview": "https://cortextual.ai"
-    }
-  },
-  {
-    "title": "FashionSwap App",
-    "description": "App for swapping clothes onto your photo, taken from pictures of other people or from images of clothes.",
-    "category": ["applications", "designs"],
-    "status": "Design + Frontend",
-    "type": "Team Project",
-    "technologies": "Figma | React.js | Chakra UI",
-    "image": "./assets/images/projects/fashionswap.webp",
-    "links": {
-      "previewShutDown": true,
-      "figma": "https://www.figma.com/file/E0LCV0R8Z1quFISQnEXsJH/FashionSwap?type=design&node-id=34%3A88&mode=design&t=5Zdkopqchsl0NiUf-1"
-    }
-  },
-  {
-    "title": "Inventory Management App",
-    "description": "Inventory management web app for a large designer outlet store in Bulgaria, designed in Figma and built in React.",
-    "category": ["applications", "designs"],
-    "status": "Design + Frontend",
-    "type": "Team Project",
-    "technologies": "Figma | React.js | Chakra UI",
-    "image": "./assets/images/projects/contour.webp",
-    "links": {
-      "preview": "https://contour.bg",
-      "figma": "https://www.figma.com/file/8mCYvhRkKW89CIWHRAy9RU/Contour.bg-(Demo)?type=design&t=PKX6RVacjJ6Nuqei-6"
-    }
+    },
+    "archived": true
   },
   {
     "title": "MyBestWishes AI",
@@ -238,58 +282,36 @@
     "links": {
       "previewShutDown": true,
       "figma": "https://www.figma.com/file/Q8TREoM195xySYKnNjjMun/MyBestWishes-2.0?type=design&mode=design&t=zuAWuwuUFFqp1leb-0"
-    }
+    },
+    "archived": true
   },
   {
-    "title": "MyWorkPhoto AI",
-    "description": "AI headshot generator that turns selfies into professional photos for your CV or LinkedIn.",
-    "category": ["websites", "designs", "applications", "ai"],
-    "status": "Design + Frontend + AI Integration",
-    "type": "Team Project",
-    "technologies": "Figma | React.js | Chakra UI",
-    "image": "./assets/images/projects/myworkphoto.webp",
-    "links": {
-      "previewShutDown": true,
-      "figma": "https://www.figma.com/file/eUARUbGIBm2KuNNnvdXDkA/MyWorkPhoto?type=design&mode=design&t=zuAWuwuUFFqp1leb-1"
-    }
-  },
-  {
-    "title": "Ogno Marketing Dashboard",
-    "description": "Marketing dashboard for tracking campaigns, built during my internship at Ogno.",
-    "category": ["applications", "designs"],
-    "status": "Complete Build",
-    "type": "Solo Project",
-    "technologies": "React.js | Strapi.js | MySQL",
-    "image": "./assets/images/projects/ogno-dashboard.webp",
-    "links": {
-      "preview": "https://ogno.netlify.app/",
-      "github": "https://github.com/oktayshakirov/marketing-dashboard"
-    }
-  },
-  {
-    "title": "Bayer USA Health App",
-    "description": "Medical information portal for Bayer USA, including an AI chatbot integration.",
-    "category": ["websites"],
+    "title": "Clonings AI",
+    "description": "AI platform for creating digital clones of yourself, fictional characters or famous people.",
+    "category": ["applications", "websites", "ai"],
     "status": "Frontend",
     "type": "Team Project",
-    "technologies": "Drupal | PHP | CSS",
-    "image": "./assets/images/projects/bayer-askmed.webp",
+    "technologies": "React.js | Chakra UI",
+    "image": "./assets/images/projects/clonings.webp",
     "links": {
-      "preview": "https://askmed.bayer.com/"
-    }
+      "previewShutDown": true,
+      "github": "https://github.com/oktayshakirov/clonings-ai"
+    },
+    "archived": true
   },
   {
-    "title": "EnEmZet Online Store",
-    "description": "Online store for a Bulgarian company, built with Next.js, TypeScript and MySQL.",
-    "category": ["websites"],
-    "status": "Complete Build",
-    "type": "Solo Project",
-    "technologies": "Next.js | TypeScript | MySQL",
-    "image": "./assets/images/projects/enemzet.webp",
+    "title": "FashionSwap App",
+    "description": "App for swapping clothes onto your photo, taken from pictures of other people or from images of clothes.",
+    "category": ["applications", "designs"],
+    "status": "Design + Frontend",
+    "type": "Team Project",
+    "technologies": "Figma | React.js | Chakra UI",
+    "image": "./assets/images/projects/fashionswap.webp",
     "links": {
-      "preview": "https://enemzet.bg/",
-      "github": "https://github.com/En-Em-Zet"
-    }
+      "previewShutDown": true,
+      "figma": "https://www.figma.com/file/E0LCV0R8Z1quFISQnEXsJH/FashionSwap?type=design&node-id=34%3A88&mode=design&t=5Zdkopqchsl0NiUf-1"
+    },
+    "archived": true
   },
   {
     "title": "Timeazon Online Store",
@@ -303,7 +325,22 @@
     "links": {
       "preview": "https://timeazon.netlify.app/",
       "github": "https://github.com/oktayshakirov/timeazon-fullstack"
-    }
+    },
+    "archived": true
+  },
+  {
+    "title": "Personal Portfolio",
+    "description": "This website, built with vanilla JavaScript modules and no framework.",
+    "category": ["websites", "designs"],
+    "status": "Frontend",
+    "type": "Solo Project",
+    "technologies": "JavaScript | CSS | HTML",
+    "image": "./assets/images/projects/portfolio.webp",
+    "links": {
+      "preview": "/",
+      "github": "https://github.com/oktayshakirov/portfolio"
+    },
+    "archived": true
   },
   {
     "title": "Weather App",
@@ -317,7 +354,8 @@
     "links": {
       "preview": "https://oktayshakirov.github.io/weather-app/",
       "github": "https://github.com/oktayshakirov/weather-app"
-    }
+    },
+    "archived": true
   },
   {
     "title": "Pigletz Memory Game",
@@ -331,7 +369,8 @@
     "links": {
       "preview": "https://oktayshakirov.github.io/pigletz-matching/",
       "github": "https://github.com/oktayshakirov/pigletz-matching"
-    }
+    },
+    "archived": true
   },
   {
     "title": "Team Management Tool",
@@ -346,19 +385,6 @@
     "links": {
       "previewShutDown": true,
       "github": "https://github.com/oktayshakirov/team-manager"
-    }
-  },
-  {
-    "title": "Personal Portfolio",
-    "description": "This website, built with vanilla JavaScript modules and no framework.",
-    "category": ["websites", "designs"],
-    "status": "Frontend",
-    "type": "Solo Project",
-    "technologies": "JavaScript | CSS | HTML",
-    "image": "./assets/images/projects/portfolio.webp",
-    "links": {
-      "preview": "/",
-      "github": "https://github.com/oktayshakirov/portfolio"
     }
   },
   {

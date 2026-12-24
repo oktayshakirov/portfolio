@@ -1,0 +1,206 @@
+[
+  {
+    "slug": "drone-pal",
+    "name": "Drone Pal",
+    "schema": "MobileApplication",
+    "schemaCategory": "UtilitiesApplication",
+    "os": "iOS, Android",
+    "headline": "Drone Pal: is it a good time to fly my drone?",
+    "seoTitle": "Drone Pal: Go/No-Go Weather App for Drone Pilots",
+    "description": "Drone Pal turns wind, gusts, visibility, rain and the Kp index into one Go or No-Go call for drone pilots. What the app does and how I built it.",
+    "lead": "One green, yellow or red answer before every flight, with limits that fit the weight of your drone.",
+    "stack": [
+      "React Native",
+      "Expo",
+      "TypeScript",
+      "Apple WeatherKit",
+      "Cloudflare Workers"
+    ],
+    "shots": [
+      {
+        "src": "./assets/images/projects/pages/drone-pal-1.webp",
+        "alt": "Drone Pal home screen with a green Go call and the current conditions"
+      },
+      {
+        "src": "./assets/images/projects/pages/drone-pal-2.webp",
+        "alt": "Go/No-Go screen with a status for visibility, wind, gusts, rain, Kp index and UV"
+      },
+      {
+        "src": "./assets/images/projects/pages/drone-pal-3.webp",
+        "alt": "No fly zone map with airports and heliports"
+      },
+      {
+        "src": "./assets/images/projects/pages/drone-pal-4.webp",
+        "alt": "Weather screen with a 24-hour forecast"
+      }
+    ],
+    "updated": "2026-12-24"
+  },
+  {
+    "slug": "ai-content-automation",
+    "name": "AI Content Automation",
+    "schema": "CreativeWork",
+    "headline": "AI content automation: from a topic to a finished post and video",
+    "seoTitle": "AI Content Automation with Claude Code and n8n",
+    "description": "How my own AI pipelines turn a topic into a checked article, a narrated video and social posts, and where a person stays in charge.",
+    "lead": "I run two content sites, their social accounts and several YouTube channels alone. These pipelines do the repetitive work, and I make the decisions.",
+    "stack": [
+      "Claude Code",
+      "n8n",
+      "Python",
+      "YouTube API"
+    ],
+    "video": {
+      "id": "Ui9BimDKbKQ",
+      "title": "Did AI Just Break Bitcoin? What the NSA Warning Really Said"
+    },
+    "videoHeading": "A video made this way",
+    "updated": "2026-12-24"
+  },
+  {
+    "slug": "the-crypto-wiki",
+    "name": "The Crypto Wiki",
+    "schema": "WebSite",
+    "headline": "The Crypto Wiki: a crypto learning site and its app",
+    "seoTitle": "The Crypto Wiki: Crypto Guides Website and Mobile App",
+    "description": "The Crypto Wiki explains crypto in plain words, with guides, exchange reviews, live tools and an app. What it does and how I built both.",
+    "lead": "Plain guides for people who are new to crypto, exchange reviews and live market tools, on the web and in an app.",
+    "stack": [
+      "Next.js",
+      "React",
+      "React Native",
+      "Expo",
+      "Firebase",
+      "Cloudflare"
+    ],
+    "shots": [
+      {
+        "src": "./assets/images/projects/pages/crypto-wiki-1.webp",
+        "alt": "The Crypto Wiki app home screen with an article"
+      },
+      {
+        "src": "./assets/images/projects/pages/crypto-wiki-2.webp",
+        "alt": "Crypto tools: staking calculator and Bitcoin rainbow chart"
+      },
+      {
+        "src": "./assets/images/projects/pages/crypto-wiki-3.webp",
+        "alt": "Portfolio tracker with total value and single coins"
+      },
+      {
+        "src": "./assets/images/projects/pages/crypto-wiki-4.webp",
+        "alt": "Home screen widgets: portfolio, fear and greed index and heatmap"
+      }
+    ],
+    "updated": "2026-12-24"
+  },
+  {
+    "slug": "shake-to-ai",
+    "name": "Shake to AI",
+    "schema": "MobileApplication",
+    "schemaCategory": "CommunicationApplication",
+    "os": "Android 8.0 and newer",
+    "headline": "Shake to AI: an Android voice companion for older people",
+    "seoTitle": "Shake to AI: Open-Source Voice Assistant for Older People",
+    "description": "Shake the phone and talk to AI in real time, with no menus and no typing. An open-source Android app for older people, and how I built it.",
+    "lead": "Shake the phone and start talking. No menus and no typing, in six languages.",
+    "stack": [
+      "Kotlin",
+      "Android",
+      "WebRTC",
+      "OpenAI Realtime API"
+    ],
+    "shots": [
+      {
+        "src": "./assets/images/projects/pages/shake-to-ai-1.webp",
+        "alt": "Start screen with a large clock and one big microphone"
+      },
+      {
+        "src": "./assets/images/projects/pages/shake-to-ai-2.webp",
+        "alt": "Listening screen with a green microphone, in Bulgarian"
+      },
+      {
+        "src": "./assets/images/projects/pages/shake-to-ai-3.webp",
+        "alt": "Speaking screen with a blue sound wave, in Bulgarian"
+      },
+      {
+        "src": "./assets/images/projects/pages/shake-to-ai-4.webp",
+        "alt": "Language selection with six languages"
+      }
+    ],
+    "updated": "2026-12-24"
+  },
+  {
+    "slug": "tinnitus-help",
+    "name": "Tinnitus Help",
+    "schema": "WebSite",
+    "headline": "Tinnitus Help: articles, calming sounds and a daily journal",
+    "seoTitle": "Tinnitus Help: Website and App for Living with Tinnitus",
+    "description": "Tinnitus Help has articles, sound therapy and a daily journal for people with ringing in the ears, on the web and in an app. How I built both.",
+    "lead": "A website and an app for people who live with ringing in their ears: clear articles, sounds that help you relax, and a journal that shows what makes a day better or worse.",
+    "stack": [
+      "Next.js",
+      "TypeScript",
+      "Material UI",
+      "React Native",
+      "Expo",
+      "Firebase"
+    ],
+    "shots": [
+      {
+        "src": "./assets/images/projects/pages/tinnitus-help-1.webp",
+        "alt": "Tinnitus Help app home screen with articles"
+      },
+      {
+        "src": "./assets/images/projects/pages/tinnitus-help-2.webp",
+        "alt": "Calming sounds in the app: fire, sea and cat purrs"
+      },
+      {
+        "src": "./assets/images/projects/pages/tinnitus-help-3.webp",
+        "alt": "Daily journal with loudness, possible causes and trends"
+      },
+      {
+        "src": "./assets/images/projects/pages/tinnitus-help-4.webp",
+        "alt": "Home screen widgets with the journal, a daily tip and a sound"
+      }
+    ],
+    "updated": "2026-12-24"
+  },
+  {
+    "slug": "muscle-pal",
+    "name": "Muscle Pal",
+    "schema": "MobileApplication",
+    "schemaCategory": "HealthApplication",
+    "os": "iOS, Android",
+    "badge": "In development",
+    "headline": "Muscle Pal: a workout app with its own 3D exercise animations",
+    "seoTitle": "Muscle Pal: Workout App with 3D Exercise Animations",
+    "description": "Muscle Pal is an offline workout app with 3D exercise animations from my own Blender pipeline. What it does, how it is built and where it stands.",
+    "lead": "The app I am building right now. Tap a muscle, see which exercises train it, and watch each one from several sides, without internet.",
+    "stack": [
+      "React Native",
+      "Expo",
+      "TypeScript",
+      "SQLite",
+      "Blender"
+    ],
+    "shots": [
+      {
+        "src": "./assets/images/projects/pages/muscle-pal-1.webp",
+        "alt": "Barbell squat animation with the working muscles in red"
+      },
+      {
+        "src": "./assets/images/projects/pages/muscle-pal-2.webp",
+        "alt": "The same squat from three cameras at once"
+      },
+      {
+        "src": "./assets/images/projects/pages/muscle-pal-3.webp",
+        "alt": "Exercise library with filters by muscle and equipment"
+      },
+      {
+        "src": "./assets/images/projects/pages/muscle-pal-4.webp",
+        "alt": "Body view that shows which muscles have recovered"
+      }
+    ],
+    "updated": "2026-12-24"
+  }
+]

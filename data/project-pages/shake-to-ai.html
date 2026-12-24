@@ -1,0 +1,36 @@
+        <section>
+          <h2>The problem</h2>
+          <p>AI you can talk to would help many older people, but the apps start with menus, small
+            buttons and a keyboard. Shake to AI has one action: shake the phone, or tap the big
+            microphone, and talk.</p>
+        </section>
+        <section>
+          <h2>What it does</h2>
+          <ul class="project-points">
+            <li><strong>Real conversation.</strong> It listens and answers out loud, and you can interrupt it.</li>
+            <li><strong>Patient.</strong> It waits when someone speaks slowly or stops to think.</li>
+            <li><strong>Ends on its own.</strong> Say goodbye, shake again, or just stop talking.</li>
+            <li><strong>Problems are spoken.</strong> No internet? The phone says so instead of showing a code.</li>
+            <li><strong>Six languages.</strong> English, German, Spanish, French, Portuguese and Bulgarian.</li>
+          </ul>
+        </section>
+        <section>
+          <h2>How I built it</h2>
+          <p>It is a native Android app in Kotlin that talks to the OpenAI Realtime API over WebRTC, the
+            technology behind video calls. The key is stored encrypted on the phone, or a small server
+            hands out keys that work for one minute. The app does not save recordings or transcripts.</p>
+        </section>
+        <section>
+          <h2>The hard part</h2>
+          <p>The phone must notice a shake, but not start a call every time someone picks it up or walks
+            with it. The app waits for several strong movements in a short time. A live meter in the
+            settings shows how strong a shake is, so it can be adjusted for weaker hands.</p>
+        </section>
+        <section>
+          <h2>Questions</h2>
+          <h3>Who sets it up?</h3>
+          <p>A relative, once: language, voice and the OpenAI key. After that nobody has to open the settings.</p>
+          <h3>What does it cost?</h3>
+          <p>The app is free and open source. OpenAI charges for the conversations by use, so set a
+            monthly limit in your OpenAI account.</p>
+        </section>

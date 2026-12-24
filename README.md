@@ -1,6 +1,6 @@
 # Portfolio
 
-My personal portfolio at [oktayshakirov.com](https://oktayshakirov.com). A fully responsive single-page site built with plain HTML, CSS and JavaScript modules. No framework: most content lives in JSON files. Projects, prompts and audiobooks are written into the pages by three small scripts, the rest is rendered in the browser.
+My personal portfolio at [oktayshakirov.com](https://oktayshakirov.com). A fully responsive single-page site built with plain HTML, CSS and JavaScript modules. No framework: most content lives in JSON files. Projects, prompts and audiobooks are written into the pages by four small scripts, the rest is rendered in the browser.
 
 <p align="center">
   <a href="https://oktayshakirov.com">
@@ -48,9 +48,11 @@ assets/images/               Images (projects/, certificates/, icons)
 assets/fonts/                Self-hosted Poppins
 assets/vendor/ionicons/      Self-hosted Ionicons 7.4.0 (only the icons in use, see below)
 privacy-policy/              App privacy policies
+projects/                    One page per main project (built, see Project pages)
 prompts/                     Free prompts: the catalogue and one page per prompt (built, see Prompts)
 audiobooks/                  All my audiobooks on one page (built, see Audiobooks)
 scripts/build-projects.mjs   Writes the project cards into index.html
+scripts/build-project-pages.mjs  Builds projects/ and its block in sitemap.xml
 scripts/build-prompts.mjs    Builds prompts/ and the prompts block in sitemap.xml
 scripts/build-audiobooks.mjs Builds audiobooks/ and the audiobooks block in sitemap.xml
 sitemap.xml, robots.txt      Search engines
@@ -125,7 +127,20 @@ It needs Node 22.7 or newer and nothing to install. Each project looks like this
 - `context` is optional and shown after `type`
 - `links`: `preview`, `ios`, `android`, `github` and `figma` take a URL. Set `previewDisabled`, `iosDisabled` or `androidDisabled` to `true` for a greyed-out "coming soon" button, or `previewShutDown` to `true` for a project that is no longer online
 - `"currentlyBuilding": true` shows the project in the "Currently Building" card at the top instead of the grid
-- `"archived": true` moves the project to the "Archive" filter and hides it everywhere else
+- `"archived": true` moves the project to the "Archive" filter. It also opens with the "Show older projects" button under the list, together with the other archived projects of the category on show
+- `page` (optional) is the folder of the project's own page. The cover then gets a small "Details" button that opens it. A website and its app can share one page
+
+The order of the file is the order on the site: the best projects come first. Do not add links to the code on app cards.
+
+### Project pages
+
+The main projects have their own page at `/projects/<slug>/`, so search engines can find them. The facts are in `data/project-pages.json`, the text in `data/project-pages/<slug>.html`, and the cover and the store and website buttons come from the project cards. After an edit, build:
+
+```bash
+node scripts/build-project-pages.mjs
+```
+
+Each entry has `slug`, `name`, `headline` (the page's h1), `seoTitle`, `description` (search results and shared links), `lead`, `stack`, `shots` (screenshots, 420 px wide), `updated`, `schema` with `schemaCategory` and `os` for the structured data, and optionally `badge` and `video`. Every page also needs a share image, `assets/images/projects/pages/<slug>-og.jpg` (1200x630). Keep the text short and general: what it does, how it is built, the hard part and a few questions.
 
 ### Side projects
 

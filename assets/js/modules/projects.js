@@ -19,47 +19,63 @@ export const initProjectImages = () => {
   });
 };
 
+// The category on show, and whether its archived projects are shown with it
+let currentCategory = "all";
+let archiveOpen = false;
+
+/**
+ * Show the projects of the current category. Archived ones stay out until the
+ * visitor opens them with the button under the list or the "Archive" filter.
+ */
+const renderProjects = () => {
+  let archivedCount = 0;
+
+  document.querySelectorAll("[data-filter-item]").forEach((item) => {
+    const categories = item.dataset.category?.split(" ") || [];
+    const archived = categories.includes("archive");
+    const matches =
+      currentCategory === "all" || categories.includes(currentCategory);
+
+    if (matches && archived) archivedCount += 1;
+    item.classList.toggle(
+      "active",
+      matches && (!archived || archiveOpen || currentCategory === "archive"),
+    );
+  });
+
+  const toggle = document.querySelector("[data-archive-toggle]");
+  if (!toggle) return;
+  toggle.hidden = currentCategory === "archive" || archivedCount === 0;
+  toggle.setAttribute("aria-expanded", String(archiveOpen));
+  toggle.querySelector("[data-archive-label]").textContent = archiveOpen
+    ? "Hide older projects"
+    : `Show ${archivedCount} older project${archivedCount === 1 ? "" : "s"}`;
+};
+
 /**
  * Filter projects based on selected category
  * @param {string} selectedValue - Selected filter value
  */
 const filterProjects = (selectedValue) => {
-  const filterItems = document.querySelectorAll("[data-filter-item]");
-
-  filterItems.forEach((item) => {
-    const categories = item.dataset.category?.split(" ") || [];
-    const matches =
-      selectedValue === "all"
-        ? !categories.includes("archive")
-        : categories.includes(selectedValue);
-    if (matches) {
-      item.classList.add("active");
-    } else {
-      item.classList.remove("active");
-    }
-  });
-
-  const archiveNote = document.querySelector("[data-archive-note]");
-  if (archiveNote) archiveNote.hidden = selectedValue !== "all";
+  currentCategory = selectedValue;
+  archiveOpen = false;
+  renderProjects();
 };
 
 /**
- * The line under the projects that says how many are in the archive
- * @param {NodeList} filterBtns - Filter buttons
+ * The button under the projects that shows and hides the archived ones
  */
-const initArchiveNote = (filterBtns) => {
-  const note = document.querySelector("[data-archive-note]");
-  const count = document.querySelectorAll('[data-category="archive"]').length;
-  if (!note || count === 0) return;
+const initArchiveToggle = () => {
+  const toggle = document.querySelector("[data-archive-toggle]");
+  if (!toggle) return;
 
-  note.querySelector("[data-archive-count]").textContent = count;
-  note.hidden = false;
-  note.querySelector("[data-archive-link]").addEventListener("click", () => {
-    Array.from(filterBtns)
-      .find((btn) => btn.textContent.trim() === "Archive")
-      ?.click();
-    document.querySelector(".project-list").scrollIntoView();
+  toggle.addEventListener("click", () => {
+    archiveOpen = !archiveOpen;
+    renderProjects();
+    // The list just got shorter: stay at its end instead of landing further down
+    if (!archiveOpen) toggle.scrollIntoView({ block: "center" });
   });
+  renderProjects();
 };
 
 /**
@@ -104,5 +120,5 @@ export const initProjectFilter = () => {
     });
   });
 
-  initArchiveNote(filterBtns);
+  initArchiveToggle();
 };

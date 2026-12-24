@@ -1,0 +1,39 @@
+        <section>
+          <h2>The problem</h2>
+          <p>I fly drones myself. Before a flight you check wind, gusts, visibility, rain and the
+            airspace, often in different apps, and then you still have to decide. Drone Pal puts it
+            on one screen and gives you a clear call.</p>
+        </section>
+        <section>
+          <h2>What it does</h2>
+          <ul class="project-points">
+            <li><strong>Go or No-Go.</strong> Green, yellow or red, with the reason for each value.</li>
+            <li><strong>Limits for your drone.</strong> A small drone gets stricter wind limits than a heavy one.</li>
+            <li><strong>A look ahead.</strong> A 24-hour outlook, an alert for the next good window and a home screen widget.</li>
+            <li><strong>No fly zone map.</strong> Airports and heliports around you.</li>
+            <li><strong>Extras for pilots.</strong> Sun times, camera tutorials and a place for your documents.</li>
+          </ul>
+        </section>
+        <section>
+          <h2>How I built it</h2>
+          <p>One React Native codebase runs on iOS and Android. The weather comes from Apple WeatherKit,
+            the Kp index from NOAA and the airports from OpenStreetMap.</p>
+        </section>
+        <section>
+          <h2>The hard part</h2>
+          <p>If every phone asks the weather service directly, the key sits inside the app and the same
+            question goes out again and again. So I put a small Cloudflare Worker in between. It keeps
+            the key, saves each answer for a few minutes, joins requests that arrive together, and
+            serves the last good answer when the weather service is down.</p>
+        </section>
+        <section>
+          <h2>Questions</h2>
+          <h3>How much wind is too much for a drone?</h3>
+          <p>It depends on the weight. Drone Pal turns red when gusts pass 18 mph for drones under
+            250 g, and only at 34 mph for drones over 1 kg. Your drone's manual always comes first.</p>
+          <h3>What is the Kp index?</h3>
+          <p>It measures activity in the Earth's magnetic field, from 0 to 9. High values can disturb
+            GPS and the compass. The app warns you from 5 and says No-Go from 7.</p>
+          <h3>Does it replace the official rules?</h3>
+          <p>No. It helps you plan. Always check the local rules and the official map before you fly.</p>
+        </section>
