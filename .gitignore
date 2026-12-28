@@ -44,6 +44,7 @@ yarn-error.log*
 dist/
 build/
 *.min.js
+!berlin/js/three.min.js
 *.min.css
 
 # Internal documentation (keep private)
