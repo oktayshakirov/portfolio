@@ -156,6 +156,12 @@ node scripts/build-audiobooks.mjs
 
 Each book has `title`, `subtitle`, `topic`, `runtime` (for example `"58 min"`), `cover` (a square WebP in `assets/images/audiobooks/`, 400 px is enough) and `links` with `spotify` and/or `googlePlay`. A book shows a button for each store it has, and its cover opens the first one. The page also carries structured data (an ItemList of Audiobook entries).
 
+### Fly Through Berlin
+
+`/berlin/` is a small 3D Berlin to fly a drone through, made with Three.js. It is a page of its own: no build step, and nothing from the rest of the site is loaded. `js/web.js` holds the start screen and the thumb sticks for phones, `js/main.js` the drone and the camera, and `places/` one folder for each place with its map, landmarks and light.
+
+The map data in `berlin/places/` comes from [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors and is available under the ODbL, not under the MIT license of this repo. Keep the credit on the page visible.
+
 ### Certificates
 
 `certificates.json` is a list of groups. Each group has a `group` title, an Ionicons `icon` (see [Icons](#icons)) and `items`: `title`, `issuer`, `image`. Add `"archived": true` to hide a certificate behind the "Show all" line under the list. Keep archived certificates in the last group: they open downward from that line, and a group whose certificates are all archived is hidden with them

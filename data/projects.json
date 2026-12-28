@@ -25,6 +25,22 @@
     "page": "drone-pal"
   },
   {
+    "title": "Fly Through Berlin",
+    "description": "Fly a drone through a 3D Berlin in your browser, on a computer or a phone. Claude built the city from a free map.",
+    "category": [
+      "games",
+      "websites",
+      "ai"
+    ],
+    "status": "Complete Build",
+    "type": "Solo Project",
+    "technologies": "Three.js | OpenStreetMap | Claude",
+    "image": "./assets/images/projects/berlin.webp",
+    "links": {
+      "preview": "https://oktayshakirov.com/berlin/"
+    }
+  },
+  {
     "title": "AI Content Automation",
     "description": "My own pipelines turn a topic into a checked article, a narrated video and social posts, and a manuscript into an audiobook.",
     "category": ["ai"],

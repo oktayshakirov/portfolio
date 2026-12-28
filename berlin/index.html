@@ -1,0 +1,86 @@
+<!doctype html>
+<!--
+  Berlin, built by Claude from a free map. By Oktay Shakirov, oktayshakirov.com
+  Map data (c) OpenStreetMap contributors (ODbL). Three.js: MIT licence, js/THREE-LICENSE.txt
+
+  js/web.js     start screen, menu and the two thumb sticks for phones. 
+  js/main.js    the drone, the camera and the picture
+  places/       one folder for each place: its map, its landmarks, its light
+  ?place=victory-column opens a place, ?touch=1 shows the thumb sticks on a computer
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Fly through my Berlin - a 3D city built by Claude | Oktay Shakirov</title>
+<meta name="description" content="Fly a drone through Berlin in your browser, on a computer or a phone. I gave Claude a free map of my city and it built the streets, the houses and the trains in 3D.">
+<meta name="author" content="Oktay Shakirov">
+<meta name="theme-color" content="#0b1020">
+<link rel="canonical" href="https://oktayshakirov.com/berlin/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Oktay Shakirov">
+<meta property="og:title" content="Fly through my Berlin">
+<meta property="og:description" content="I gave Claude a free map of my city and it built this. Fly a drone through it, right in your browser.">
+<meta property="og:url" content="https://oktayshakirov.com/berlin/">
+<meta property="og:image" content="https://oktayshakirov.com/berlin/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A drone over Berlin after sunset, the television tower in front of it">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@oktayshakirov">
+<link rel="icon" href="/assets/images/logo.ico" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<link rel="stylesheet" href="web.css">
+<script>
+  // TOUCH = thumbs are the main way to steer. LITE = how much the picture is made smaller: 0 computer, 1 phone, 2 a phone on which level 1 did not finish loading
+  const TOUCH = /[?&]touch=1/.test(location.search) || matchMedia('(pointer: coarse)').matches
+  let LITE = TOUCH ? 1 : 0
+  try { if (TOUCH && sessionStorage.berlinLoading) LITE = 2; sessionStorage.berlinLoading = 1; addEventListener('pagehide', () => { delete sessionStorage.berlinLoading }) } catch {} // still there = the browser gave up while loading
+  document.documentElement.className = 'menu loading' + (TOUCH ? ' touch' : '')
+</script>
+</head>
+<body>
+<div id="load"></div><div id="fade"></div><div id="veil"></div>
+<div id="hud"><div id="n"></div><div><b id="h">0</b> m &nbsp; <b id="s">0</b> km/h<span id="a"></span></div></div>
+<div id="hint"><b>W A S D</b> move &nbsp;·&nbsp; <b>← →</b> turn &nbsp;·&nbsp; <b>↑ ↓</b> climb &nbsp;·&nbsp; <b>Shift</b> faster<br><b>T G</b> tilt the camera &nbsp;·&nbsp; <b>P</b> save a point &nbsp;·&nbsp; <b>Backspace</b> remove it &nbsp;·&nbsp; <b>Enter</b> fly the route &nbsp;·&nbsp; <b>C</b> shot list</div>
+<div id="nums"></div><canvas id="mini"></canvas><div id="say" role="status"></div><div id="clock"><b></b><span></span></div>
+
+<div id="pad" aria-hidden="true">
+  <div class="stick"><svg viewBox="0 0 120 120"><path d="M60 15l7 8H53zM60 105l7-8H53zM15 60l8-7v14zM105 60l-8-7v14z"/></svg><i></i><span>Move</span></div>
+  <div class="stick"><svg viewBox="0 0 120 120"><path d="M60 15l7 8H53zM60 105l7-8H53z"/><path class="l" d="M20 72a42 42 0 0 1 3-31M100 72a42 42 0 0 0-3-31"/><path d="M28 32l-11 7 11 6zM92 32l11 7-11 6z"/></svg><i></i><span>Turn and climb</span></div>
+</div>
+<nav id="bar" aria-label="Flight">
+  <button type="button" id="open" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button>
+  <button type="button" id="day" aria-label="Day to night"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6L7 7M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4"/></svg><span>Day to night</span></button>
+</nav>
+
+<main id="start">
+  <div class="in">
+    <h1>Fly through my Berlin</h1>
+    <p class="lead">I gave Claude a free map of my city, and it built this. The streets and the houses come from the real map.</p>
+    <nav id="go" aria-label="Places">
+      <a href="?place=berlin-mitte" aria-current="page"><img src="img/berlin-mitte.jpg" alt="" width="640" height="360"><span>Berlin-Mitte</span></a>
+      <a href="?place=victory-column"><img src="img/victory-column.jpg" alt="" width="640" height="360"><span>Victory Column</span></a>
+      <a href="?place=treptower-park"><img src="img/treptower-park.jpg" alt="" width="640" height="360"><span>Treptower Park</span></a>
+    </nav>
+    <div class="row">
+      <button type="button" id="fly" disabled>Loading</button>
+      <dl class="keys"><div><dt><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></dt><dd>move</dd></div><div><dt><kbd>←</kbd><kbd>→</kbd></dt><dd>turn</dd></div><div><dt><kbd>↑</kbd><kbd>↓</kbd></dt><dd>climb</dd></div><div><dt><kbd>Shift</kbd></dt><dd>faster</dd></div></dl>
+      <p class="thumbs">Left thumb: move.<br>Right thumb: turn and climb.</p>
+    </div>
+    <p class="turn">Turn your phone sideways for the big view.</p>
+    <!-- until the video and its prompt page are online, the first two lead to the channel and to all prompts.
+         Then: https://www.youtube.com/watch?v=...  and  https://oktayshakirov.com/prompts/build-your-city-with-claude/ -->
+    <nav id="links" aria-label="More">
+      <a href="https://www.youtube.com/@okt-ai" target="_blank" rel="noopener">Watch how it was made</a>
+      <a href="https://oktayshakirov.com/prompts/">Build your own city with my free prompt</a>
+      <a href="https://oktayshakirov.com/">More from Oktay Shakirov</a>
+    </nav>
+  </div>
+</main>
+<a id="credit" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">Map data © OpenStreetMap contributors</a>
+<main id="list" tabindex="-1" hidden></main>
+<noscript>This page needs JavaScript to build the city.</noscript>
+
+<script src="js/three.min.js" defer></script><script src="places/places.js" defer></script><script src="js/web.js" defer></script>
+</body></html>
