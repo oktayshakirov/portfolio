@@ -518,26 +518,24 @@
         <!-- Education & Certificates (certificates loaded from data/certificates.json) -->
         <section class="education">
           <h3 class="h3 education-title">Education & Certificates</h3>
-          <div class="content-card education-card">
-            <div class="education-main">
-              <div class="icon-box">
-                <ion-icon name="book-outline"></ion-icon>
-              </div>
-              <div>
-                <h4 class="h4 education-degree">IT Specialist – Application Development</h4>
-                <p class="education-meta">Fachinformatiker für Anwendungsentwicklung · IHK Berlin · 2022 – 2024</p>
-                <a class="education-link" href="./assets/images/certificates/ausbildung.webp" target="_blank" rel="noopener noreferrer">
-                  <ion-icon name="eye-outline" aria-hidden="true"></ion-icon> View certificate
-                </a>
-              </div>
-            </div>
-            <div class="certificates-list" id="certificates-list"></div>
-            <p class="archive-note certificates-note" data-certificates-note hidden>
-              <span data-certificates-collapsed><span data-certificates-count></span> more in office software, soft skills and marketing.</span>
-              <span data-certificates-expanded hidden>Showing all certificates.</span>
-              <button class="archive-note-link" data-certificates-toggle type="button" aria-controls="certificates-list" aria-expanded="false">Show all</button>
-            </p>
-          </div>
+          <a class="cert-link education-degree" href="./assets/images/certificates/ausbildung.webp" data-certificate data-title="IT Specialist – Application Development" data-issuer="IHK Berlin" target="_blank" rel="noopener noreferrer">
+            <span class="cert-mark" aria-hidden="true">IHK</span>
+            <span class="cert-text">
+              <span class="cert-title">IT Specialist – Application Development</span>
+              <span class="cert-issuer">Fachinformatiker für Anwendungsentwicklung<span class="education-place"> · IHK Berlin</span></span>
+              <span class="education-years">2022 – 2024</span>
+            </span>
+            <ion-icon class="cert-view" name="eye-outline" aria-hidden="true"></ion-icon>
+          </a>
+
+          <ul class="certificates-list" id="certificates-list">
+            <!-- Certificates loaded dynamically from data/certificates.json -->
+          </ul>
+          <p class="archive-note certificates-note" data-certificates-note hidden>
+            <span data-certificates-collapsed><span data-certificates-count></span> more in office software, soft skills and marketing.</span>
+            <span data-certificates-expanded hidden>Showing all certificates.</span>
+            <button class="archive-note-link" data-certificates-toggle type="button" aria-controls="certificates-list" aria-expanded="false">Show all</button>
+          </p>
         </section>
 
         <!-- Latest Contributions -->

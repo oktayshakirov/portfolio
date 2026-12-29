@@ -236,39 +236,28 @@ export const generateTechnologyHTML = (tech) => {
 };
 
 /**
- * Generate a titled group of certificates
- * A group whose items are all archived stays hidden with them.
- * @param {Object} group - { group, icon, items }
- * @returns {string} HTML string
- */
-export const generateCertificateGroupHTML = (group) => {
-  const archived =
-    group.items.length > 0 && group.items.every((item) => item.archived);
-
-  return `
-    <section class="cert-group"${archived ? " data-archived hidden" : ""}>
-      <h4 class="cert-group-title">
-        <ion-icon name="${group.icon}" aria-hidden="true"></ion-icon> ${group.group}
-      </h4>
-      <ul class="cert-list">
-        ${group.items.map(generateCertificateHTML).join("")}
-      </ul>
-    </section>
-  `;
-};
-
-/**
- * Generate one certificate as a compact link that opens its image
+ * Generate one certificate card. It links to the certificate's image, which
+ * certificates.js opens in the viewer.
  * "archived": true hides it until the visitor asks to see all certificates.
- * @param {Object} cert - Certificate data object
+ * @param {Object} cert - { title, issuer, image, logo | icon | level, archived }
  * @returns {string} HTML string
  */
 export const generateCertificateHTML = (cert) => {
+  const { title, issuer, image, logo, icon, level, archived } = cert;
+
+  let mark = `<ion-icon name="${icon}"></ion-icon>`;
+  if (logo) mark = `<img src="${logo}" alt="" loading="lazy">`;
+  if (level) mark = level;
+
   return `
-    <li class="cert-item"${cert.archived ? " data-archived hidden" : ""}>
-      <a class="cert-link" href="${cert.image}" target="_blank" rel="noopener noreferrer">
-        <span class="cert-title">${cert.title}</span>
-        <span class="cert-issuer">${cert.issuer}</span>
+    <li class="cert-item"${archived ? " data-archived hidden" : ""}>
+      <a class="cert-link" href="${image}" data-certificate data-title="${title}" data-issuer="${issuer}" target="_blank" rel="noopener noreferrer">
+        <span class="cert-mark" aria-hidden="true">${mark}</span>
+        <span class="cert-text">
+          <span class="cert-title">${title}</span>
+          <span class="cert-issuer">${issuer}</span>
+        </span>
+        <ion-icon class="cert-view" name="eye-outline" aria-hidden="true"></ion-icon>
       </a>
     </li>
   `;

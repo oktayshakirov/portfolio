@@ -66,7 +66,7 @@ CNAME                        Custom domain for GitHub Pages
 | `data/projects.json` | Projects tab (run the build after editing, see [Projects](#projects)) |
 | `data/sideworks.json` | Creative Work tab |
 | `data/audiobooks.json` | The `/audiobooks/` page (built, see Audiobooks) |
-| `data/certificates.json` | Certificates in the Certificates tab |
+| `data/certificates.json` | Certificates at the end of the About tab |
 | `data/technologies.json` | "Development Skills" icons on the About tab (`name`, `image`, `alt`) |
 | `data/socials.json` | Social links in the sidebar and Contact tab (`icon` is an Ionicons name, see [Icons](#icons)) |
 
@@ -164,7 +164,7 @@ The map data in `berlin/places/` comes from [OpenStreetMap](https://www.openstre
 
 ### Certificates
 
-`certificates.json` is a list of groups. Each group has a `group` title, an Ionicons `icon` (see [Icons](#icons)) and `items`: `title`, `issuer`, `image`. Add `"archived": true` to hide a certificate behind the "Show all" line under the list. Keep archived certificates in the last group: they open downward from that line, and a group whose certificates are all archived is hidden with them
+`certificates.json` is a list of cards: `title`, `issuer`, `image` (the scan, opened in the viewer) and one mark for the card: `logo` (an image), `icon` (an Ionicons name, see [Icons](#icons)) or `level` (short text such as `"C1"`). Add `"archived": true` to hide a certificate behind the "Show all" line under the list, and keep the archived ones last. The qualification above the list is written in `index.html`.
 
 ## Using this portfolio as a template
 

@@ -5,7 +5,7 @@
 
 import {
   generateTechnologyHTML,
-  generateCertificateGroupHTML,
+  generateCertificateHTML,
   generateSideworkHTML,
   generateSideworkColumnsHTML,
   generateSocialHTML,
@@ -149,10 +149,8 @@ export const loadCertificates = async () => {
       throw new Error(`HTTP error! status: ${response.status}`);
     }
 
-    const certificateGroups = await response.json();
-    container.innerHTML = certificateGroups
-      .map(generateCertificateGroupHTML)
-      .join("");
+    const certificates = await response.json();
+    container.innerHTML = certificates.map(generateCertificateHTML).join("");
 
     initCertificates();
   } catch (error) {
