@@ -6,6 +6,7 @@
     "runtime": "60 min",
     "cover": "./assets/images/audiobooks/shut-up-brain.webp",
     "links": {
+      "spotify": "https://open.spotify.com/show/0bV0ZJAuyJ5C1ckMANqAFg",
       "googlePlay": "https://play.google.com/store/audiobooks/details?id=AQAAAECm4Fyg6M"
     }
   },
