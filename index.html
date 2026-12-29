@@ -102,7 +102,7 @@
         </div>
 
         <button class="info_more-btn" data-sidebar-btn aria-label="Toggle sidebar information" type="button">
-          <ion-icon name="swap-vertical"></ion-icon>
+          <ion-icon name="swap-vertical" aria-hidden="true"></ion-icon>
         </button>
 
 
@@ -116,7 +116,7 @@
 
           <li class="contact-item">
             <div class="icon-box">
-              <ion-icon name="location-sharp"></ion-icon>
+              <ion-icon name="location-sharp" aria-hidden="true"></ion-icon>
             </div>
             <div class="contact-info">
               <p class="contact-title">Location</p>
@@ -140,25 +140,25 @@
 
           <li class="social-item">
             <a href="https://github.com/oktayshakirov" class="social-link">
-              <ion-icon name="logo-github"></ion-icon>
+              <ion-icon name="logo-github" aria-hidden="true"></ion-icon>
             </a>
           </li>
 
           <li class="social-item">
             <a href="https://www.linkedin.com/in/oktayshakirov" class="social-link">
-              <ion-icon name="logo-linkedin"></ion-icon>
+              <ion-icon name="logo-linkedin" aria-hidden="true"></ion-icon>
             </a>
           </li>
 
           <li class="social-item">
             <a href="https://www.instagram.com/oktay.shakirov/" class="social-link">
-              <ion-icon name="logo-instagram"></ion-icon>
+              <ion-icon name="logo-instagram" aria-hidden="true"></ion-icon>
             </a>
           </li>
 
           <li class="social-item">
             <a href="https://x.com/oktayshakirov" class="social-link">
-              <ion-icon name="logo-x"></ion-icon>
+              <ion-icon name="logo-x" aria-hidden="true"></ion-icon>
             </a>
           </li>
 
@@ -177,7 +177,7 @@
       - #main-content
     -->
 
-    <div class="main-content" role="main">
+    <div class="main-content">
 
       <!--
         - #NAVBAR
@@ -258,7 +258,7 @@
 
                 <li class="highlights-item">
                   <ion-icon name="time-outline" aria-hidden="true"></ion-icon>
-                  <p class="highlights-text"><span class="highlights-value" data-highlight="years">4+</span> years shipping production code</p>
+                  <p class="highlights-text"><span class="highlights-value" data-highlight="years">5+</span> years shipping production code</p>
                 </li>
 
                 <li class="highlights-item">
@@ -273,12 +273,12 @@
 
                 <li class="highlights-item">
                   <ion-icon name="hardware-chip-outline" aria-hidden="true"></ion-icon>
-                  <p class="highlights-text">AI content pipelines publishing <span class="highlights-value">daily</span></p>
+                  <p class="highlights-text">AI content pipelines publishing <span class="highlights-value">weekly</span></p>
                 </li>
 
                 <li class="highlights-item">
                   <ion-icon name="logo-github" aria-hidden="true"></ion-icon>
-                  <p class="highlights-text"><span class="highlights-value" data-highlight="repos">28</span> open-source repositories</p>
+                  <p class="highlights-text"><span class="highlights-value" data-highlight="repos">31</span> open-source repositories</p>
                 </li>
 
                 <li class="highlights-item">
@@ -317,7 +317,7 @@
                   </div>
 
                   <div class="languages-progress-bg">
-                    <div class="languages-progress-fill" style="width: 100%;"></div>
+                    <div class="languages-progress-fill" style="width: 90%;"></div>
                   </div>
 
                 </li>
@@ -339,11 +339,11 @@
 
                   <div class="title-wrapper">
                     <h4 class="h5">Turkish</h4>
-                    <data value="fluent">Advanced</data>
+                    <data value="intermediate">Fluent listening, intermediate speaking</data>
                   </div>
 
                   <div class="languages-progress-bg">
-                    <div class="languages-progress-fill" style="width: 80%;"></div>
+                    <div class="languages-progress-fill" style="width: 65%;"></div>
                   </div>
 
                 </li>
@@ -443,7 +443,7 @@
 
           <section class="technologies content-card" id="tech-skills">
 
-            <ul class="technologies-list has-scrollbar slider ">
+            <ul class="technologies-list has-scrollbar slider " tabindex="0" aria-label="Development skills">
               <!-- Technologies loaded dynamically from data/technologies.json -->
             </ul>
 
@@ -506,7 +506,7 @@
                   <h4 class="h4 strengths-item-title">Global Fluency</h4>
                   <div class="strengths-text">
                     <p>
-                     Speaking four languages helps me work with people across cultures and understand their goals.
+                     Knowing four languages helps me work with people across cultures and understand their goals.
                     </p>
                   </div>
                 </div>
@@ -595,7 +595,7 @@
               <div class="select-value" data-select-value>Select category</div>
 
               <div class="select-icon">
-                <ion-icon name="chevron-down"></ion-icon>
+                <ion-icon name="chevron-down" aria-hidden="true"></ion-icon>
               </div>
 
             </button>
@@ -609,7 +609,7 @@
           <ul class="project-list" id="project-list">
             <!-- projects:start - built from data/projects.json by scripts/build-projects.mjs -->
     <li class="project-item active" data-filter-item data-category="applications">
-      <a href="https://apps.apple.com/de/app/drone-pal/id6760303630?l=en-GB">
+      <a href="https://apps.apple.com/de/app/drone-pal/id6760303630?l=en-GB" target="_blank" rel="noopener noreferrer">
     <figure class="project-img">
       <img src="./assets/images/projects/drone-pal.webp" loading="lazy" alt="Drone Pal project screenshot">
     </figure></a>
@@ -617,21 +617,21 @@
         Details <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon>
       </a>
       <h3 class="project-title">Drone Pal</h3>
-      <p class="project-description">Helps drone pilots decide when to fly with a Go/No-Go call from live weather and safety data, plus a no fly zone map.</p>
+      <p class="project-description">Helps drone pilots decide when to fly with a Go/No-Go call from live weather and safety data, plus a no-fly zone map.</p>
       <p class="project-category">Complete Build</p>
       <p class="project-category">Solo Project</p>
       <p class="project-development">React Native | Expo | Cloudflare</p>
       <div class="project-buttons">
-      <a href="https://apps.apple.com/de/app/drone-pal/id6760303630?l=en-GB" aria-label="Download Drone Pal on iOS" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="logo-apple"></ion-icon> iPhone
+      <a href="https://apps.apple.com/de/app/drone-pal/id6760303630?l=en-GB" aria-label="Download Drone Pal for iPhone" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-apple" aria-hidden="true"></ion-icon> iPhone
       </a>
-      <a href="https://play.google.com/store/apps/details?id=com.shadev.dronepal" aria-label="Download Drone Pal on Android" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="logo-android"></ion-icon> Android
+      <a href="https://play.google.com/store/apps/details?id=com.shadev.dronepal" aria-label="Download Drone Pal for Android" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-android" aria-hidden="true"></ion-icon> Android
       </a>
     </div>
     </li>
     <li class="project-item active" data-filter-item data-category="games websites ai">
-      <a href="https://oktayshakirov.com/berlin/">
+      <a href="https://oktayshakirov.com/berlin/" target="_blank" rel="noopener noreferrer">
     <figure class="project-img">
       <img src="./assets/images/projects/berlin.webp" loading="lazy" alt="Fly Through Berlin project screenshot">
     </figure></a>
@@ -642,7 +642,7 @@
       <p class="project-development">Three.js | OpenStreetMap | Claude</p>
       <div class="project-buttons">
       <a href="https://oktayshakirov.com/berlin/" aria-label="Preview Fly Through Berlin" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="eye-outline"></ion-icon> Preview
+        <ion-icon name="eye-outline" aria-hidden="true"></ion-icon> Preview
       </a>
     </div>
     </li>
@@ -660,16 +660,16 @@
       <p class="project-category">Solo Project</p>
       <p class="project-development">Claude Code | n8n | Python</p>
       <div class="project-buttons">
-      <a href="https://github.com/oktayshakirov/crypto-wiki-automation" aria-label="View AI Content Automation Articles on GitHub" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="logo-github"></ion-icon> GitHub: Articles
+      <a href="https://github.com/oktayshakirov/crypto-wiki-automation" aria-label="GitHub: Articles, AI Content Automation" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-github" aria-hidden="true"></ion-icon> GitHub: Articles
       </a>
-      <a href="https://github.com/oktayshakirov/audio-book-automation" aria-label="View AI Content Automation Audiobooks on GitHub" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="logo-github"></ion-icon> GitHub: Audiobooks
+      <a href="https://github.com/oktayshakirov/audio-book-automation" aria-label="GitHub: Audiobooks, AI Content Automation" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-github" aria-hidden="true"></ion-icon> GitHub: Audiobooks
       </a>
     </div>
     </li>
     <li class="project-item active" data-filter-item data-category="websites designs">
-      <a href="https://www.thecrypto.wiki">
+      <a href="https://www.thecrypto.wiki" target="_blank" rel="noopener noreferrer">
     <figure class="project-img">
       <img src="./assets/images/projects/crypto-wiki.webp" loading="lazy" alt="TheCrypto.Wiki project screenshot">
     </figure></a>
@@ -680,13 +680,13 @@
       <p class="project-description">SEO-focused crypto knowledge platform with guides, exchange reviews and live market data.</p>
       <p class="project-category">Complete Build</p>
       <p class="project-category">Solo Project</p>
-      <p class="project-development">Next.js | React.js | API's</p>
+      <p class="project-development">Next.js | React.js | APIs</p>
       <div class="project-buttons">
       <a href="https://www.thecrypto.wiki" aria-label="Preview TheCrypto.Wiki" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="eye-outline"></ion-icon> Preview
+        <ion-icon name="eye-outline" aria-hidden="true"></ion-icon> Preview
       </a>
       <a href="https://github.com/oktayshakirov/crypto-wiki" aria-label="View TheCrypto.Wiki on GitHub" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="logo-github"></ion-icon> GitHub
+        <ion-icon name="logo-github" aria-hidden="true"></ion-icon> GitHub
       </a>
     </div>
     </li>
@@ -705,12 +705,12 @@
       <p class="project-development">Kotlin | WebRTC | OpenAI API</p>
       <div class="project-buttons">
       <a href="https://github.com/oktayshakirov/shake-to-ai" aria-label="View Shake to AI on GitHub" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="logo-github"></ion-icon> GitHub
+        <ion-icon name="logo-github" aria-hidden="true"></ion-icon> GitHub
       </a>
     </div>
     </li>
     <li class="project-item active" data-filter-item data-category="applications">
-      <a href="https://apps.apple.com/de/app/crypto-wiki/id6742765176">
+      <a href="https://apps.apple.com/de/app/crypto-wiki/id6742765176" target="_blank" rel="noopener noreferrer">
     <figure class="project-img">
       <img src="./assets/images/projects/cryptowiki-app.webp" loading="lazy" alt="Crypto Wiki App project screenshot">
     </figure></a>
@@ -723,16 +723,16 @@
       <p class="project-category">Solo Project</p>
       <p class="project-development">React Native | Expo | Firebase</p>
       <div class="project-buttons">
-      <a href="https://apps.apple.com/de/app/crypto-wiki/id6742765176" aria-label="Download Crypto Wiki App on iOS" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="logo-apple"></ion-icon> iPhone
+      <a href="https://apps.apple.com/de/app/crypto-wiki/id6742765176" aria-label="Download Crypto Wiki App for iPhone" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-apple" aria-hidden="true"></ion-icon> iPhone
       </a>
-      <a href="https://play.google.com/store/apps/details?id=com.shadev.thecryptowiki" aria-label="Download Crypto Wiki App on Android" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="logo-android"></ion-icon> Android
+      <a href="https://play.google.com/store/apps/details?id=com.shadev.thecryptowiki" aria-label="Download Crypto Wiki App for Android" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-android" aria-hidden="true"></ion-icon> Android
       </a>
     </div>
     </li>
     <li class="project-item active" data-filter-item data-category="websites designs">
-      <a href="https://www.tinnitushelp.me/">
+      <a href="https://www.tinnitushelp.me/" target="_blank" rel="noopener noreferrer">
     <figure class="project-img">
       <img src="./assets/images/projects/tinnitus-blog.webp" loading="lazy" alt="TinnitusHelp.me project screenshot">
     </figure></a>
@@ -746,15 +746,15 @@
       <p class="project-development">Next.js | TypeScript | Material-UI</p>
       <div class="project-buttons">
       <a href="https://www.tinnitushelp.me/" aria-label="Preview TinnitusHelp.me" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="eye-outline"></ion-icon> Preview
+        <ion-icon name="eye-outline" aria-hidden="true"></ion-icon> Preview
       </a>
       <a href="https://github.com/oktayshakirov/tinnitus-blog" aria-label="View TinnitusHelp.me on GitHub" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="logo-github"></ion-icon> GitHub
+        <ion-icon name="logo-github" aria-hidden="true"></ion-icon> GitHub
       </a>
     </div>
     </li>
     <li class="project-item active" data-filter-item data-category="applications">
-      <a href="https://apps.apple.com/de/app/tinnitushelp-me/id6741688965?l=en-GB">
+      <a href="https://apps.apple.com/de/app/tinnitushelp-me/id6741688965?l=en-GB" target="_blank" rel="noopener noreferrer">
     <figure class="project-img">
       <img src="./assets/images/projects/tinnitushelp-app.webp" loading="lazy" alt="Tinnitus Help App project screenshot">
     </figure></a>
@@ -767,16 +767,16 @@
       <p class="project-category">Solo Project</p>
       <p class="project-development">React Native | Expo | Firebase</p>
       <div class="project-buttons">
-      <a href="https://apps.apple.com/de/app/tinnitushelp-me/id6741688965?l=en-GB" aria-label="Download Tinnitus Help App on iOS" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="logo-apple"></ion-icon> iPhone
+      <a href="https://apps.apple.com/de/app/tinnitushelp-me/id6741688965?l=en-GB" aria-label="Download Tinnitus Help App for iPhone" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-apple" aria-hidden="true"></ion-icon> iPhone
       </a>
-      <a href="https://play.google.com/store/apps/details?id=com.shadev.tinnitushelpme" aria-label="Download Tinnitus Help App on Android" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="logo-android"></ion-icon> Android
+      <a href="https://play.google.com/store/apps/details?id=com.shadev.tinnitushelpme" aria-label="Download Tinnitus Help App for Android" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-android" aria-hidden="true"></ion-icon> Android
       </a>
     </div>
     </li>
     <li class="project-item active" data-filter-item data-category="applications games">
-      <a href="https://apps.apple.com/de/app/love-swipe-truth-or-dare/id6757429065?l=en-GB">
+      <a href="https://apps.apple.com/de/app/love-swipe-truth-or-dare/id6757429065?l=en-GB" target="_blank" rel="noopener noreferrer">
     <figure class="project-img">
       <img src="./assets/images/projects/love-swipe.webp" loading="lazy" alt="Love Swipe project screenshot">
     </figure></a>
@@ -789,16 +789,16 @@
       <p class="project-category">Solo Project</p>
       <p class="project-development">React Native | Expo | TypeScript</p>
       <div class="project-buttons">
-      <a href="https://apps.apple.com/de/app/love-swipe-truth-or-dare/id6757429065?l=en-GB" aria-label="Download Love Swipe on iOS" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="logo-apple"></ion-icon> iPhone
+      <a href="https://apps.apple.com/de/app/love-swipe-truth-or-dare/id6757429065?l=en-GB" aria-label="Download Love Swipe for iPhone" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-apple" aria-hidden="true"></ion-icon> iPhone
       </a>
-      <a href="https://play.google.com/store/apps/details?id=com.shadev.loveswipe" aria-label="Download Love Swipe on Android" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="logo-android"></ion-icon> Android
+      <a href="https://play.google.com/store/apps/details?id=com.shadev.loveswipe" aria-label="Download Love Swipe for Android" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-android" aria-hidden="true"></ion-icon> Android
       </a>
     </div>
     </li>
     <li class="project-item active" data-filter-item data-category="applications">
-      <a href="https://apps.apple.com/de/app/moment-tracker-life-events/id6777827650?l=en-GB">
+      <a href="https://apps.apple.com/de/app/moment-tracker-life-events/id6777827650?l=en-GB" target="_blank" rel="noopener noreferrer">
     <figure class="project-img">
       <img src="./assets/images/projects/moment-tracker.webp" loading="lazy" alt="Moment Tracker App project screenshot">
     </figure></a>
@@ -811,16 +811,16 @@
       <p class="project-category">Solo Project</p>
       <p class="project-development">React Native | TypeScript | SQLite</p>
       <div class="project-buttons">
-      <a href="https://apps.apple.com/de/app/moment-tracker-life-events/id6777827650?l=en-GB" aria-label="Download Moment Tracker App on iOS" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="logo-apple"></ion-icon> iPhone
+      <a href="https://apps.apple.com/de/app/moment-tracker-life-events/id6777827650?l=en-GB" aria-label="Download Moment Tracker App for iPhone" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-apple" aria-hidden="true"></ion-icon> iPhone
       </a>
-      <a href="https://play.google.com/store/apps/details?id=com.shadev.momenttracker" aria-label="Download Moment Tracker App on Android" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="logo-android"></ion-icon> Android
+      <a href="https://play.google.com/store/apps/details?id=com.shadev.momenttracker" aria-label="Download Moment Tracker App for Android" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-android" aria-hidden="true"></ion-icon> Android
       </a>
     </div>
     </li>
     <li class="project-item active" data-filter-item data-category="websites">
-      <a href="https://enemzet.bg/">
+      <a href="https://enemzet.bg/" target="_blank" rel="noopener noreferrer">
     <figure class="project-img">
       <img src="./assets/images/projects/enemzet.webp" loading="lazy" alt="EnEmZet Online Store project screenshot">
     </figure></a>
@@ -831,31 +831,31 @@
       <p class="project-development">Next.js | TypeScript | MySQL</p>
       <div class="project-buttons">
       <a href="https://enemzet.bg/" aria-label="Preview EnEmZet Online Store" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="eye-outline"></ion-icon> Preview
+        <ion-icon name="eye-outline" aria-hidden="true"></ion-icon> Preview
       </a>
       <a href="https://github.com/En-Em-Zet" aria-label="View EnEmZet Online Store on GitHub" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="logo-github"></ion-icon> GitHub
+        <ion-icon name="logo-github" aria-hidden="true"></ion-icon> GitHub
       </a>
     </div>
     </li>
     <li class="project-item active" data-filter-item data-category="websites">
-      <a href="https://askmed.bayer.com/">
+      <a href="https://askmed.bayer.com/" target="_blank" rel="noopener noreferrer">
     <figure class="project-img">
       <img src="./assets/images/projects/bayer-askmed.webp" loading="lazy" alt="Bayer USA Health App project screenshot">
     </figure></a>
       <h3 class="project-title">Bayer USA Health App</h3>
-      <p class="project-description">Medical information portal for Bayer USA, including an AI chatbot integration.</p>
+      <p class="project-description">Medical information portal for Bayer USA, including an AI chatbot integration. From Germany, the link opens the German Bayer site.</p>
       <p class="project-category">Frontend</p>
       <p class="project-category">Team Project</p>
       <p class="project-development">Drupal | PHP | CSS</p>
       <div class="project-buttons">
       <a href="https://askmed.bayer.com/" aria-label="Preview Bayer USA Health App" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="eye-outline"></ion-icon> Preview
+        <ion-icon name="eye-outline" aria-hidden="true"></ion-icon> Preview
       </a>
     </div>
     </li>
     <li class="project-item active" data-filter-item data-category="applications designs">
-      <a href="https://ogno.netlify.app/">
+      <a href="https://ogno.netlify.app/" target="_blank" rel="noopener noreferrer">
     <figure class="project-img">
       <img src="./assets/images/projects/ogno-dashboard.webp" loading="lazy" alt="Ogno Marketing Dashboard project screenshot">
     </figure></a>
@@ -863,21 +863,21 @@
         Details <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon>
       </a>
       <h3 class="project-title">Ogno Marketing Dashboard</h3>
-      <p class="project-description">Marketing dashboard for tracking campaigns, built during my internship at Ogno.</p>
+      <p class="project-description">Marketing dashboard for tracking campaigns, built during my time at Ogno.</p>
       <p class="project-category">Complete Build</p>
       <p class="project-category">Solo Project</p>
-      <p class="project-development">React.js | Strapi.js | MySQL</p>
+      <p class="project-development">React.js | Strapi | MySQL</p>
       <div class="project-buttons">
       <a href="https://ogno.netlify.app/" aria-label="Preview Ogno Marketing Dashboard" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="eye-outline"></ion-icon> Preview
+        <ion-icon name="eye-outline" aria-hidden="true"></ion-icon> Preview
       </a>
       <a href="https://github.com/oktayshakirov/marketing-dashboard" aria-label="View Ogno Marketing Dashboard on GitHub" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="logo-github"></ion-icon> GitHub
+        <ion-icon name="logo-github" aria-hidden="true"></ion-icon> GitHub
       </a>
     </div>
     </li>
     <li class="project-item active" data-filter-item data-category="applications designs">
-      <a href="https://contour.bg">
+      <a href="https://contour.bg" target="_blank" rel="noopener noreferrer">
     <figure class="project-img">
       <img src="./assets/images/projects/contour.webp" loading="lazy" alt="Inventory Management App project screenshot">
     </figure></a>
@@ -888,15 +888,15 @@
       <p class="project-development">Figma | React.js | Chakra UI</p>
       <div class="project-buttons">
       <a href="https://contour.bg" aria-label="Preview Inventory Management App" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="eye-outline"></ion-icon> Preview
+        <ion-icon name="eye-outline" aria-hidden="true"></ion-icon> Preview
       </a>
       <a href="https://www.figma.com/file/8mCYvhRkKW89CIWHRAy9RU/Contour.bg-(Demo)?type=design&t=PKX6RVacjJ6Nuqei-6" aria-label="View Inventory Management App design on Figma" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="logo-figma"></ion-icon> Figma
+        <ion-icon name="logo-figma" aria-hidden="true"></ion-icon> Figma
       </a>
     </div>
     </li>
     <li class="project-item active" data-filter-item data-category="websites designs">
-      <a href="https://helloberlin365.vercel.app">
+      <a href="https://helloberlin365.vercel.app" target="_blank" rel="noopener noreferrer">
     <figure class="project-img">
       <img src="./assets/images/projects/helloberlin365.webp" loading="lazy" alt="Hello Berlin 365 project screenshot">
     </figure></a>
@@ -910,31 +910,31 @@
       <p class="project-development">Next.js | Shadcn UI | Tailwind CSS</p>
       <div class="project-buttons">
       <a href="https://helloberlin365.vercel.app" aria-label="Preview Hello Berlin 365" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="eye-outline"></ion-icon> Preview
+        <ion-icon name="eye-outline" aria-hidden="true"></ion-icon> Preview
       </a>
       <a href="https://github.com/oktayshakirov/helloberlin365" aria-label="View Hello Berlin 365 on GitHub" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="logo-github"></ion-icon> GitHub
+        <ion-icon name="logo-github" aria-hidden="true"></ion-icon> GitHub
       </a>
     </div>
     </li>
     <li class="project-item active" data-filter-item data-category="websites ai">
-      <a href="https://cortextual.ai">
+      <a href="https://cortextual.ai" target="_blank" rel="noopener noreferrer">
     <figure class="project-img">
       <img src="./assets/images/projects/cortextual.webp" loading="lazy" alt="Cortextual AI Website project screenshot">
     </figure></a>
       <h3 class="project-title">Cortextual AI Website</h3>
       <p class="project-description">Company website for Cortextual AI, a studio that builds and launches AI software.</p>
       <p class="project-category">Frontend</p>
-      <p class="project-category">Solo Project</p>
-      <p class="project-development">Wordpress</p>
+      <p class="project-category">Team Project</p>
+      <p class="project-development">JavaScript | CSS | HTML</p>
       <div class="project-buttons">
       <a href="https://cortextual.ai" aria-label="Preview Cortextual AI Website" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="eye-outline"></ion-icon> Preview
+        <ion-icon name="eye-outline" aria-hidden="true"></ion-icon> Preview
       </a>
     </div>
     </li>
     <li class="project-item active" data-filter-item data-category="games">
-      <a href="https://apps.apple.com/us/app/fungi-vs-bacteria/id6815334040">
+      <a href="https://apps.apple.com/us/app/fungi-vs-bacteria/id6815334040" target="_blank" rel="noopener noreferrer">
     <figure class="project-img">
       <img src="./assets/images/projects/fungi-vs-bacteria.webp" loading="lazy" alt="Fungi vs Bacteria Mobile Game project screenshot">
     </figure></a>
@@ -947,16 +947,16 @@
       <p class="project-category">Solo Project</p>
       <p class="project-development">Unity | C# | Blender</p>
       <div class="project-buttons">
-      <a href="https://apps.apple.com/us/app/fungi-vs-bacteria/id6815334040" aria-label="Download Fungi vs Bacteria Mobile Game on iOS" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="logo-apple"></ion-icon> iPhone
+      <a href="https://apps.apple.com/us/app/fungi-vs-bacteria/id6815334040" aria-label="Download Fungi vs Bacteria Mobile Game for iPhone" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-apple" aria-hidden="true"></ion-icon> iPhone
       </a>
-      <a href="https://play.google.com/store/apps/details?id=com.shadev.fungivsbacteria" aria-label="Download Fungi vs Bacteria Mobile Game on Android" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="logo-android"></ion-icon> Android
+      <a href="https://play.google.com/store/apps/details?id=com.shadev.fungivsbacteria" aria-label="Download Fungi vs Bacteria Mobile Game for Android" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-android" aria-hidden="true"></ion-icon> Android
       </a>
     </div>
     </li>
     <li class="project-item active" data-filter-item data-category="applications games">
-      <a href="https://apps.apple.com/us/app/shape-beats/id6751116257">
+      <a href="https://apps.apple.com/us/app/shape-beats/id6751116257" target="_blank" rel="noopener noreferrer">
     <figure class="project-img">
       <img src="./assets/images/projects/shape-beats.webp" loading="lazy" alt="Shape Beats project screenshot">
     </figure></a>
@@ -969,16 +969,16 @@
       <p class="project-category">Solo Project</p>
       <p class="project-development">React Native | TypeScript</p>
       <div class="project-buttons">
-      <a href="https://apps.apple.com/us/app/shape-beats/id6751116257" aria-label="Download Shape Beats on iOS" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="logo-apple"></ion-icon> iPhone
+      <a href="https://apps.apple.com/us/app/shape-beats/id6751116257" aria-label="Download Shape Beats for iPhone" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-apple" aria-hidden="true"></ion-icon> iPhone
       </a>
-      <a href="https://play.google.com/store/apps/details?id=com.shapebeats" aria-label="Download Shape Beats on Android" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="logo-android"></ion-icon> Android
+      <a href="https://play.google.com/store/apps/details?id=com.shapebeats" aria-label="Download Shape Beats for Android" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-android" aria-hidden="true"></ion-icon> Android
       </a>
     </div>
     </li>
     <li class="project-item active" data-filter-item data-category="games">
-      <a href="https://apps.apple.com/de/app/snowman-run-winter-escape/id6739736566?l=en-GB">
+      <a href="https://apps.apple.com/de/app/snowman-run-winter-escape/id6739736566?l=en-GB" target="_blank" rel="noopener noreferrer">
     <figure class="project-img">
       <img src="./assets/images/projects/snowman-run.webp" loading="lazy" alt="Snowman Run Mobile Game project screenshot">
     </figure></a>
@@ -991,11 +991,11 @@
       <p class="project-category">Solo Project</p>
       <p class="project-development">Unity | C#</p>
       <div class="project-buttons">
-      <a href="https://apps.apple.com/de/app/snowman-run-winter-escape/id6739736566?l=en-GB" aria-label="Download Snowman Run Mobile Game on iOS" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="logo-apple"></ion-icon> iPhone
+      <a href="https://apps.apple.com/de/app/snowman-run-winter-escape/id6739736566?l=en-GB" aria-label="Download Snowman Run Mobile Game for iPhone" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-apple" aria-hidden="true"></ion-icon> iPhone
       </a>
-      <a href="https://play.google.com/store/apps/details?id=com.ShaDev.SnowmanRun" aria-label="Download Snowman Run Mobile Game on Android" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="logo-android"></ion-icon> Android
+      <a href="https://play.google.com/store/apps/details?id=com.ShaDev.SnowmanRun" aria-label="Download Snowman Run Mobile Game for Android" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-android" aria-hidden="true"></ion-icon> Android
       </a>
     </div>
     </li>
@@ -1010,10 +1010,10 @@
       <p class="project-development">Figma | React.js | Chakra UI</p>
       <div class="project-buttons">
       <a href="#" class="disabled" aria-label="MyWorkPhoto AI is no longer online" aria-disabled="true">
-        <ion-icon name="eye-off-outline"></ion-icon> Shut Down
+        <ion-icon name="eye-off-outline" aria-hidden="true"></ion-icon> Shut Down
       </a>
       <a href="https://www.figma.com/file/eUARUbGIBm2KuNNnvdXDkA/MyWorkPhoto?type=design&mode=design&t=zuAWuwuUFFqp1leb-1" aria-label="View MyWorkPhoto AI design on Figma" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="logo-figma"></ion-icon> Figma
+        <ion-icon name="logo-figma" aria-hidden="true"></ion-icon> Figma
       </a>
     </div>
     </li>
@@ -1028,7 +1028,7 @@
       <p class="project-development">React.js | Chakra UI</p>
       <div class="project-buttons">
       <a href="#" class="disabled" aria-label="MyFitPhoto AI is no longer online" aria-disabled="true">
-        <ion-icon name="eye-off-outline"></ion-icon> Shut Down
+        <ion-icon name="eye-off-outline" aria-hidden="true"></ion-icon> Shut Down
       </a>
     </div>
     </li>
@@ -1043,15 +1043,15 @@
       <p class="project-development">Figma | React.js | Chakra UI</p>
       <div class="project-buttons">
       <a href="#" class="disabled" aria-label="MyBestWishes AI is no longer online" aria-disabled="true">
-        <ion-icon name="eye-off-outline"></ion-icon> Shut Down
+        <ion-icon name="eye-off-outline" aria-hidden="true"></ion-icon> Shut Down
       </a>
       <a href="https://www.figma.com/file/Q8TREoM195xySYKnNjjMun/MyBestWishes-2.0?type=design&mode=design&t=zuAWuwuUFFqp1leb-0" aria-label="View MyBestWishes AI design on Figma" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="logo-figma"></ion-icon> Figma
+        <ion-icon name="logo-figma" aria-hidden="true"></ion-icon> Figma
       </a>
     </div>
     </li>
     <li class="project-item" data-filter-item data-category="applications websites ai archive">
-      <a href="https://github.com/oktayshakirov/clonings-ai">
+      <a href="https://github.com/oktayshakirov/clonings-ai" target="_blank" rel="noopener noreferrer">
     <figure class="project-img">
       <img src="./assets/images/projects/clonings.webp" loading="lazy" alt="Clonings AI project screenshot">
     </figure></a>
@@ -1062,10 +1062,10 @@
       <p class="project-development">React.js | Chakra UI</p>
       <div class="project-buttons">
       <a href="#" class="disabled" aria-label="Clonings AI is no longer online" aria-disabled="true">
-        <ion-icon name="eye-off-outline"></ion-icon> Shut Down
+        <ion-icon name="eye-off-outline" aria-hidden="true"></ion-icon> Shut Down
       </a>
       <a href="https://github.com/oktayshakirov/clonings-ai" aria-label="View Clonings AI on GitHub" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="logo-github"></ion-icon> GitHub
+        <ion-icon name="logo-github" aria-hidden="true"></ion-icon> GitHub
       </a>
     </div>
     </li>
@@ -1080,15 +1080,15 @@
       <p class="project-development">Figma | React.js | Chakra UI</p>
       <div class="project-buttons">
       <a href="#" class="disabled" aria-label="FashionSwap App is no longer online" aria-disabled="true">
-        <ion-icon name="eye-off-outline"></ion-icon> Shut Down
+        <ion-icon name="eye-off-outline" aria-hidden="true"></ion-icon> Shut Down
       </a>
       <a href="https://www.figma.com/file/E0LCV0R8Z1quFISQnEXsJH/FashionSwap?type=design&node-id=34%3A88&mode=design&t=5Zdkopqchsl0NiUf-1" aria-label="View FashionSwap App design on Figma" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="logo-figma"></ion-icon> Figma
+        <ion-icon name="logo-figma" aria-hidden="true"></ion-icon> Figma
       </a>
     </div>
     </li>
     <li class="project-item" data-filter-item data-category="websites designs archive">
-      <a href="https://timeazon.netlify.app/">
+      <a href="https://timeazon.netlify.app/" target="_blank" rel="noopener noreferrer">
     <figure class="project-img">
       <img src="./assets/images/projects/watch_store.webp" loading="lazy" alt="Timeazon Online Store project screenshot">
     </figure></a>
@@ -1099,10 +1099,10 @@
       <p class="project-development">React.js | Node.js | MySQL | Sass</p>
       <div class="project-buttons">
       <a href="https://timeazon.netlify.app/" aria-label="Preview Timeazon Online Store" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="eye-outline"></ion-icon> Preview
+        <ion-icon name="eye-outline" aria-hidden="true"></ion-icon> Preview
       </a>
       <a href="https://github.com/oktayshakirov/timeazon-fullstack" aria-label="View Timeazon Online Store on GitHub" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="logo-github"></ion-icon> GitHub
+        <ion-icon name="logo-github" aria-hidden="true"></ion-icon> GitHub
       </a>
     </div>
     </li>
@@ -1118,15 +1118,15 @@
       <p class="project-development">JavaScript | CSS | HTML</p>
       <div class="project-buttons">
       <a href="/" aria-label="Preview Personal Portfolio" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="eye-outline"></ion-icon> Preview
+        <ion-icon name="eye-outline" aria-hidden="true"></ion-icon> Preview
       </a>
       <a href="https://github.com/oktayshakirov/portfolio" aria-label="View Personal Portfolio on GitHub" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="logo-github"></ion-icon> GitHub
+        <ion-icon name="logo-github" aria-hidden="true"></ion-icon> GitHub
       </a>
     </div>
     </li>
     <li class="project-item" data-filter-item data-category="applications archive">
-      <a href="https://oktayshakirov.github.io/weather-app/">
+      <a href="https://oktayshakirov.github.io/weather-app/" target="_blank" rel="noopener noreferrer">
     <figure class="project-img">
       <img src="./assets/images/projects/weather-app.webp" loading="lazy" alt="Weather App project screenshot">
     </figure></a>
@@ -1134,18 +1134,18 @@
       <p class="project-description">Current weather and forecasts for any city using the OpenWeatherMap API.</p>
       <p class="project-category">Frontend</p>
       <p class="project-category">Solo Project · School Project</p>
-      <p class="project-development">JavaScript | API's | CSS</p>
+      <p class="project-development">JavaScript | APIs | CSS</p>
       <div class="project-buttons">
       <a href="https://oktayshakirov.github.io/weather-app/" aria-label="Preview Weather App" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="eye-outline"></ion-icon> Preview
+        <ion-icon name="eye-outline" aria-hidden="true"></ion-icon> Preview
       </a>
       <a href="https://github.com/oktayshakirov/weather-app" aria-label="View Weather App on GitHub" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="logo-github"></ion-icon> GitHub
+        <ion-icon name="logo-github" aria-hidden="true"></ion-icon> GitHub
       </a>
     </div>
     </li>
     <li class="project-item" data-filter-item data-category="games archive">
-      <a href="https://oktayshakirov.github.io/pigletz-matching/">
+      <a href="https://oktayshakirov.github.io/pigletz-matching/" target="_blank" rel="noopener noreferrer">
     <figure class="project-img">
       <img src="./assets/images/projects/pigletz-matching.webp" loading="lazy" alt="Pigletz Memory Game project screenshot">
     </figure></a>
@@ -1156,15 +1156,15 @@
       <p class="project-development">JavaScript | CSS</p>
       <div class="project-buttons">
       <a href="https://oktayshakirov.github.io/pigletz-matching/" aria-label="Preview Pigletz Memory Game" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="eye-outline"></ion-icon> Preview
+        <ion-icon name="eye-outline" aria-hidden="true"></ion-icon> Preview
       </a>
       <a href="https://github.com/oktayshakirov/pigletz-matching" aria-label="View Pigletz Memory Game on GitHub" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="logo-github"></ion-icon> GitHub
+        <ion-icon name="logo-github" aria-hidden="true"></ion-icon> GitHub
       </a>
     </div>
     </li>
     <li class="project-item" data-filter-item data-category="applications archive">
-      <a href="https://github.com/oktayshakirov/team-manager">
+      <a href="https://github.com/oktayshakirov/team-manager" target="_blank" rel="noopener noreferrer">
     <figure class="project-img">
       <img src="./assets/images/projects/team-manager.webp" loading="lazy" alt="Team Management Tool project screenshot">
     </figure></a>
@@ -1175,15 +1175,15 @@
       <p class="project-development">PHP | CSV Data | CSS</p>
       <div class="project-buttons">
       <a href="#" class="disabled" aria-label="Team Management Tool is no longer online" aria-disabled="true">
-        <ion-icon name="eye-off-outline"></ion-icon> Shut Down
+        <ion-icon name="eye-off-outline" aria-hidden="true"></ion-icon> Shut Down
       </a>
       <a href="https://github.com/oktayshakirov/team-manager" aria-label="View Team Management Tool on GitHub" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="logo-github"></ion-icon> GitHub
+        <ion-icon name="logo-github" aria-hidden="true"></ion-icon> GitHub
       </a>
     </div>
     </li>
     <li class="project-item" data-filter-item data-category="games archive">
-      <a href="https://github.com/oktayshakirov/quiz">
+      <a href="https://github.com/oktayshakirov/quiz" target="_blank" rel="noopener noreferrer">
     <figure class="project-img">
       <img src="./assets/images/projects/quiz.webp" loading="lazy" alt="Quiz Time project screenshot">
     </figure></a>
@@ -1194,10 +1194,10 @@
       <p class="project-development">PHP | CSS | HTML</p>
       <div class="project-buttons">
       <a href="#" class="disabled" aria-label="Quiz Time is no longer online" aria-disabled="true">
-        <ion-icon name="eye-off-outline"></ion-icon> Shut Down
+        <ion-icon name="eye-off-outline" aria-hidden="true"></ion-icon> Shut Down
       </a>
       <a href="https://github.com/oktayshakirov/quiz" aria-label="View Quiz Time on GitHub" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="logo-github"></ion-icon> GitHub
+        <ion-icon name="logo-github" aria-hidden="true"></ion-icon> GitHub
       </a>
     </div>
     </li>
@@ -1209,10 +1209,10 @@
       <p class="project-description">Android app for newcomers in Berlin with help on paperwork, lifestyle tips and a city guide.</p>
       <p class="project-category">Complete Build</p>
       <p class="project-category">Solo Project</p>
-      <p class="project-development">Wordpress | Android SDK</p>
+      <p class="project-development">WordPress | Android SDK</p>
       <div class="project-buttons">
       <a href="#" class="disabled" aria-label="BerliNEW Android App is no longer online" aria-disabled="true">
-        <ion-icon name="eye-off-outline"></ion-icon> Shut Down
+        <ion-icon name="eye-off-outline" aria-hidden="true"></ion-icon> Shut Down
       </a>
     </div>
     </li>
@@ -1277,7 +1277,7 @@
               aria-label="Schedule a video call via Calendly"
               role="button"
               class="calendly-icon-link">
-              <ion-icon name="videocam-outline"></ion-icon>
+              <ion-icon name="videocam-outline" aria-hidden="true"></ion-icon>
             </a>
           </div>
         </div>
@@ -1317,7 +1317,7 @@
     -   1. Find it at https://ionic.io/ionicons (for example "rocket-outline")
     -   2. Download https://unpkg.com/ionicons@7.4.0/dist/ionicons/svg/rocket-outline.svg
     -      into assets/vendor/ionicons/svg/
-    -   3. Use it as <ion-icon name="rocket-outline"></ion-icon>, or as an "icon" value in data/*.json
+    -   3. Use it as <ion-icon name="rocket-outline" aria-hidden="true"></ion-icon>, or as an "icon" value in data/*.json
     - An icon without its SVG file in that folder shows up as an empty space.
   -->
   <script type="module" src="./assets/vendor/ionicons/ionicons.esm.js"></script>

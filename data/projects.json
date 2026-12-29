@@ -12,7 +12,7 @@
   },
   {
     "title": "Drone Pal",
-    "description": "Helps drone pilots decide when to fly with a Go/No-Go call from live weather and safety data, plus a no fly zone map.",
+    "description": "Helps drone pilots decide when to fly with a Go/No-Go call from live weather and safety data, plus a no-fly zone map.",
     "category": ["applications"],
     "status": "Complete Build",
     "type": "Solo Project",
@@ -68,7 +68,7 @@
     "category": ["websites", "designs"],
     "status": "Complete Build",
     "type": "Solo Project",
-    "technologies": "Next.js | React.js | API's",
+    "technologies": "Next.js | React.js | APIs",
     "image": "./assets/images/projects/crypto-wiki.webp",
     "links": {
       "preview": "https://www.thecrypto.wiki",
@@ -174,7 +174,7 @@
   },
   {
     "title": "Bayer USA Health App",
-    "description": "Medical information portal for Bayer USA, including an AI chatbot integration.",
+    "description": "Medical information portal for Bayer USA, including an AI chatbot integration. From Germany, the link opens the German Bayer site.",
     "category": ["websites"],
     "status": "Frontend",
     "type": "Team Project",
@@ -186,11 +186,11 @@
   },
   {
     "title": "Ogno Marketing Dashboard",
-    "description": "Marketing dashboard for tracking campaigns, built during my internship at Ogno.",
+    "description": "Marketing dashboard for tracking campaigns, built during my time at Ogno.",
     "category": ["applications", "designs"],
     "status": "Complete Build",
     "type": "Solo Project",
-    "technologies": "React.js | Strapi.js | MySQL",
+    "technologies": "React.js | Strapi | MySQL",
     "image": "./assets/images/projects/ogno-dashboard.webp",
     "links": {
       "preview": "https://ogno.netlify.app/",
@@ -230,8 +230,8 @@
     "description": "Company website for Cortextual AI, a studio that builds and launches AI software.",
     "category": ["websites", "ai"],
     "status": "Frontend",
-    "type": "Solo Project",
-    "technologies": "Wordpress",
+    "type": "Team Project",
+    "technologies": "JavaScript | CSS | HTML",
     "image": "./assets/images/projects/cortextual.webp",
     "links": {
       "preview": "https://cortextual.ai"
@@ -384,7 +384,7 @@
     "status": "Frontend",
     "type": "Solo Project",
     "context": "School Project",
-    "technologies": "JavaScript | API's | CSS",
+    "technologies": "JavaScript | APIs | CSS",
     "image": "./assets/images/projects/weather-app.webp",
     "links": {
       "preview": "https://oktayshakirov.github.io/weather-app/",
@@ -444,7 +444,7 @@
     "category": ["applications"],
     "status": "Complete Build",
     "type": "Solo Project",
-    "technologies": "Wordpress | Android SDK",
+    "technologies": "WordPress | Android SDK",
     "image": "./assets/images/projects/berlinew.webp",
     "links": {
       "previewShutDown": true

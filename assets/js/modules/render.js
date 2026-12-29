@@ -27,57 +27,57 @@ const generateProjectButtonsHTML = (title, links) => {
   if (links.preview) {
     buttonLinks.push(`
       <a href="${links.preview}" aria-label="Preview ${title}" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="eye-outline"></ion-icon> Preview
+        <ion-icon name="eye-outline" aria-hidden="true"></ion-icon> Preview
       </a>
     `);
   }
   if (links.previewDisabled) {
     buttonLinks.push(`
       <a href="#" class="disabled" aria-label="${title} preview coming soon" aria-disabled="true">
-        <ion-icon name="eye-outline"></ion-icon> Preview
+        <ion-icon name="eye-outline" aria-hidden="true"></ion-icon> Preview
       </a>
     `);
   }
   if (links.previewShutDown) {
     buttonLinks.push(`
       <a href="#" class="disabled" aria-label="${title} is no longer online" aria-disabled="true">
-        <ion-icon name="eye-off-outline"></ion-icon> Shut Down
+        <ion-icon name="eye-off-outline" aria-hidden="true"></ion-icon> Shut Down
       </a>
     `);
   }
   if (links.ios) {
     buttonLinks.push(`
-      <a href="${links.ios}" aria-label="Download ${title} on iOS" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="logo-apple"></ion-icon> iPhone
+      <a href="${links.ios}" aria-label="Download ${title} for iPhone" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-apple" aria-hidden="true"></ion-icon> iPhone
       </a>
     `);
   }
   if (links.iosDisabled) {
     buttonLinks.push(`
       <a href="#" class="disabled" aria-label="${title} on iOS coming soon" aria-disabled="true">
-        <ion-icon name="logo-apple"></ion-icon> iPhone
+        <ion-icon name="logo-apple" aria-hidden="true"></ion-icon> iPhone
       </a>
     `);
   }
   if (links.android) {
     buttonLinks.push(`
-      <a href="${links.android}" aria-label="Download ${title} on Android" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="logo-android"></ion-icon> Android
+      <a href="${links.android}" aria-label="Download ${title} for Android" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-android" aria-hidden="true"></ion-icon> Android
       </a>
     `);
   }
   if (links.androidDisabled) {
     buttonLinks.push(`
       <a href="#" class="disabled" aria-label="${title} on Android coming soon" aria-disabled="true">
-        <ion-icon name="logo-android"></ion-icon> Android
+        <ion-icon name="logo-android" aria-hidden="true"></ion-icon> Android
       </a>
     `);
   }
   if (links.github) {
     toLinkList(links.github).forEach(({ url, label }) => {
       buttonLinks.push(`
-      <a href="${url}" aria-label="View ${title}${label ? ` ${label}` : ""} on GitHub" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="logo-github"></ion-icon> ${label ? `GitHub: ${label}` : "GitHub"}
+      <a href="${url}" aria-label="${label ? `GitHub: ${label}, ${title}` : `View ${title} on GitHub`}" target="_blank" rel="noopener noreferrer">
+        <ion-icon name="logo-github" aria-hidden="true"></ion-icon> ${label ? `GitHub: ${label}` : "GitHub"}
       </a>
     `);
     });
@@ -85,7 +85,7 @@ const generateProjectButtonsHTML = (title, links) => {
   if (links.figma) {
     buttonLinks.push(`
       <a href="${links.figma}" aria-label="View ${title} design on Figma" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="logo-figma"></ion-icon> Figma
+        <ion-icon name="logo-figma" aria-hidden="true"></ion-icon> Figma
       </a>
     `);
   }
@@ -146,7 +146,7 @@ export const generateProjectHTML = (project) => {
     </figure>`;
 
   const imageHTML = coverLink
-    ? `<a href="${coverLink}">${figureHTML}</a>`
+    ? `<a href="${coverLink}"${/^https?:/.test(coverLink) ? ' target="_blank" rel="noopener noreferrer"' : ""}>${figureHTML}</a>`
     : figureHTML;
 
   return `
@@ -245,7 +245,7 @@ export const generateTechnologyHTML = (tech) => {
 export const generateCertificateHTML = (cert) => {
   const { title, issuer, image, logo, icon, level, archived } = cert;
 
-  let mark = `<ion-icon name="${icon}"></ion-icon>`;
+  let mark = `<ion-icon name="${icon}" aria-hidden="true"></ion-icon>`;
   if (logo) mark = `<img src="${logo}" alt="" loading="lazy">`;
   if (level) mark = level;
 
@@ -273,7 +273,7 @@ export const generateSocialHTML = (social, className = "social-link") => {
   return `
     <li class="social-item">
       <a href="${social.url}" class="${className}" aria-label="Visit ${social.name}" target="_blank" rel="noopener noreferrer">
-        <ion-icon name="${social.icon}"></ion-icon>
+        <ion-icon name="${social.icon}" aria-hidden="true"></ion-icon>
       </a>
     </li>
   `;
@@ -295,14 +295,14 @@ export const generateSideworkHTML = (sidework) => {
     if (links.prompts) {
       buttonLinks.push(`
         <a href="${links.prompts}" aria-label="Free AI skills from the ${title} videos">
-          <ion-icon name="hardware-chip-outline"></ion-icon> Free AI Skills
+          <ion-icon name="hardware-chip-outline" aria-hidden="true"></ion-icon> Free AI Skills
         </a>
       `);
     }
     if (links.website) {
       buttonLinks.push(`
         <a href="${links.website}" aria-label="Visit ${title}" target="_blank" rel="noopener noreferrer">
-          <ion-icon name="globe-outline"></ion-icon> Website
+          <ion-icon name="globe-outline" aria-hidden="true"></ion-icon> Website
         </a>
       `);
     }
@@ -313,7 +313,7 @@ export const generateSideworkHTML = (sidework) => {
         <a href="${url}" aria-label="View ${title}${
           label ? ` ${label}` : ""
         } on GitHub" target="_blank" rel="noopener noreferrer">
-          <ion-icon name="logo-github"></ion-icon> ${text}
+          <ion-icon name="logo-github" aria-hidden="true"></ion-icon> ${text}
         </a>
       `);
       });
@@ -321,7 +321,7 @@ export const generateSideworkHTML = (sidework) => {
     if (links.instagram) {
       buttonLinks.push(`
         <a href="${links.instagram}" aria-label="View ${title} on Instagram" target="_blank" rel="noopener noreferrer">
-          <ion-icon name="camera-outline"></ion-icon> Instagram
+          <ion-icon name="camera-outline" aria-hidden="true"></ion-icon> Instagram
         </a>
       `);
     }
@@ -332,7 +332,7 @@ export const generateSideworkHTML = (sidework) => {
         <a href="${url}" aria-label="View ${title}${
           label ? ` ${label}` : ""
         } on YouTube" target="_blank" rel="noopener noreferrer">
-          <ion-icon name="videocam"></ion-icon> ${text}
+          <ion-icon name="videocam" aria-hidden="true"></ion-icon> ${text}
         </a>
       `);
       });
@@ -344,7 +344,7 @@ export const generateSideworkHTML = (sidework) => {
         <a href="${url}" aria-label="View ${title}${
           label ? ` ${label}` : ""
         } on TikTok" target="_blank" rel="noopener noreferrer">
-          <ion-icon name="logo-tiktok"></ion-icon> ${text}
+          <ion-icon name="logo-tiktok" aria-hidden="true"></ion-icon> ${text}
         </a>
       `);
       });
@@ -352,35 +352,35 @@ export const generateSideworkHTML = (sidework) => {
     if (links.audiobooks) {
       buttonLinks.push(`
         <a href="${links.audiobooks}">
-          <ion-icon name="book-outline"></ion-icon> See All Audiobooks
+          <ion-icon name="book-outline" aria-hidden="true"></ion-icon> See All Audiobooks
         </a>
       `);
     }
     if (links.spotify) {
       buttonLinks.push(`
         <a href="${links.spotify}" aria-label="Listen to ${title} on Spotify" target="_blank" rel="noopener noreferrer">
-          <ion-icon name="musical-notes"></ion-icon> Spotify
+          <ion-icon name="musical-notes" aria-hidden="true"></ion-icon> Spotify
         </a>
       `);
     }
     if (links.googlePlay) {
       buttonLinks.push(`
         <a href="${links.googlePlay}" aria-label="Listen to ${title} on Google Play" target="_blank" rel="noopener noreferrer">
-          <ion-icon name="logo-google-playstore"></ion-icon> Google Play
+          <ion-icon name="logo-google-playstore" aria-hidden="true"></ion-icon> Google Play
         </a>
       `);
     }
     if (links.adobeStock) {
       buttonLinks.push(`
         <a href="${links.adobeStock}" aria-label="View ${title} on Adobe Stock" target="_blank" rel="noopener noreferrer">
-          <ion-icon name="image-outline"></ion-icon> Adobe Stock
+          <ion-icon name="image-outline" aria-hidden="true"></ion-icon> Adobe Stock
         </a>
       `);
     }
     if (links.shutterstock) {
       buttonLinks.push(`
         <a href="${links.shutterstock}" aria-label="View ${title} on Shutterstock" target="_blank" rel="noopener noreferrer">
-          <ion-icon name="images-outline"></ion-icon> Shutterstock
+          <ion-icon name="images-outline" aria-hidden="true"></ion-icon> Shutterstock
         </a>
       `);
     }
