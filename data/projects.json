@@ -11,6 +11,16 @@
     "page": "muscle-pal"
   },
   {
+    "title": "Wobbleship",
+    "description": "AR stacking game: a wobbly alien ship drops real things from your room onto a tower on your own table, and the height in centimetres is your score. All models are scripted in Blender. Coming to the App Store.",
+    "category": ["games", "applications"],
+    "status": "In Development",
+    "type": "Solo Project",
+    "technologies": "Swift | ARKit | Blender",
+    "image": "./assets/images/projects/wobbleship.webp",
+    "currentlyBuilding": true
+  },
+  {
     "title": "Drone Pal",
     "description": "Helps drone pilots decide when to fly with a Go/No-Go call from live weather and safety data, plus a no-fly zone map.",
     "category": ["applications"],
