@@ -33,8 +33,10 @@ const fmtDate = (iso) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-GB"
 
 // "coverVideo" shows another video's thumbnail on the card and in shared links.
 const coverId = (p) => p.coverVideo || p.video?.id;
-const thumb = (p) => coverId(p) ? `https://i.ytimg.com/vi/${coverId(p)}/maxresdefault.jpg`
+// "cover" is a picture in this repo and wins over YouTube's: a video in a thumbnail test has no fixed one.
+const thumb = (p) => p.cover ? `${SITE}/${p.cover}` : coverId(p) ? `https://i.ytimg.com/vi/${coverId(p)}/maxresdefault.jpg`
   : `${SITE}/assets/images/og-image.jpg`;
+const local = (p, depth) => p.cover ? "../".repeat(depth) + p.cover : null;
 
 function head({ title, description, url, image, depth, type = "website" }) {
   const up = "../".repeat(depth);
@@ -97,7 +99,7 @@ function catalogue() {
             <a class="prompt-open" href="${esc(p.id)}/">Open the prompt <span aria-hidden="true">&rarr;</span></a>
           </div>${coverId(p) ? `
           <a class="prompt-item-thumb" href="${esc(p.id)}/" tabindex="-1" aria-hidden="true">
-            <img src="https://i.ytimg.com/vi/${esc(coverId(p))}/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+            <img src="${local(p, 1) || `https://i.ytimg.com/vi/${esc(coverId(p))}/mqdefault.jpg`}" alt="" loading="lazy" width="320" height="180">
           </a>` : ""}
         </li>`).join("\n");
 
@@ -193,7 +195,7 @@ function page(p) {
   const url = `${SITE}/prompts/${p.id}/`;
   const body = p.body ? readFileSync(join(ROOT, p.body), "utf8").trim() : "";
   const v = p.video || {};
-  const videos = [p.video, ...(p.moreVideos || [])].filter((x) => x?.id);
+  const videos = [p.video && { ...p.video, cover: p.cover }, ...(p.moreVideos || [])].filter((x) => x?.id);
   const graph = [
     {
       "@type": "Article",
@@ -221,7 +223,7 @@ function page(p) {
       "@type": "VideoObject",
       name: x.title,
       description: p.description,
-      thumbnailUrl: thumb({ video: x }),
+      thumbnailUrl: thumb({ video: x, cover: x.cover }),
       uploadDate: x.uploadDate || p.date,
       contentUrl: x.url,
       embedUrl: `https://www.youtube.com/embed/${x.id}`,
@@ -232,7 +234,7 @@ function page(p) {
       <section class="prompt-video">
         <h2>The video${videos.length > 1 ? "s" : ""}</h2>${videos.map((x) => `
         <button class="yt-lite" type="button" data-id="${esc(x.id)}" aria-label="Play: ${esc(x.title)}">
-          <img src="${thumb({ video: x })}" alt="${esc(x.title)}" loading="lazy" width="1280" height="720">
+          <img src="${local(x, 2) || thumb({ video: x })}" alt="${esc(x.title)}" loading="lazy" width="1280" height="720">
           <span class="yt-play" aria-hidden="true"></span>
         </button>
         <p class="prompt-video-title"><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a></p>`).join("")}

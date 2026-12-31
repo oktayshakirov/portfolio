@@ -135,6 +135,13 @@
   .prompt-book-covers { grid-template-columns: repeat(3, 1fr); }
 }
 
+/* --- the original prompts of a video, folded --- */
+.prompt-exact { margin-bottom: 10px; border: 1px solid var(--jet); border-radius: 10px; background: hsl(240, 2%, 9%); overflow: hidden; }
+.prompt-exact summary { padding: 12px 16px; color: var(--white-2); font-size: var(--fs-6); font-weight: var(--fw-500); cursor: pointer; }
+.prompt-exact summary span { display: block; color: var(--light-gray-70); font-size: var(--fs-7); font-weight: var(--fw-300); }
+.prompt-exact[open] summary { border-bottom: 1px solid var(--jet); color: var(--orange-yellow-crayola); }
+.prompt-body .prompt-exact .prompt-text { max-height: none; }
+
 /* --- a project's page (scripts/build-project-pages.mjs) --- */
 .project-cover { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; margin-bottom: 22px;
   border: 1px solid var(--jet); border-radius: 14px; background: var(--eerie-black-1); }

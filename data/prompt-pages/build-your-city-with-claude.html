@@ -1,0 +1,166 @@
+<section>
+  <h2>How to use it</h2>
+  <ol class="prompt-steps">
+    <li>Make an empty folder, open Claude Code in it and pick Opus 5.6. You need a paid Claude plan for that.</li>
+    <li>Press <strong>Copy prompt</strong> and paste it.</li>
+    <li>Fill in the lines under <em>MY PLACE</em> and send.</li>
+    <li>Say yes to the two free downloads: the map and the 3D library.</li>
+    <li>Let it work, then open the page it made and fly.</li>
+  </ol>
+  <p>After the first place it saves itself as a skill. Next time you only type
+    <code>/build-city</code>.</p>
+</section>
+
+<section>
+  <h2>Why I made it</h2>
+  <p>Flying my drone is my hobby, but winter in Berlin is basically just rain. So I asked Claude to
+    build me a Berlin where it never rains. I gave it a free map and one prompt, and 13 minutes later I
+    could fly through the middle of my city, right in my browser.</p>
+  <p>You can <a href="../../berlin/">fly through my Berlin</a> too, on a computer or a phone.</p>
+</section>
+
+<section>
+  <h2>Three things that really helped</h2>
+
+  <h3>1. Start small</h3>
+  <p>My first piece of Berlin is only about one kilometre by one and a half.
+    The map knows more than 600 buildings and 1,818 trees in it, and that is already a lot of work.</p>
+
+  <h3>2. Tell Claude which buildings everybody knows</h3>
+  <p>The map knows where a building stands, but not that it is famous. The ones you name get their own
+    detailed model. The rest of the city can stay simple.</p>
+
+  <h3>3. Give it your own pictures</h3>
+  <p>Claude looks for things that are in your picture and also on the map. So it finds out where you
+    stood, takes the same picture in its own city and fixes what looks wrong.</p>
+</section>
+
+<section>
+  <h2>Why it has to look at its own work</h2>
+  <p>The prompt asks for a small script that takes pictures of the page. In my Berlin there was suddenly
+    a giant black hole behind the Brandenburg Gate. I didn't find it. Claude did, because it looked at
+    its own picture and saw that a piece of the sky was missing.</p>
+</section>
+
+<section>
+  <h2>The prompts from the video</h2>
+  <p>These are the ones I sent for Berlin, word for word: six prompts, 97 minutes, $22.88 at API prices.
+    The map, the 3D library and the picture script were already in my folder. The prompt on top of this page is
+    the same idea for any place, and it gets these three things itself.</p>
+  <details class="prompt-exact">
+    <summary>1. Build the middle of Berlin <span>13 minutes, $3.44</span></summary>
+    <pre class="prompt-text">Build a piece of Berlin in 3D that I can fly a drone through, in the browser. Work only in the current folder.
+
+The place: the middle of Berlin, from Museum Island and the Berliner Dom to Alexanderplatz with the TV tower. map.json is the real map of it from OpenStreetMap: buildings and building parts with their outlines and, where known, height, levels, roof shape and colour, plus streets, rail lines, water, parks and single trees. Three.js is in lib/ (addons in lib/addons/).
+
+What I need:
+- An index.html that I open and fly. A small camera drone, seen from slightly behind and above. W A S D to move, arrow keys to turn and climb. It should feel like a real camera drone: soft starts, soft stops, a slight lean into every move. It cannot fly through buildings, the ground or the water.
+- It has to be beautiful, not a grey map model. The moment is just after sunset: the sky still glows, windows and street lamps are coming on, the river mirrors the city.
+- Everyone who knows Berlin must recognise it. The TV tower, the Berliner Dom, the Red Town Hall and the museums deserve their own detailed models, in the right spot and at the right size.
+- The city is alive: trains on the raised railway, trams, cars, boats.
+- A small, quiet display: height, speed, and the name of the place I am flying over.
+- Smooth: 60 frames per second at 1280x720 on an M2 Pro laptop, and loaded within ten seconds.
+- Before I take over, the drone flies a tour of 25 seconds by itself, cut from its best views. Any key ends it.
+- Build everything with code. Do not download anything and do not use any outside models, pictures or fonts.
+
+So that you can see your work, the page also understands two addresses. index.html?cam=x,y,z,yaw,pitch shows the city from that point without the drone and the display (metres and degrees; you choose the axes and write them in a comment on top). index.html?tour=7.5 shows the tour frozen at that second. Set window.READY = true once everything is drawn. "node shot.mjs out.png "cam=..." " takes the picture, read the top of shot.mjs for more.
+
+Get a complete version that flies working first, then make it better. Look at your own pictures from the air and from street level, and fix what looks wrong. When it is finished, stop and write three sentences about what you made and what you would still improve.</pre>
+  </details>
+  <details class="prompt-exact">
+    <summary>2. Add a place where I really flew <span>11 minutes, $3.42. The third prompt is the same one for Treptower Park</span></summary>
+    <pre class="prompt-text">This folder is a flyable piece of Berlin that you built earlier: index.html with a small camera drone, the sky after sunset, a mirroring river, landmarks, trains, cars and boats. Three.js is in lib/. Work only in the current folder.
+
+Now add another place, one where I really flew my drone: the Victory Column (Siegessaeule) on the Grosser Stern, in the middle of the Tiergarten park.
+
+map-victory-column.json is the real map of it from OpenStreetMap, with trees and water, relations with their members. The pictures in real/victory-column/ are frames from my own flights there. Look at them first.
+
+What I need:
+- index.html?place=victory-column opens the new place, with the same drone, the same controls and the same quality. index.html alone keeps opening the first city, and the places that are already there stay as they are. The start screen lets me choose between all of them.
+- The Victory Column deserves the most detailed model of all: the base, the round hall of columns, the shaft with its golden barrels and the golden Victoria on top. The five avenues, the round lawn, Bellevue Palace, and at the eastern end the Brandenburg Gate and the Reichstag must be recognisable and in the right spot.
+- The light of my pictures: the sun is just touching the horizon in the west, one moment for the whole place.
+- My pictures are the test: put the camera on the same spot with the same lens and compare. The big shapes, the horizon and the colours of the sky have to match. Write the three camera positions into match-victory-column.json, so I can show both side by side.
+- The 25 second tour of this place flies the same moves as my pictures: a slow circle around the main landmark, a long glide with the sun ahead, a straight look down.
+- Trees matter here. In the first city they break apart when the camera is close: they have to hold up from two metres and from two hundred, in every place.
+- Keep what belongs to one place (its map, landmarks, light and tour) in its own files, apart from what every place shares, so that another city can be added later with a new map and a few landmarks. Write down how in ADD-A-CITY.md, one page.
+- Still 60 frames per second at 1280x720 on an M2 Pro laptop, loaded within ten seconds, no flying through buildings.
+- Build everything with code. Do not download anything and do not use any outside models, pictures or fonts. The frames in real/ are only for comparing, never show them in the page.
+
+"node shot.mjs" takes pictures as before, now with "place=victory-column&amp;cam=..." and "place=victory-column&amp;tour=...".
+
+Get a complete version that flies working first, then make it better. Look at your own pictures next to mine and fix what looks wrong. When it is finished, stop and write three sentences about what you made and what you would still improve.</pre>
+  </details>
+  <details class="prompt-exact">
+    <summary>4. The route planner <span>14 minutes, $3.22</span></summary>
+    <pre class="prompt-text">This folder is a flyable Berlin that you built earlier: three real places in index.html, with a small camera drone. Work only in the current folder. Read ADD-A-CITY.md first, it explains how the code is split.
+
+Now I want to use it to plan real drone shots at home, before I go out and fly them. Add a route planner to every place:
+
+- While I fly, the key P saves a point: where the drone is, where it looks, how high it is. T and G tilt the camera up and down while flying, smoothly, from the horizon to straight down, and the tilt is saved too. Backspace removes the last point.
+- I see my route in the city while I plan: a thin, elegant line of light through the points, with small numbers, and a small quiet map in a corner with the same points and the drone on it. No panels, no clutter: it has to look as good as the city.
+- Enter flies my route: one continuous, smooth camera move through all points, soft at the start and at the end, like a good drone pilot would fly it, never through a building. While it plays, the line, the map, the drone and the display are gone, so that I see only the shot. Any key ends it.
+- C opens my shot list, a clean page that I can print or read on my phone: a picture from every point, its height above the ground, the direction as a compass name with degrees, the camera tilt, the distance and the time to the next point, and its position as latitude and longitude. It has a print button and a copy button.
+- The route of each place is still there when I open the page again.
+- The page understands one more address: index.html?place=ID&amp;route=NAME loads a saved example route from places/ID/routes.js and shows it as if I had planned it, and with &amp;play=1 it flies it straight away. With &amp;play=7.5 it is frozen at that second, for "node shot.mjs". Write one good example route for each place, five points each, the best shot you can find there. For the Victory Column it is the one everybody wants: low over the avenue towards the column, up along it, around the golden Victoria, and out with the sun behind her.
+- Everything that worked before keeps working: the same controls, the tours, 60 frames per second, no downloads, no outside models, pictures or fonts.
+- Show the credit "Map data (c) OpenStreetMap contributors" small but readable in a corner of the page and on the shot list.
+
+Test it by really pressing the keys in a browser, not only by looking at pictures. When it is finished, stop and write three sentences about what you made and what you would still improve.</pre>
+  </details>
+  <details class="prompt-exact">
+    <summary>5. Copy four of my real flights <span>28 minutes, $5.40</span></summary>
+    <pre class="prompt-text">This folder is a flyable Berlin that you built earlier: three real places in index.html, with a small camera drone and a route planner. Work only in the current folder. Read ADD-A-CITY.md first, it explains how the code is split.
+
+So far you copied single pictures of my drone. Now copy whole flights. real/flights/ holds four real flights of mine as single frames, because you cannot watch a video. The file name is the second in the clip:
+
+- goldelse (Victory Column, 7.4 seconds): close to the golden Victoria, the drone drifts sideways around her.
+- spin (Victory Column, 7.4 seconds): straight above the column, looking down, the drone turns.
+- sunset (Victory Column, 12 seconds): high up, the sun touches the horizon behind the column.
+- river (Treptower Park, 3 seconds): forward along the Spree towards the sun, past the Treptower and the Molecule Man.
+
+What I need:
+- Find out from the frames how the camera really moved: position, direction, tilt and lens over time, smooth, not only at the frames. Where a frame and the map disagree, the frame is right.
+- index.html?place=ID&amp;flight=NAME opens the flight in the city, with &amp;play=1 it flies it in the same time as my clip, and with &amp;play=2.5 it is frozen at that second, for "node shot.mjs". Nothing else on the screen: no drone, no line, no display. It must look the same whatever the frame rate is. The flights live in places/ID/flights.js.
+- I will put both videos side by side and also wipe from one into the other in the middle of the flight. So the big things have to stay on top of each other the whole time: the horizon, the column, the avenues, the river, the tower. Aim for less than one percent of the picture's width.
+- Every flight has its own light, because I filmed at different times: take the sky, the brightness and the colours from its frames. The places themselves keep the light that they have now.
+- When you compare, fix what looks wrong in the city, for all views: Victoria close up (her wings, her arm with the wreath, her dress, her face), the column, the traffic circle from above with its paths, lanes and crossings, the houses around the Treptower and the skyline far away.
+- Everything that worked before keeps working: the controls, the tours, the route planner, 60 frames per second at 1280x720 on an M2 Pro laptop, no downloads, no outside models, pictures or fonts. My frames are only for comparing, never show them in the page.
+
+Get all four flights moving first, then make them better. Look at your own pictures next to mine at the start, in the middle and at the end of every flight, and fix what looks wrong. When it is finished, stop and write three sentences about what you made and what you would still improve.</pre>
+  </details>
+  <details class="prompt-exact">
+    <summary>6. The real sun <span>19 minutes, $3.99. Only the example dates are different here</span></summary>
+    <pre class="prompt-text">This folder is a flyable Berlin that you built earlier: three real places in index.html, with a small camera drone, a route planner, and four real flights of mine that you copied. Work only in the current folder. Read ADD-A-CITY.md first, it explains how the code is split.
+
+A drone shot only works when the sun is in the right place. So the city needs the real sun:
+
+- Work out the real position of the sun for the place, the date and the time in Berlin, with the astronomical formula in code, good to a tenth of a degree, summer time included. No downloads.
+- The page understands &amp;when=2027-06-26T20:40 (Berlin time): the sun stands where it really stands then, and the sky, the light on the houses, the trees and the river, the shadows or their direction, the street lamps, the windows and the car lights follow it: afternoon, golden hour, sunset, blue hour, night. Without &amp;when every place, tour and flight looks exactly as it does now.
+- The key L plays the day in the city while I fly or hover: from the afternoon until night in about 15 seconds, smooth, with a small quiet clock. Pressing L again stops it at that moment and the light stays. &amp;when=2027-06-26T17:00&amp;lapse=1 starts it straight away, and &amp;when=...&amp;lapse=7.5 is frozen at that second of the lapse, for "node shot.mjs".
+- My shot list (key C) gets the most useful line for a drone pilot: when to go. If the sun belongs in the picture at a point of the route, find the next days on which the real sun stands at that spot in the picture, seen from that point, and write the best date and time on top of the list, in plain words, with how many days are left from today. For the route molecule-man of Treptower Park it is the second point, where the sun has to stand between the three figures. The date of today comes from the computer; &amp;today=2026-12-26 sets it for a test.
+- Everything that worked before keeps working: the controls, the tours, the route planner, the four flights, 60 frames per second at 1280x720 on an M2 Pro laptop, no downloads, no outside models, pictures or fonts.
+
+It has to stay beautiful at every hour, not only at sunset. Look at your own pictures of all three places at 16:00, at sunset, 30 minutes later and at 23:00 on a day in June, and fix what looks wrong. Test the keys by really pressing them. When it is finished, stop and write three sentences about what you made and what you would still improve.</pre>
+  </details>
+</section>
+
+<section>
+  <h2>Questions</h2>
+  <h3>Is it free?</h3>
+  <p>The prompt, the map and the 3D library are free. Claude Code needs a paid plan. I have the Pro plan, so I
+    didn't pay anything extra, but it did eat a lot of my five hour limit.</p>
+  <h3>Do I need a drone, or do I have to write code?</h3>
+  <p>No. Claude writes everything, and you fly with W, A, S, D and the arrow keys.</p>
+  <h3>Does it work with a small village?</h3>
+  <p>It depends on the map. Look at your place on
+    <a href="https://www.openstreetmap.org" target="_blank" rel="noopener">openstreetmap.org</a> first. If you
+    can see the houses there, Claude can build them. The prompt also checks this and tells you.</p>
+  <h3>Will it look like the real place?</h3>
+  <p>You will know where you are, but it is not perfect. In my first version the houses in the back were
+    just boxes, and the trees looked like broccoli.</p>
+  <h3>Can I plan a real drone flight with it?</h3>
+  <p>You can plan how a shot will look. Don't use it for safety: many heights on the map are missing or
+    guessed, and it knows nothing about cranes or wires.</p>
+  <h3>Can I put my city online?</h3>
+  <p>Yes, it is a normal web page. Keep the credit to the OpenStreetMap contributors on it.</p>
+</section>
