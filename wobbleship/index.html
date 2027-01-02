@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wobbleship: can you beat this?</title>
+<meta name="description" content="Stack real things from your room under a swinging alien ship.">
+<meta property="og:title" content="Can you beat my tower?"><meta property="og:description" content="Stack your room on your own table. One tap at a time.">
+<link rel="icon" href="icon.png"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <img class="logo" src="logo.webp" alt="Wobbleship" width="900" height="357">
+  <div class="card">
+    <h1 id="title">Stack your room into the sky</h1>
+    <div class="cm" id="cm" hidden></div>
+    <p id="words">Real things from your room, a swinging alien ship and one button. How high can you build?</p>
+    <a class="key" id="open" href="wobbleship://beat" hidden>Beat it in the game</a>
+    <a class="key cream" id="store" hidden>Get the game</a>
+    <p id="soon">Coming to the App Store.</p>
+  </div>
+  <footer><a href="https://oktayshakirov.com/privacy-policy/wobbleship.html">Privacy</a><a href="support.html">Help</a></footer>
+</main>
+<script>
+  // The address of the game in the App Store. Fill it in when the game is out.
+  const STORE = "";
+  const cm = parseInt(new URLSearchParams(location.search).get("cm"), 10);
+  const $ = id => document.getElementById(id);
+  if (cm >= 1 && cm <= 400) {
+    $("title").textContent = "Your friend built"; $("cm").textContent = cm + " cm"; $("cm").hidden = false;
+    $("words").textContent = "Can you stack higher on your own table?";
+    $("open").href = "wobbleship://beat?cm=" + cm; $("open").hidden = !STORE;
+  }
+  if (STORE) { $("store").href = STORE; $("store").hidden = false; $("soon").hidden = true; }
+</script>
+</body>
+</html>
